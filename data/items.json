@@ -3,6 +3,55 @@
     "hoorn"
   ],
   "items": {
+    "53601900366020ffd54254a68166be29e095ca1f94c649b068e676f5979c33ed": {
+      "title": "Bestuurlijke planning - versie 17 november 2025",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/32cfeecf-e080-45b2-a756-21935f950ed8",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:26+00:00",
+      "updated": "2026-12-01T12:01:51+00:00",
+      "last_change": "2026-12-01T12:01:51+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Belangrijke documenten",
+      "kind": "overzichtsitem",
+      "rapport": "Belangrijke documenten",
+      "last_seen": "2026-12-01",
+      "report_pass": "2026-12-01T00:01:23+00:00",
+      "doc_date": "2026-11-17",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|0018a2343dcbcfc066cd67022848a3992e9d375d95db467765ea4041a426ae3d|Bestuurlijke planning - versie 17 november 2025|Belangrijke documenten",
+      "missing_count": 0,
+      "text_hash": "0018a2343dcbcfc066cd67022848a3992e9d375d95db467765ea4041a426ae3d",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Bestuurlijke planning 17 november 2026"
+      ],
+      "bijlagen": [
+        {
+          "t": "Bestuurlijke planning 17 november 2026",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e15aa451-77e4-4509-a295-60065da07c01"
+        }
+      ],
+      "content_checked": "2026-12-01T12:01:51+00:00",
+      "changes": [
+        {
+          "at": "2026-12-01T12:01:51+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Bestuurlijke planning - versie 17 november 2026",
+            "Bestuurlijke planning - versie 17 november 2026"
+          ],
+          "removed": [
+            "Bestuurlijke planning - versie 17 november 2025",
+            "Bestuurlijke planning - versie 17 november 2025"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "c39137d16788ad8f5fced23b6d30b5d79f6af20216b46e4aa5b21c7950b5400a": {
       "title": "Mail inwoner - Geen bezwaar",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/645769fa-56bc-4288-8821-e7b0cddd1560?documentId=aa36b9f9-4c15-4596-8ae5-e6059cd17a28&agendaItemId=3c34dbd1-0a6f-4db1-8415-66c34a2b2002",
@@ -9819,7 +9868,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/39a43a55-d5ce-4e3f-9131-c6b24cbc46c8"
         }
       ],
-      "content_checked": "2026-12-01T05:46:50+00:00",
+      "content_checked": "2026-12-01T12:01:53+00:00",
       "changes": [
         {
           "at": "2026-11-26T05:46:52+00:00",
@@ -58248,39 +58297,6 @@
       ],
       "content_checked": "2026-12-01T11:47:05+00:00"
     },
-    "53601900366020ffd54254a68166be29e095ca1f94c649b068e676f5979c33ed": {
-      "title": "Bestuurlijke planning - versie 17 november 2025",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/32cfeecf-e080-45b2-a756-21935f950ed8",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:26+00:00",
-      "updated": "2026-11-25T10:36:26+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Belangrijke documenten",
-      "kind": "overzichtsitem",
-      "rapport": "Belangrijke documenten",
-      "last_seen": "2026-12-01",
-      "report_pass": "2026-12-01T00:01:23+00:00",
-      "doc_date": "2026-11-17",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|63839e613d2557d552100646ec7783b9217b9b259d53e30ab942ae63127f6868|Bestuurlijke planning - versie 17 november 2025|Belangrijke documenten",
-      "missing_count": 0,
-      "text_hash": "63839e613d2557d552100646ec7783b9217b9b259d53e30ab942ae63127f6868",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Bestuurlijke planning 17 november 2026"
-      ],
-      "bijlagen": [
-        {
-          "t": "Bestuurlijke planning 17 november 2026",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e15aa451-77e4-4509-a295-60065da07c01"
-        }
-      ],
-      "content_checked": "2026-12-01T05:46:49+00:00"
-    },
     "ef2d8fb7d8fd6379f95dd51de09f14084a964713bfd51bca815ce050da3e8cca": {
       "title": "Bomenbeleid en groenbeleid",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/fe363910-764f-4578-9827-7ee74dd985af",
@@ -58563,7 +58579,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/33fa0755-93a3-4247-8f94-fd25f17a637b"
         }
       ],
-      "content_checked": "2026-12-01T05:46:51+00:00"
+      "content_checked": "2026-12-01T12:01:54+00:00"
     },
     "707a34f753f4879187a4310e7fbdccfdc735fb03a4096f45c6befc41462bab90": {
       "title": "Overige vragen betaalbaarheid en toegankelijkheid van muziekonderwijs",
@@ -68943,7 +68959,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-01T05:46:53+00:00"
+      "content_checked": "2026-12-01T12:01:55+00:00"
     },
     "aa32e167e7271af2a7552c08328a1f239f787d011ea7faa722cb52c66fdbe3c3": {
       "title": "Watertappunt in het Julianapark",
@@ -73123,7 +73139,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1d5a8728-edf5-405e-a106-f47284f244ba"
         }
       ],
-      "content_checked": "2026-12-01T05:46:54+00:00"
+      "content_checked": "2026-12-01T12:01:57+00:00"
     },
     "67459d8e5a22fe79e935209944d38eb654fe667a231a4c155519a295d467efd9": {
       "title": "Raadsbrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord",
@@ -73156,7 +73172,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f2200c14-6385-4caa-9dff-e0ae0937f93d"
         }
       ],
-      "content_checked": "2026-12-01T05:46:55+00:00"
+      "content_checked": "2026-12-01T12:02:04+00:00"
     },
     "99c3e9677c27970cfaa0ddf43aff241366801a979919c6a72de239736e2efb88": {
       "title": "Raadsbrief Haalbaarheidsonderzoek parkeergarage Noorderveemarkt",
@@ -73189,7 +73205,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a71dc094-a378-4eab-a21c-69b44d86f0bc"
         }
       ],
-      "content_checked": "2026-12-01T05:46:58+00:00"
+      "content_checked": "2026-12-01T12:02:06+00:00"
     },
     "1ee793e6de707a1a35af69ac364b979dfe512363f3d12c0223c907020562d4fd": {
       "title": "Raadsbrief toekomstperspectief sportpark Middelweg",
@@ -76515,7 +76531,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9418ef5c-9f88-45f2-b2e9-2b5f3c9fd70d"
         }
       ],
-      "content_checked": "2026-12-01T05:47:01+00:00"
+      "content_checked": "2026-12-01T12:02:08+00:00"
     },
     "42031a1b4f641ee8fac34ae34ce74c2c1b6476272e09fc16d9e9467f7980deaf": {
       "title": "Besluitenlijst 10 november 2026",
@@ -78661,7 +78677,7 @@
       "kw_sig": "4f53cda18c2b|6cd2aa37f449bb7a957a7a550f85e41b8f99463ba48584744b3e3b8d25dfee53|Rondvraag|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 4 Rondvraag algemeen",
       "missing_count": 0,
       "text_hash": "6cd2aa37f449bb7a957a7a550f85e41b8f99463ba48584744b3e3b8d25dfee53",
-      "content_checked": "2026-12-01T05:47:01+00:00"
+      "content_checked": "2026-12-01T12:02:09+00:00"
     },
     "09c19ade107a6433d358fa90474c3bcd86c962bf171a30813f697e42be420fcd": {
       "title": "Raadsvoorstel Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
@@ -78696,7 +78712,7 @@
       "kw_sig": "4f53cda18c2b|71513028ac0de31738e55dab9715f911b6263fd21590a27419eca23fc2a9f974|Raadsvoorstel Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "71513028ac0de31738e55dab9715f911b6263fd21590a27419eca23fc2a9f974",
-      "content_checked": "2026-12-01T05:47:04+00:00"
+      "content_checked": "2026-12-01T12:02:11+00:00"
     },
     "aeb9dbbbf48575be01e3d50f4d76eade286d83ea0f22b536a1e9ad56464d5141": {
       "title": "Raadsbesluit Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
@@ -78731,7 +78747,7 @@
       "kw_sig": "4f53cda18c2b|d08c1eaf39cc4f6aab935ea4f2aaf7be2f5c7b4ce01021fb183fbb3e067c6555|Raadsbesluit Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d08c1eaf39cc4f6aab935ea4f2aaf7be2f5c7b4ce01021fb183fbb3e067c6555",
-      "content_checked": "2026-12-01T05:47:04+00:00"
+      "content_checked": "2026-12-01T12:02:11+00:00"
     },
     "bdd0746490c895932d988fc29e7f4f58dc29cc56a0b1b11e58d91f92a3fdd3c1": {
       "title": "Commissieadvies - Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
@@ -78766,7 +78782,7 @@
       "kw_sig": "4f53cda18c2b|67c09e3a73f0b99d8aa5dd5e0cd011a574bd8b035e098a165090d492049e5dd6|Commissieadvies - Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "67c09e3a73f0b99d8aa5dd5e0cd011a574bd8b035e098a165090d492049e5dd6",
-      "content_checked": "2026-12-01T05:47:05+00:00"
+      "content_checked": "2026-12-01T12:02:12+00:00"
     },
     "caa40b6b8b5bd289db8a96ad29691a3041ecedf997e0c661972135a74982743e": {
       "title": "Beantwoording technische vragen FvD",
@@ -78801,7 +78817,7 @@
       "kw_sig": "4f53cda18c2b|54239a30b2045280041e71aca08d84cef78a7e94d583cd9cd2fa8b27946a8cb0|Beantwoording technische vragen FvD|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "54239a30b2045280041e71aca08d84cef78a7e94d583cd9cd2fa8b27946a8cb0",
-      "content_checked": "2026-12-01T05:47:05+00:00"
+      "content_checked": "2026-12-01T12:02:12+00:00"
     },
     "f3d016df22c222b1a954b75e869e909225e5390742a8f7d97d957c340189a8b1": {
       "title": "Beantwoording technische vragen FvD 2",
@@ -78836,7 +78852,7 @@
       "kw_sig": "4f53cda18c2b|dc7e92e7a4a037b07d684861d4e458d9c7b88859e908ac4912f6b2adf1de92bb|Beantwoording technische vragen FvD 2|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "dc7e92e7a4a037b07d684861d4e458d9c7b88859e908ac4912f6b2adf1de92bb",
-      "content_checked": "2026-12-01T05:47:06+00:00"
+      "content_checked": "2026-12-01T12:02:13+00:00"
     },
     "7a1aaa0502b9bc9bde6bb332d72964f4cacfaca364b4e3d1bcb0ffec0e1a98e8": {
       "title": "Beantwoording technische vragen SP",
@@ -78871,7 +78887,7 @@
       "kw_sig": "4f53cda18c2b|3ead02567b479ad39bced65bfff6cd8abeb975b1dc4235e8fa7ab505666ffdd1|Beantwoording technische vragen SP|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3ead02567b479ad39bced65bfff6cd8abeb975b1dc4235e8fa7ab505666ffdd1",
-      "content_checked": "2026-12-01T05:47:06+00:00"
+      "content_checked": "2026-12-01T12:02:14+00:00"
     },
     "eae4a33aa5030bf696bb707922a15b3acdea17f6617542cd0ed0d4aee0597147": {
       "title": "Beantwoording technische vragen CDA Hoorn",
@@ -78906,7 +78922,7 @@
       "kw_sig": "4f53cda18c2b|67d981bf8535e2bd1c7e95093f5c44689c8454c0ed23337ce48a9cb551afb100|Beantwoording technische vragen CDA Hoorn|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "67d981bf8535e2bd1c7e95093f5c44689c8454c0ed23337ce48a9cb551afb100",
-      "content_checked": "2026-12-01T05:47:07+00:00"
+      "content_checked": "2026-12-01T12:02:15+00:00"
     },
     "9cbbd3296251e06428cf39f20b655916b0a1f2598170768dbcc432f4849a40c6": {
       "title": "Oplegger wensen en bedenkingen",
@@ -78941,7 +78957,7 @@
       "kw_sig": "4f53cda18c2b|c5afb6d9c1b6281b02d3bfe5addb8aa0a9d39f3e30b8f5c82ad0fe6d30f9837a|Oplegger wensen en bedenkingen|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c5afb6d9c1b6281b02d3bfe5addb8aa0a9d39f3e30b8f5c82ad0fe6d30f9837a",
-      "content_checked": "2026-12-01T05:47:07+00:00"
+      "content_checked": "2026-12-01T12:02:15+00:00"
     },
     "33dcf9643252b4b55a16d4235f02c725776668bce6734f01f977ae52e561582b": {
       "title": "Bijlage 1 Maatschappelijke opdracht Sportbedrijf Hoorn B.V.",
@@ -78976,7 +78992,7 @@
       "kw_sig": "4f53cda18c2b|2a8cfa3d92013053777f152cf6a88a3aed4c2fd879a698561edef94054992194|Bijlage 1 Maatschappelijke opdracht Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "2a8cfa3d92013053777f152cf6a88a3aed4c2fd879a698561edef94054992194",
-      "content_checked": "2026-12-01T05:47:08+00:00"
+      "content_checked": "2026-12-01T12:02:16+00:00"
     },
     "5ae3ec486e34a089856095099265b361f2d6096810868b48be679249b4302a84": {
       "title": "Bijlage 2 Governance Code Sportbedrijf Hoorn B.V.",
@@ -79011,7 +79027,7 @@
       "kw_sig": "4f53cda18c2b|7418c4152886351a4b67b634b948284b164192dfc3001634b980378085c8b01d|Bijlage 2 Governance Code Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7418c4152886351a4b67b634b948284b164192dfc3001634b980378085c8b01d",
-      "content_checked": "2026-12-01T05:47:08+00:00"
+      "content_checked": "2026-12-01T12:02:17+00:00"
     },
     "82f6ea6d35d7ab48a83cce8d6dc49a27c0fe4757140fd4865a386db1177a6be5": {
       "title": "Bijlage 3 Toelichting aanpassingen MO en GC",
@@ -79046,7 +79062,7 @@
       "kw_sig": "4f53cda18c2b|c1ae594e11994f7000f2efc8805ebdfb9f821734576f8c7488739f200a887dd0|Bijlage 3 Toelichting aanpassingen MO en GC|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c1ae594e11994f7000f2efc8805ebdfb9f821734576f8c7488739f200a887dd0",
-      "content_checked": "2026-12-01T05:47:09+00:00"
+      "content_checked": "2026-12-01T12:02:17+00:00"
     },
     "13d74af099b0a5c45e190d372aae3164196989dfb2da135c8068979fad8406c4": {
       "title": "Bijlage 4 Statuten Sportbedrijf Hoorn B.V.",
@@ -79081,7 +79097,7 @@
       "kw_sig": "4f53cda18c2b|3cbe2743e62b3f0610136178df74c4469af675818f5ce875b70df1612d27afa0|Bijlage 4 Statuten Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3cbe2743e62b3f0610136178df74c4469af675818f5ce875b70df1612d27afa0",
-      "content_checked": "2026-12-01T05:47:10+00:00"
+      "content_checked": "2026-12-01T12:02:18+00:00"
     },
     "44fe09de34df12bbfd1f0d4d68fdb7e0fef1f8dcc8d984c56aa17fccc3cfdbda": {
       "title": "Bijlage 5 Dienstverleningsovereenkomst Sportbedrijf Hoorn B.V.",
@@ -79116,7 +79132,7 @@
       "kw_sig": "4f53cda18c2b|0f634b72bc5fe70d5922f2455901062942aa676c6e6ab72fb5299ab4d1be4e08|Bijlage 5 Dienstverleningsovereenkomst Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0f634b72bc5fe70d5922f2455901062942aa676c6e6ab72fb5299ab4d1be4e08",
-      "content_checked": "2026-12-01T05:47:12+00:00"
+      "content_checked": "2026-12-01T12:02:20+00:00"
     },
     "d7cb5c4781e1cdb359bbcc702eaec92d96eaa2afdcc05b3f288ff12b8b19b84a": {
       "title": "Bijlage 6 Huurovereenkomst Sportbedrijf Hoorn",
@@ -79151,7 +79167,7 @@
       "kw_sig": "4f53cda18c2b|7c6b216a19dbf3826ca350085c164a44a5ca442eb93fd4db3af04a4d8969d246|Bijlage 6 Huurovereenkomst Sportbedrijf Hoorn|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7c6b216a19dbf3826ca350085c164a44a5ca442eb93fd4db3af04a4d8969d246",
-      "content_checked": "2026-12-01T05:47:13+00:00"
+      "content_checked": "2026-12-01T12:02:21+00:00"
     },
     "bc8c800d5b14b4ca5b427fe304151be0f27a6dc0995af1301d9b60bbeeb3c4a0": {
       "title": "Bijlage 7 Financiele einduitwerking Sportbedrijf Hoorn B.V.",
@@ -79186,7 +79202,7 @@
       "kw_sig": "4f53cda18c2b|a914bcfe2ca0e3f6e9de910add806b947cae2b9d5db626b7248840a86200c089|Bijlage 7 Financiele einduitwerking Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a914bcfe2ca0e3f6e9de910add806b947cae2b9d5db626b7248840a86200c089",
-      "content_checked": "2026-12-01T05:47:13+00:00"
+      "content_checked": "2026-12-01T12:02:22+00:00"
     },
     "46648919c4f2ce0474102258ac85e6ce3cf9400a5c2b24c35377dd194eb57134": {
       "title": "Bijlage 8 Begrotingswijziging",
@@ -79221,7 +79237,7 @@
       "kw_sig": "4f53cda18c2b|7556a14249d7a771d859af5b976f866dafe258aa3a17ebda436a6e9aec0b51ca|Bijlage 8 Begrotingswijziging|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7556a14249d7a771d859af5b976f866dafe258aa3a17ebda436a6e9aec0b51ca",
-      "content_checked": "2026-12-01T05:47:14+00:00"
+      "content_checked": "2026-12-01T12:02:24+00:00"
     },
     "200424296c24c142c7f827f91035be4c9d633df3b52bec3d64eeab023b1c0ebc": {
       "title": "Raadsvoorstel stadsstrand",
@@ -79256,7 +79272,7 @@
       "kw_sig": "4f53cda18c2b|6369e392797cb82e68c5ba213f198497ec611a66468f414c3b5fb83f7f5b607b|Raadsvoorstel stadsstrand|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.2 Verlichting stadsstrand (portefeuillehouder Dekker) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6369e392797cb82e68c5ba213f198497ec611a66468f414c3b5fb83f7f5b607b",
-      "content_checked": "2026-12-01T05:47:15+00:00"
+      "content_checked": "2026-12-01T12:02:25+00:00"
     },
     "1991735598057c3e12b1dba943ff0f6abcda8fa3e1a6cd6ee855462fc6de83b6": {
       "title": "Raadsbesluit stadsstrand",
@@ -79291,7 +79307,7 @@
       "kw_sig": "4f53cda18c2b|ed7549824a25cf4a0ae91981b8363e917262a611b6cc38f67269e45718368d9f|Raadsbesluit stadsstrand|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.2 Verlichting stadsstrand (portefeuillehouder Dekker) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ed7549824a25cf4a0ae91981b8363e917262a611b6cc38f67269e45718368d9f",
-      "content_checked": "2026-12-01T05:47:16+00:00"
+      "content_checked": "2026-12-01T12:02:30+00:00"
     },
     "28a2caf3ce5482f90993c80e361fb5feea254dcdaa8fa03d54837033070533a4": {
       "title": "Commissieadvies - Verlichting stadsstrand",
@@ -79326,7 +79342,7 @@
       "kw_sig": "4f53cda18c2b|c5c2042e5614ad85b3e586d162a36558b50fdcfa440370935f4cc532565e4848|Commissieadvies - Verlichting stadsstrand|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.2 Verlichting stadsstrand (portefeuillehouder Dekker) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "c5c2042e5614ad85b3e586d162a36558b50fdcfa440370935f4cc532565e4848",
-      "content_checked": "2026-12-01T05:47:16+00:00"
+      "content_checked": "2026-12-01T12:02:30+00:00"
     },
     "888eaecdc8db00974c1e155d450250ef535b01446837b2bb40dc434f0afdfaaa": {
       "title": "Bijlage 1. Onderzoek veilige toegankelijkheid fietsers, voetgangers stadsstrand in de avonduren",
@@ -98004,14 +98020,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "ok": true,
         "count": 149,
         "new": 0,
         "note": "Laatste 30 dagen: 149 van 149 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-01T11:46:18+00:00",
+        "checked": "2026-12-01T12:01:26+00:00",
         "ok": true,
         "count": 9,
         "new": 0,
@@ -98019,7 +98035,7 @@
         "note": "9 van 9 vergaderingen in venster bijgewerkt; 454 documenten bekend. Dekking: vergaderingen van 2026-10-02 t/m 2027-01-15 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-01T11:46:43+00:00",
+        "checked": "2026-12-01T12:01:45+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -98027,14 +98043,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 619, Brieven College 3025, Toezeggingen 1466, Amendementen 563, Artikel 36 vragen 1050, Moties 805, Overige acties raad 223, Overige vragen raad 428, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-01T11:46:44+00:00",
+        "checked": "2026-12-01T12:01:45+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-01T11:46:44+00:00",
+        "checked": "2026-12-01T12:01:45+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -98049,25 +98065,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-01T11:46:44+00:00",
+        "checked": "2026-12-01T12:01:45+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-01T11:47:17+00:00",
+        "checked": "2026-12-01T12:02:30+00:00",
         "ok": true,
-        "count": 11,
+        "count": 28,
         "errors": 0,
-        "note": "11 documenten gecontroleerd (5 pdf), 1098 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "28 documenten gecontroleerd (20 pdf), 1098 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-01T11:47:17+00:00",
+        "checked": "2026-12-01T12:02:30+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-01T11:47:17+00:00",
+        "checked": "2026-12-01T12:02:30+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -98084,7 +98100,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -98118,7 +98134,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -98135,7 +98151,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -98149,7 +98165,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -98165,7 +98181,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -98257,7 +98273,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -98278,7 +98294,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -98298,7 +98314,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -98319,7 +98335,7 @@
         ]
       },
       "894a0935-bc4d-4f60-8128-2cd4ec49e44c": {
-        "checked": "2026-12-01T11:45:30+00:00",
+        "checked": "2026-12-01T12:01:00+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-10-06",
@@ -98414,7 +98430,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-01T11:30:44+00:00"
+      "hoorn": "2026-12-01T12:01:03+00:00"
     },
     "reports": {
       "hoorn": {
