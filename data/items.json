@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "6671ff6f64124d92876da25982811d257bf25dd2efb5a538c4af14d3462439da": {
+      "title": "Van muizen in de herfst tot wespen in de zomer: ongedierte in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEVIMUIxWlFreU5od0FfYTZZdGlIS3NtNGE0eDFmOVBrRzI0VzBEWDlCVkgxc2Y5eE56VDZYVW14dVlVaFJDbUpTdllWQXkwQnhzd0NqdnY3UDBzWS12TTZsMmxIbjVYTGZ0TzhwRm1iczcyaWlncVlVaVhvQk5DSzR6bi11SHQ3bFVXREJteWNzRDl3a3N1eFRtR0E2VEVMOTFyLWxLOA?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-04T21:32:00+00:00",
+      "updated": "2026-12-04T21:32:00+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Hoornsdagblad.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-04",
+      "doc_date": "2026-12-04",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-04T13:08+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Van muizen in de herfst tot wespen in de zomer: ongedierte in Hoorn|"
+    },
+    "5b88dc1fb61968c2822db4c50962f167d9f78f4702c6b09502b27c8d997894a2": {
+      "title": "Raadsvergaderingen op 8 en 10 december: voorkeurslocaties, verlichting stadsstrand, belastingen en sportbedrijf",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcWEyQS1XWGhUazU2cjhTeTFIVTlxS3dYREdrdDlWQTlKVmhSRDFkcUJ4Xzg1U0NKYk9NU1NrOGJ6RTVKczNmVzIzZWdEUjlyb2ZaeWNoZnItcFF1Q01xYlF6UFBVN29fZExnZUdEejFiTTNqSGEyUHliWGlGYnd6ZVBUbTQyMlA4MjZFUlBaaDl2cklyZHlYckZKc09tRlUzdzQxal8zQUh2TTl2NmItQWJ4M3R0VzBYQXRPYzNDSHBvZ1NTckxfeVF3OUMzODJyMFdDdkd3?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-04T21:32:00+00:00",
+      "updated": "2026-12-04T21:32:00+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Westfriesland Praat",
+      "media_match": "tekst",
+      "last_seen": "2026-12-04",
+      "doc_date": "2026-12-04",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-04T09:09+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Raadsvergaderingen op 8 en 10 december: voorkeurslocaties, verlichting stadsstrand, belastingen en sportbedrijf|"
+    },
     "1156f382438af76f3bb80a63226fb7563437921a58f321f21866ce988a3929cc": {
       "title": "Motie HC EH - George Marshallweg",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/b9853b30-2a69-404a-ae8c-02d3bde6473e",
@@ -923,7 +963,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b613db1a-3c59-49dd-afce-86c50cf7eb6e"
         }
       ],
-      "content_checked": "2026-12-04T15:17:06+00:00",
+      "content_checked": "2026-12-04T21:32:25+00:00",
       "kw_sig": "4f53cda18c2b|1b6cbdcba956d2670b637792358cdc5df5fbdaa4450961d0c8f52c48a5b63ecc|Motie HC - Sportverenigingen|Moties · Ingediend bij Griffie · nog open"
     },
     "d81b39f6c992869aec604322f01901340389d09f36b7bb8b83b82c76384fdc69": {
@@ -958,7 +998,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c4858775-4e81-492b-a218-1c6e96a74cdc"
         }
       ],
-      "content_checked": "2026-12-04T15:17:08+00:00",
+      "content_checked": "2026-12-04T21:32:29+00:00",
       "kw_sig": "4f53cda18c2b|40f850ed1663aa1bd9faa87a6d6f463d1cfb39b0e5b81bbc64b0e462775ab034|Motie EH - Toeristenbelasting|Moties · Ingediend bij Griffie · nog open"
     },
     "91fa4400309bb6fe908e35bc18c65c2fbf65cff582d6c1aa7ec403574a1ec9af": {
@@ -15479,7 +15519,7 @@
       "kw_sig": "4f53cda18c2b|619f2eed86d5b964d570c43efe0e8b56a551e9fa6dadb258a032213b2fd4bd1a|Gratis castratie en chippen van katten voor inwoners met laag inkomen|<p>Inwoners van Hoorn met een laag inkomen kunnen hun kat gratis laten castreren of steriliseren. Daarbij is het ook mogelijk om de kat gratis te laten chippen, in combinatie met de castratie/sterilisatie.</p>",
       "missing_count": 0,
       "text_hash": "619f2eed86d5b964d570c43efe0e8b56a551e9fa6dadb258a032213b2fd4bd1a",
-      "content_checked": "2026-12-03T21:16:05+00:00",
+      "content_checked": "2026-12-04T21:32:03+00:00",
       "changes": [
         {
           "at": "2026-11-26T14:01:49+00:00",
@@ -15526,7 +15566,7 @@
       "kw_sig": "4f53cda18c2b|83f3d7abb94bdc2742a4d0a44ce89ff69c187e3adeef931326aabb348ac67d50|Gemeenteraad heeft begroting 2027 vastgesteld|<p>De gemeenteraad heeft op 10 november de begroting voor het komende jaar vastgesteld. 23 raadsleden stemden vóór en 11 raadsleden tegen. Er werden 11 moties aangenomen en 1 amendement.</p>",
       "missing_count": 0,
       "text_hash": "83f3d7abb94bdc2742a4d0a44ce89ff69c187e3adeef931326aabb348ac67d50",
-      "content_checked": "2026-12-03T21:16:06+00:00",
+      "content_checked": "2026-12-04T21:32:04+00:00",
       "changes": [
         {
           "at": "2026-11-26T14:01:49+00:00",
@@ -64712,7 +64752,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6b69b27b-6702-44c6-8a2d-32e438fee106"
         }
       ],
-      "content_checked": "2026-12-03T21:16:09+00:00"
+      "content_checked": "2026-12-04T21:32:05+00:00"
     },
     "37a9536f709ee1f7bd146de7ea20bd8bfb5c04d0ede4c43ca1b9f2a16f53b86c": {
       "title": "Overige vragen PRO en Partij voor de Dieren over ketikoti",
@@ -103006,14 +103046,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "ok": true,
         "count": 165,
         "new": 0,
         "note": "Laatste 30 dagen: 165 van 165 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-04T21:15:49+00:00",
+        "checked": "2026-12-04T21:31:24+00:00",
         "ok": true,
         "count": 9,
         "new": 0,
@@ -103021,7 +103061,7 @@
         "note": "9 van 9 vergaderingen in venster bijgewerkt; 480 documenten bekend. Dekking: vergaderingen van 2026-10-05 t/m 2027-01-18 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-04T21:16:04+00:00",
+        "checked": "2026-12-04T21:31:59+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -103029,16 +103069,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 620, Brieven College 3026, Toezeggingen 1466, Amendementen 567, Artikel 36 vragen 1052, Moties 807, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-04T21:16:04+00:00",
+        "checked": "2026-12-04T21:31:59+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-04T21:16:04+00:00",
+        "checked": "2026-12-04T21:32:02+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 71,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -103051,25 +103093,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-04T21:16:04+00:00",
+        "checked": "2026-12-04T21:32:02+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-04T21:16:19+00:00",
+        "checked": "2026-12-04T21:32:29+00:00",
         "ok": true,
-        "count": 8,
+        "count": 5,
         "errors": 0,
-        "note": "8 documenten gecontroleerd (5 pdf), 1139 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "5 documenten gecontroleerd (0 pdf), 1139 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-04T21:16:19+00:00",
+        "checked": "2026-12-04T21:32:29+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-04T21:16:19+00:00",
+        "checked": "2026-12-04T21:32:29+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -103086,7 +103128,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -103120,7 +103162,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -103137,7 +103179,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -103151,7 +103193,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -103167,7 +103209,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -103259,7 +103301,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -103280,7 +103322,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -103300,7 +103342,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -103321,7 +103363,7 @@
         ]
       },
       "894a0935-bc4d-4f60-8128-2cd4ec49e44c": {
-        "checked": "2026-12-04T21:15:27+00:00",
+        "checked": "2026-12-04T21:30:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-10-06",
@@ -103416,7 +103458,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-04T21:00:50+00:00"
+      "hoorn": "2026-12-04T21:30:44+00:00"
     },
     "reports": {
       "hoorn": {
