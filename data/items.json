@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "e983883c8d5ede6ebf097496da3d33e8926ef0d2c56df7e9885d2cb619b0f919": {
+      "title": "Vraagtekens bij haalbaarheid asielplannen Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSkhINTlyME1JVmplWExOeDlFMk54TmNEZUZkaVV3UVAwX3Y3S29wX2hDVmJyVDdMbXk2Y01XVXBTS2xVM0ExQTNYNW1rX0dBbWFlNENiMFB0dXJmeWdJMVhycHY3TDY5MndfRWk1UTJqUGYzZEI0SFd4MkdNUnBqZlVxTDZ6ZG02TlRfckZtb2ZsekptMUhwM2huX282VUdoLUdXSkQzZlpoWmdfU3ppRUlvQlo4ZkhoN0FR?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-07T04:31:24+00:00",
+      "updated": "2026-12-07T04:31:24+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-07",
+      "doc_date": "2026-12-07",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-07T05:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Vraagtekens bij haalbaarheid asielplannen Hoorn|"
+    },
+    "a8fb1137e363cb21734f7de7e167328d2deed560ee4c25cc77419ca6f1a757f8": {
+      "title": "Garage Dijklander Ziekenhuis in Hoorn gaat maanden dicht voor medewerkers. Patiënten en bezoekers krijgen voorrang door tijdelijke maatregel",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNaEM5WC1hMDBpSnlFbHNPZWxYODdONXJWcnlHRXBLNEt0c0p1MG5aVlFsSlJaSDBxdVdLdGMwaEJ4em9zcDJxenZWNEwtaFlITi1CM09SMDNCXzU4Um5uU01XbXZiUnM3Y0ZFTzkxVkVSU1lLV1l6Q0RoUTJaUEtEYllwTFFBa0hRQTZxYzFBVEZuTVNCVndBNVBQSXBQNmIzRmk5Tmg3NWhUNVBvY1RWa242UWU4dExJQzVROGhldWd3TVo3ZkVmaTM3dFRyaTA1VnNUVTdPZGV6SHhuNE53eDFGVkdRTUgxeHJUX3hkUkYxTGQ0NmxDanVsWEhVN0JhRWY2enJKcElmRmRwV2EtM0YyZHBuUF9SclBjSEYtQTZ2cHJVUFVPbzRwT29NYlJYSU9yTVY4Zw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-07T04:31:24+00:00",
+      "updated": "2026-12-07T04:31:24+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-07",
+      "doc_date": "2026-12-07",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-07T05:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Garage Dijklander Ziekenhuis in Hoorn gaat maanden dicht voor medewerkers. Patiënten en bezoekers krijgen voorrang door tijdelijke maatregel|"
+    },
     "437e3d0ed0d4a149713526b5112c8c2aee003b5d241c099b7137e2060bdab59c": {
       "title": "Brand in prullenbak op toilet van trein bij station Enkhuizen",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSGlFMWVJeklsYTdKcUdyUzY2MWdJaC1DV2hGdnE3NHVKUHFkck81V2FvQzNxZHdJRU92cFhoUXAteVhRczhReVREZC1VWW82QTlCY1dvUUpTb3JoclowdkNVOEg3VTRVT081Rnc2TmsydzBpZHYzRTlLTUpQczFyd3FNX2dPZU5GOThKdTcwTFRoQXM1d3R6aEg0OTg3QV9JZDJfZ0J5OU5oMHJlOUdiVERR?oc=5",
@@ -103533,12 +103573,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T04:16:36+00:00",
-        "ok": false,
-        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Hoorn%22+AND+dt.available%3E%3D2026-11-07&maximumRecords=1"
+        "checked": "2026-12-07T04:30:42+00:00",
+        "ok": true,
+        "count": 140,
+        "new": 0,
+        "note": "Laatste 30 dagen: 140 van 140 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T04:16:59+00:00",
+        "checked": "2026-12-07T04:31:05+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -103546,7 +103588,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 480 documenten bekend. Dekking: vergaderingen van 2026-10-08 t/m 2027-01-21 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-07T04:17:11+00:00",
+        "checked": "2026-12-07T04:31:23+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -103554,16 +103596,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 620, Brieven College 3026, Toezeggingen 1466, Amendementen 567, Artikel 36 vragen 1052, Moties 807, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-07T04:17:12+00:00",
+        "checked": "2026-12-07T04:31:23+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-07T04:17:12+00:00",
+        "checked": "2026-12-07T04:31:26+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 30,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -103576,25 +103620,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-07T04:17:12+00:00",
+        "checked": "2026-12-07T04:31:26+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-07T04:17:33+00:00",
+        "checked": "2026-12-07T04:31:26+00:00",
         "ok": true,
-        "count": 20,
+        "count": 0,
         "errors": 0,
-        "note": "20 documenten gecontroleerd (16 pdf), 1136 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 1136 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-07T04:17:33+00:00",
+        "checked": "2026-12-07T04:31:26+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-07T04:17:33+00:00",
+        "checked": "2026-12-07T04:31:26+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -103611,7 +103655,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -103645,7 +103689,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -103662,7 +103706,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -103676,7 +103720,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -103692,7 +103736,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -103784,7 +103828,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -103805,7 +103849,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -103825,7 +103869,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-07T04:16:36+00:00",
+        "checked": "2026-12-07T04:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -103941,7 +103985,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-07T04:00:57+00:00"
+      "hoorn": "2026-12-07T04:30:44+00:00"
     },
     "reports": {
       "hoorn": {
