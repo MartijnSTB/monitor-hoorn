@@ -3,6 +3,54 @@
     "hoorn"
   ],
   "items": {
+    "b29838b707ffb8737d6845ce2f8656bf444334850afa64a6bcde03206739314e": {
+      "title": "Verlichting fietspad stadsstrand",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/ad9fa0cf-802e-4000-a6d7-b8b32b86a0f8",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-27T16:01:19+00:00",
+      "updated": "2026-12-07T19:46:42+00:00",
+      "last_change": "2026-12-07T19:46:42+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Toezeggingen",
+      "kind": "overzichtsitem",
+      "rapport": "Toezeggingen",
+      "last_seen": "2026-12-07",
+      "doc_date": "2026-11-17",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "Diana Dekker",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "54bdd27b8dc07173b0403a93226ffde357566dbca544812608e51fe7ebcb379f",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief97505 (3033490)"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief97505 (3033490)",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4105ddc9-76df-48d2-9cea-5d082bd35d75"
+        }
+      ],
+      "content_checked": "2026-12-07T19:46:42+00:00",
+      "kw_sig": "4f53cda18c2b|54bdd27b8dc07173b0403a93226ffde357566dbca544812608e51fe7ebcb379f|Verlichting fietspad stadsstrand|Toezeggingen",
+      "report_pass": "2026-12-07T00:01:32+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T19:46:42+00:00",
+          "type": "Bijlage toegevoegd",
+          "summary": "nieuwe bijlage: Raadsbrief97505 (3033490); 81 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Onderwerp: afdoening toezeggingen ARC 17 november verlichten stadsstrand",
+            "Tijdens de algemene raadscommissie op 17 november heb ik bij de behandeling van het raadsvoorstel",
+            "over de verlichting van het stadsstrand en de Koepelkerk drie toezeggingen gedaan. ln deze brief ga ik"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Bijlage toegevoegd"
+    },
     "10fdf5332e20e50ffed60db4a147a65ecad0ee0be557c4a43bbdec4dab3ff4a2": {
       "title": "Oprichten sportbedrijf",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/ebb1f66c-bceb-4ea2-ac2c-dca9ff883b6d",
@@ -2791,7 +2839,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "267da8fd4f6ed5448130dab364326f9f62775030d35f3e2698d0375b31fd7d15",
-      "content_checked": "2026-12-07T13:16:17+00:00",
+      "content_checked": "2026-12-07T19:46:51+00:00",
       "kw_sig": "4f53cda18c2b|267da8fd4f6ed5448130dab364326f9f62775030d35f3e2698d0375b31fd7d15|Bezwaar inwoner - Verlichting op het stadstrand|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "64a1a3f3ed56fbd9e577d72af4a9ffe0b2fe0e8d8cb287b5a0c69f5842cee42b": {
@@ -7498,7 +7546,7 @@
       "kw_sig": "4f53cda18c2b|ea0fea03c3e624f30d8edefbbf39a1d5b06334c91b3b5077ed1e66285d95116e|Commissievergadering dinsdag 24 november|<p>Op dinsdag 24 november 2026 vergadert de raadscommissie in de raadzaal van het stadhuis. Het college vraagt om uitstel voor de herijking subsidies, om een reactie op de belastingverordeningen en op de Hoornse bijdrage aan een ontwikkelingsdocument over de regio Noord-Holland Noord.</p>",
       "missing_count": 0,
       "text_hash": "ea0fea03c3e624f30d8edefbbf39a1d5b06334c91b3b5077ed1e66285d95116e",
-      "content_checked": "2026-12-06T19:46:04+00:00",
+      "content_checked": "2026-12-07T19:46:32+00:00",
       "changes": [
         {
           "at": "2026-11-26T13:32:43+00:00",
@@ -9448,7 +9496,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1c852d38-c2ba-4dc6-9ee2-69fac113ba71"
         }
       ],
-      "content_checked": "2026-12-07T13:16:48+00:00",
+      "content_checked": "2026-12-07T19:47:13+00:00",
       "kw_sig": "4f53cda18c2b|79e3610063cf1fa014bd47cea55c9ef319d43bfd6677fac8c6310f4d06f228b2|Raadsbrief Warmteplan streektuinen|Brieven College",
       "changes": [
         {
@@ -12252,7 +12300,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/57b09e03-651a-4a99-a6c0-839a398fb783"
         }
       ],
-      "content_checked": "2026-12-07T13:16:42+00:00",
+      "content_checked": "2026-12-07T19:47:02+00:00",
       "kw_sig": "4f53cda18c2b|6f7c17b8e581a0c330d1eb6924e643996cf54f1aac7a3628eed8ecf6ade0cf35|Raadsbrief Sportbedrijf naar aanleiding van de raadscommissie 17 november|Brieven College",
       "report_pass": "2026-12-07T00:01:32+00:00"
     },
@@ -12283,7 +12331,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef",
-      "content_checked": "2026-12-07T13:16:42+00:00",
+      "content_checked": "2026-12-07T19:47:03+00:00",
       "kw_sig": "4f53cda18c2b|ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef|Beantwoording technische vragen HOOP!|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft)"
     },
     "81fd4293c85df511651c9388a9c66376db156db9b3bd33b17fd206a9e09178db": {
@@ -12343,7 +12391,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
       "missing_count": 0,
       "text_hash": "2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9",
-      "content_checked": "2026-12-07T13:16:36+00:00",
+      "content_checked": "2026-12-07T19:46:53+00:00",
       "kw_sig": "4f53cda18c2b|2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9|Bijlage 1 Maatschappelijke opdracht Sportbedrijf|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V."
     },
     "948ffb02244c0bd0a6a9a9246e3ed14a2d22db828b37bf25b8016579790f1426": {
@@ -12373,7 +12421,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
       "missing_count": 0,
       "text_hash": "8bc7271f1625ae276f0172dbdfa4f0bad556c66945493418d4d8e11241dbed24",
-      "content_checked": "2026-12-07T13:16:37+00:00",
+      "content_checked": "2026-12-07T19:46:53+00:00",
       "kw_sig": "4f53cda18c2b|8bc7271f1625ae276f0172dbdfa4f0bad556c66945493418d4d8e11241dbed24|Raadsbrief schriftelijke beantwoording naar aanleiding van de raadscommissie 17 november|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V."
     },
     "aafbb86889b4a9aa612ee679b93d82a5e22940ae9a7fa50b23de9390836c2f1a": {
@@ -12433,7 +12481,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "e3e1c8d9d94017e76885eba9351295d84c5788bd1899eea12d2b944a68b31fe8",
-      "content_checked": "2026-12-07T13:16:39+00:00",
+      "content_checked": "2026-12-07T19:46:58+00:00",
       "kw_sig": "4f53cda18c2b|e3e1c8d9d94017e76885eba9351295d84c5788bd1899eea12d2b944a68b31fe8|Technische 4e set vragen FvD|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "d68d1d4ddf7e97a087d2e50758713e1c79b2d00b7238cf483ad4a2e760b3f298": {
@@ -12944,7 +12992,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "5d2ffe09cd7712f2f09f1b45187e2684c385d23b44c8bbfbce1b1dbf408735f3",
-      "content_checked": "2026-12-07T13:16:38+00:00",
+      "content_checked": "2026-12-07T19:46:54+00:00",
       "kw_sig": "4f53cda18c2b|5d2ffe09cd7712f2f09f1b45187e2684c385d23b44c8bbfbce1b1dbf408735f3|Brief inwoner - Bezwaren tbv locatieonderzoek Middelweg/Venneweg|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "c58f74f2a2958446d9446ce0712fe90117a3258752a6fbea1f621a9d1100f751": {
@@ -12974,7 +13022,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "3c5b743131a9ac07a5a390fbbfa535a4f8576327a3b83a64932fd16d9dc66f44",
-      "content_checked": "2026-12-07T13:16:39+00:00",
+      "content_checked": "2026-12-07T19:46:57+00:00",
       "kw_sig": "4f53cda18c2b|3c5b743131a9ac07a5a390fbbfa535a4f8576327a3b83a64932fd16d9dc66f44|Brief inwoner - Bezwaarzorgen om het AZC op de Blauwe Berg|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "9d0b5b7d7c245ad49c758eaee1e66601f8a3ae84353f8dbcbf73cbf1d072b601": {
@@ -16669,33 +16717,6 @@
       "doc_date_label": "openbaar gemaakt",
       "last_seen": "2026-11-27",
       "kw_sig": "4f53cda18c2b||Besluit van de Staatssecretaris van Justitie en Veiligheid van 17 november 2026 nr. BOACAT2026/077, tot wijziging van het Besluit buitengewoon opsporingsambtenaar gemeente Hoorn 2023 van 5 juli 2023, kenmerk BOACAT2023/033|ministerie van Binnenlandse Zaken en Koninkrijksrelaties"
-    },
-    "b29838b707ffb8737d6845ce2f8656bf444334850afa64a6bcde03206739314e": {
-      "title": "Verlichting fietspad stadsstrand",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/ad9fa0cf-802e-4000-a6d7-b8b32b86a0f8",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-27T16:01:19+00:00",
-      "updated": "2026-11-27T16:01:19+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Toezeggingen",
-      "kind": "overzichtsitem",
-      "rapport": "Toezeggingen",
-      "last_seen": "2026-12-07",
-      "doc_date": "2026-11-17",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "Diana Dekker",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "e3240f63442c8bb9a4d883445f6b5f6b4e0cc3ada632170fd7ce0a757e66542a",
-      "text_v": 2,
-      "bijlagen_titels": [],
-      "bijlagen": [],
-      "content_checked": "2026-12-06T19:46:06+00:00",
-      "kw_sig": "4f53cda18c2b|e3240f63442c8bb9a4d883445f6b5f6b4e0cc3ada632170fd7ce0a757e66542a|Verlichting fietspad stadsstrand|Toezeggingen",
-      "report_pass": "2026-12-07T00:01:32+00:00"
     },
     "f094aab5bab4cb2c39b87499726e13eab7c30f9421ffe1958e2789dd0f7135f6": {
       "title": "Tussen de profs op het natuurijs: docent Bram uit Hoorn doet het erbij",
@@ -67167,7 +67188,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/61c600a8-dab7-4728-8c37-adcba75d5e1f"
         }
       ],
-      "content_checked": "2026-12-07T13:31:40+00:00"
+      "content_checked": "2026-12-07T19:47:22+00:00"
     },
     "8cb8e4f4aa63803fb5976923a0e66c3be2eea69ea3eb13bb9b731a7663f173fc": {
       "title": "Tussenbericht verkenningsfase",
@@ -88097,7 +88118,7 @@
       "kw_sig": "4f53cda18c2b|1afc1a7499a342a932495059a577d8112b504b52d0662cace9559270ab05fa7c|Beantwoording technische vragen EH RAAD|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.2 Verlichting stadsstrand (portefeuillehouder Dekker) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1afc1a7499a342a932495059a577d8112b504b52d0662cace9559270ab05fa7c",
-      "content_checked": "2026-12-06T19:45:55+00:00"
+      "content_checked": "2026-12-07T19:46:20+00:00"
     },
     "e87e0c561cccc226515dc51086c30353527d788f4b5625ebf3366e10732fc66c": {
       "title": "Raadsvoorstel verordening stimuleringsregeling wonen boven en in winkels",
@@ -88132,7 +88153,7 @@
       "kw_sig": "4f53cda18c2b|af2b8cb19ec7b13fa958431d603050fcce0a1983fdedf763889ce4e4c81f348d|Raadsvoorstel verordening stimuleringsregeling wonen boven en in winkels|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.1 Verordening stimuleringsregeling wonen boven en in winkels (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "af2b8cb19ec7b13fa958431d603050fcce0a1983fdedf763889ce4e4c81f348d",
-      "content_checked": "2026-12-06T19:45:57+00:00"
+      "content_checked": "2026-12-07T19:46:22+00:00"
     },
     "6667f976e61e798de3821c86484043e551b4d57b340a9c89efc2f3ee28da7d32": {
       "title": "Raadsbesluit verordening stimuleringsregeling wonen boven en in winkels",
@@ -88167,7 +88188,7 @@
       "kw_sig": "4f53cda18c2b|bb69f28f2a8bfeee6fe8ab2e0b71d38a4184fab63f7db964a5e35340b8863454|Raadsbesluit verordening stimuleringsregeling wonen boven en in winkels|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.1 Verordening stimuleringsregeling wonen boven en in winkels (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "bb69f28f2a8bfeee6fe8ab2e0b71d38a4184fab63f7db964a5e35340b8863454",
-      "content_checked": "2026-12-06T19:45:57+00:00"
+      "content_checked": "2026-12-07T19:46:22+00:00"
     },
     "ddd5823ef8724141580dfe9f7f84ca33e82575566da06c5e61d15232d5e67368": {
       "title": "Commissieadvies - Verordening stimuleringsregeling wonen boven en in winkels",
@@ -88202,7 +88223,7 @@
       "kw_sig": "4f53cda18c2b|33ef5d698c548d8a29dcb87a776aff3cb201ea2ae7d8360d3f7d26e76650eb09|Commissieadvies - Verordening stimuleringsregeling wonen boven en in winkels|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.1 Verordening stimuleringsregeling wonen boven en in winkels (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "33ef5d698c548d8a29dcb87a776aff3cb201ea2ae7d8360d3f7d26e76650eb09",
-      "content_checked": "2026-12-06T19:45:58+00:00"
+      "content_checked": "2026-12-07T19:46:23+00:00"
     },
     "4c3a6ffd829ff36dc39728034e734e017544fddb04ffc6a86e7cd4d696944f8a": {
       "title": "Beantwoording technische vragen SP",
@@ -88237,7 +88258,7 @@
       "kw_sig": "4f53cda18c2b|7b533ff29f808578225e5791da5e361cabf3c0b5dea743719313fc29d7869767|Beantwoording technische vragen SP|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.1 Verordening stimuleringsregeling wonen boven en in winkels (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7b533ff29f808578225e5791da5e361cabf3c0b5dea743719313fc29d7869767",
-      "content_checked": "2026-12-06T19:45:58+00:00"
+      "content_checked": "2026-12-07T19:46:24+00:00"
     },
     "423f6f5d83ba324d8c835bdc828444b4d5737a322e661bf6889a14612beede03": {
       "title": "Raadsvoorstel statutenwijziging Stichting SCIO voor Opvang en Onderwijs",
@@ -88272,7 +88293,7 @@
       "kw_sig": "4f53cda18c2b|4b3adc7e92e17a0872266a3644c1906942be6cf44de91a37fb9784aa70124904|Raadsvoorstel statutenwijziging Stichting SCIO voor Opvang en Onderwijs|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.2 Statutenwijziging Stichting SCIO voor Opvang en Onderwijs (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4b3adc7e92e17a0872266a3644c1906942be6cf44de91a37fb9784aa70124904",
-      "content_checked": "2026-12-06T19:45:59+00:00"
+      "content_checked": "2026-12-07T19:46:26+00:00"
     },
     "4bd565bd9bf7083f227e2306db37560138058f032e182f2a9012209563c82e4f": {
       "title": "Raadsbesluit statutenwijziging SCIO voor Opvang en Onderwijs",
@@ -88307,7 +88328,7 @@
       "kw_sig": "4f53cda18c2b|ef32ff227d45ebc1bbb7b60a01d87ad53efaec028e091e8c98d75328b50e6694|Raadsbesluit statutenwijziging SCIO voor Opvang en Onderwijs|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.2 Statutenwijziging Stichting SCIO voor Opvang en Onderwijs (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ef32ff227d45ebc1bbb7b60a01d87ad53efaec028e091e8c98d75328b50e6694",
-      "content_checked": "2026-12-06T19:46:00+00:00"
+      "content_checked": "2026-12-07T19:46:26+00:00"
     },
     "acfbf1cf01e133d8d2a5e3f58d7289afe3a9c3b53e6bad36b193f47edbec6b2b": {
       "title": "Commissieadvies - Statutenwijziging Stichting SCIO voor Opvang en Onderwijs",
@@ -88342,7 +88363,7 @@
       "kw_sig": "4f53cda18c2b|0ae812704c5f219b972da03ddc51ce8a65eae7b5c79c3f5bbfd47d5369570b0b|Commissieadvies - Statutenwijziging Stichting SCIO voor Opvang en Onderwijs|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.2 Statutenwijziging Stichting SCIO voor Opvang en Onderwijs (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0ae812704c5f219b972da03ddc51ce8a65eae7b5c79c3f5bbfd47d5369570b0b",
-      "content_checked": "2026-12-06T19:46:01+00:00"
+      "content_checked": "2026-12-07T19:46:27+00:00"
     },
     "544a4008800293a8f4317df1e5903f3d893b4f6c3d9b0b133083c645f99d76a5": {
       "title": "Bijlage 1 Statuten SCIO Groep",
@@ -88377,7 +88398,7 @@
       "kw_sig": "4f53cda18c2b|cdc2ea801be49a68d025a103145957588365acf00bd84fb0af5dab6b05f921dc|Bijlage 1 Statuten SCIO Groep|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.2 Statutenwijziging Stichting SCIO voor Opvang en Onderwijs (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cdc2ea801be49a68d025a103145957588365acf00bd84fb0af5dab6b05f921dc",
-      "content_checked": "2026-12-06T19:46:03+00:00"
+      "content_checked": "2026-12-07T19:46:29+00:00"
     },
     "45e1a0d99ed3db58d535071ca3d35c3fd02c928b1416d9dbc1eba87f938432d0": {
       "title": "Bijlage 2 CONCEPT Akte van statutenwijziging Stichting Scio Groep opvang onderwijs",
@@ -88412,7 +88433,7 @@
       "kw_sig": "4f53cda18c2b|f618cd5092bc17687dcb5bc405b884f71f3780c35cab7e44a919b33dbe496fae|Bijlage 2 CONCEPT Akte van statutenwijziging Stichting Scio Groep opvang onderwijs|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 6.2 Statutenwijziging Stichting SCIO voor Opvang en Onderwijs (portefeuillehouder Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f618cd5092bc17687dcb5bc405b884f71f3780c35cab7e44a919b33dbe496fae",
-      "content_checked": "2026-12-06T19:46:03+00:00"
+      "content_checked": "2026-12-07T19:46:31+00:00"
     },
     "a344b7fc66685b256bc38e113c16c790dcadf62c07924b65586010dfd99828d1": {
       "title": "Algemene Raadscommissie dinsdag 24 november 2026",
@@ -106450,14 +106471,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "ok": true,
         "count": 151,
         "new": 0,
         "note": "Laatste 30 dagen: 151 van 151 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-07T19:33:56+00:00",
+        "checked": "2026-12-07T19:46:02+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -106465,7 +106486,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 508 documenten bekend. Dekking: vergaderingen van 2026-10-08 t/m 2027-01-21 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-07T19:34:30+00:00",
+        "checked": "2026-12-07T19:46:19+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -106473,14 +106494,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 620, Brieven College 3026, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1052, Moties 812, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-07T19:34:31+00:00",
+        "checked": "2026-12-07T19:46:19+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-07T19:34:31+00:00",
+        "checked": "2026-12-07T19:46:19+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -106495,25 +106516,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-07T19:34:31+00:00",
+        "checked": "2026-12-07T19:46:19+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-07T19:35:46+00:00",
-        "ok": false,
-        "count": 49,
-        "errors": 1,
-        "note": "49 documenten gecontroleerd (47 pdf), 1183 gevolgd (alle gemeenten), 10 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-07T19:47:22+00:00",
+        "ok": true,
+        "count": 22,
+        "errors": 0,
+        "note": "22 documenten gecontroleerd (17 pdf), 1183 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-07T19:35:46+00:00",
+        "checked": "2026-12-07T19:47:22+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-07T19:35:46+00:00",
+        "checked": "2026-12-07T19:47:22+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -106530,7 +106551,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -106564,7 +106585,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -106581,7 +106602,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -106595,7 +106616,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -106611,7 +106632,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -106703,7 +106724,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -106724,7 +106745,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -106744,7 +106765,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-07T19:33:33+00:00",
+        "checked": "2026-12-07T19:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
