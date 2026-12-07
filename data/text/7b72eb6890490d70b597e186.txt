@@ -1,0 +1,685 @@
+QUICKSCAN FLORA EN FAUNA
+CYRIACUSKERK te HOORN
+In verband met het aanlichten van de voorgevel en koepel
+QUICKSCAN FLORA EN FAUNA
+CYRIACUSKERK te HOORN
+In verband met het aanlichten van de voorgevel en
+koepel
+Opdrachtgever:
+Gemeente Hoorn
+De heer E. van Boven
+Projectnummer : P24000365
+Datum : 24 april 2025
+Projectleider : L.
+Kee
+Controle : P.M.A. van der Wielen
+Paraaf :
+Jonge Voolweg 11
+1521 RH Wormerveer
+Telefoon: 088 472 05 55
+E-mail: info@groenadviesamsterdam.nl
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 2 van 18
+INHOUDSOPGAVE :
+1 INLEIDING ............................................................................................................................
+3
+1.1 Aanleiding voor het onderzoek ....................................................................................
+3
+1.2 Doel van het onderzoek ...............................................................................................
+3
+1.3 Geldigheid rapportage .................................................................................................
+3
+1.4 Leeswijzer ....................................................................................................................
+3
+2 HET ONDERZOEKSGEBIED ...............................................................................................
+4
+2.1 Ligging in de regio ........................................................................................................
+4
+2.2 Gebiedsbeschrijving .....................................................................................................
+5
+2.3 Voorgenomen ingreep .................................................................................................
+7
+3 WERKWIJZE ........................................................................................................................
+8
+3.1 Literatuurstudie ............................................................................................................
+8
+3.2 Veldbezoek ..................................................................................................................
+8
+4 GEBIEDSBESCHERMING ...................................................................................................
+9
+4.1 Natura 2000 .................................................................................................................
+9
+4.2 Natuurnetwerk Nederland ..........................................................................................
+10
+4.3 Bijzonder Provinciaal Landschap ...............................................................................
+11
+4.4 Houtopstanden ...........................................................................................................
+11
+5 SOORTBESCHERMING ....................................................................................................
+11
+6 CONCLUSIES ....................................................................................................................
+14
+6.1 Gebiedsbescherming .................................................................................................
+14
+6.2 Soortbescherming ......................................................................................................
+14
+6.3 Zorgplicht ...................................................................................................................
+15
+6.4 Vereiste acties ...........................................................................................................
+15
+BIJLAGE 1 ...................................................................................................................................
+16
+BIJLAGE 2 ...................................................................................................................................
+17
+BIJLAGE 3 ...................................................................................................................................
+18
+Dit product van Groenadvies Amsterdam BV mag alleen geheel of gedeeltelijk worden vermenigvuldigd, openbaar
+gemaakt of ter beschikking van derden worden gesteld, na toestemming van Groenadvies Amsterdam BV en met
+bronvermelding.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 3 van 18
+1 INLEIDING
+1.1 Aanleiding voor het onderzoek
+Gemeente Hoorn wil de H.H.
+Cyriacus en Franciscuskerk, net als de
+overige kerken in het centrum van Hoorn, gaan aanlichten.
+Het betreft
+minimaal de voorzijde en de koepel
+1.2 Doel van het onderzoek
+Om de wettelijke vereiste (specifieke) zorgplicht te betrachten in het
+kader van de Omgevingswet (artikel 11.27, Bal) is opdracht gegeven
+een quickscan uit te voeren naar mogelijke knelpunten tussen het
+voorliggende plan en genoemde wet.
+Tevens wordt getoetst op
+provinciaal en gemeentelijk beleid.
+Hiervoor zijn als eerste stap de beschikbare gegevens van flora en
+fauna in het projectgebied opgevraagd bij de Nationale Databank
+Flora en Fauna (NDFF).
+Vervolgens is het projectgebied tijdens een
+veldbezoek beoordeeld op natuurwaarden, die tevens fotogra fisch
+zijn vastgelegd.
+Op basis van de soortenlijst met beschermde soorten en een
+overzicht van de uit te voeren werkzaamheden, wordt aangegeven
+waar knelpunten te verwachten zijn.
+Daarna is aangegeven of deze
+van invloed zijn op de voorgenomen werkzaamheden en of nader
+onderzoek en/of mitigerende maatregelen nodig zijn.
+Een quickscan is een momentopname en betreft geen volledige
+veldinventarisatie.
+De gemaakte analyse is gebaseerd op de plannen
+zoals deze zijn aangeleverd door de opdrachtgever.
+Wijziging van plannen, planning, of werkwijzen tijdens of na levering
+van dit onderzoek, kunnen tot andere conclusies en aanbevelingen
+met betrekking tot de effecten op beschermde soorten van
+toepassing leiden.
+1.3 Geldigheid rapportage
+De waarnemingen en conclusies zoals die zijn beschreven in de nu
+voorliggende rapportage, worden over het algemeen gedurende een
+periode van drie jaar na de verschijningsdatum van dit rapport als
+geldend gezien, mits de omstandigheden in het beschreven geb ied
+tussentijds niet zijn gewijzigd.
+1.4 Leeswijzer
+In het volgende hoofdstuk worden het projectgebied en de
+voorgenomen ingreep beschreven.
+In het derde hoofdstuk wordt
+ingegaan op de werkwijze en het uitgevoerde literatuuronderzoek.
+Het vierde hoofdstuk behandelt de gebiedsbescherming en het vijfde
+hoofdstuk de soortbescherming.
+In het laats te hoofdstuk volgt het
+advies met betrekking tot eventuele vervolgstappen.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 4 van 18
+2 HET ONDERZOEKSGEBIED
+2.1 Ligging in de regio
+Het projectgebied bevindt zich in Hoorn, gemeente Hoorn.
+De kerk bevindt zich in het oude
+centrum van de stad, nabij de Roode steen (zie Figuur 1 en 2).
+Vanwege de vele horeca en
+uitgaansgelegenheden in het centrum (open tot 2 en 4 uur ’s nachts) blijft het centrum tot ver in
+de nacht druk en verlicht, zeker in de weekenden.
+Figuur 1: Ligging van het projectgebied in de regio.
+Bron: Google Maps.
+Figuur 2: Ligging in de wijk en begrenzing projectgebied.
+Bron: QGIS.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 5 van 18
+2.2 Gebiedsbeschrijving
+Het projectgebied bes taat uit de H.H.
+Cyriacus en Franciscuskerk.
+Deze ligt tussen de wegen
+Grote Noord en Achterom.
+Het is een rijksmonument.
+Zicht op de kerk vanaf het Markermeer
+De kerk steekt hoog boven de omringende bebouwing uit.
+De kerk heeft een opvallende koepel
+met daar bovenop een torentje met een ’s nachts groen verlicht kruis.
+Aan de voorzijde van de kerk staan enkele jonge leibomen.
+Op 65 meter afstand, om de hoek op
+het plein Roode Steen, staan enkele grotere bomen.
+Aan de achterzijde van de kerk staan aan de overzijde van de weg meerdere grote bomen.
+De
+dichtstbijzijnde kronen komen tot op 5 meter uit de gevel.
+Zie onderstaande luchtfoto.
+Aan de voorzijde van de kerk staan eveneens enkele bomen langs de rijbaan.
+Van de kerk richting
+het zuiden maken deze deel uit van een doorgaande bomenrij.
+Richting het noorden is geen
+sprake van een doorgaande rij, er zitten daar veel gaten in de beplanting.
+Ten zuiden van de kerk staan enkele bomen in het hofje en in het voetpad langs de rijbaan.
+Deze
+laatste bomen maken deel uit van een onregelmatige beplanting langs de Achterom .
+Het gebouw zelf heeft een klassieke kruisvorm en bevat meerdere torens en bijgebouwen aan
+zowel de voor- als achterzijde en een koepel.
+De voor- en achtergevel hebben meerdere grote
+raampartijen.
+Ook de zijkanten van het gebouw hebben meerdere grote raampartijen.
+Aan de binnenzijde zijn alle publieke ruimtes, de gevels, de torens en galerijen bezocht.
+De daken
+en de koepel zijn geïnspecteerd aan zowel de binnenzijde als de buitenzijde met behulp van een
+verrekijker.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 6 van 18
+Locaties bomen rond de kerk.
+De voorzijde van de kerk bevat meerdere torens en raampartijen.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 7 van 18
+De achterzijde van de kerk bevat meerdere torens en raampartijen.
+2.3 Voorgenomen ingreep
+De gemeente Hoorn wil de len van de Cyriacuskerk van zonsondergang tot 4 uur ’s nachts
+aanlichten.
+Het betreft de koepeltoren en de voorgevel met de twee torentjes.
+Er worden speciale
+spots toegepast die enkel de te verlichten oppervlakken bestrijken.
+Er gaat geen verlichting langs
+de koepeltoren en/of voorgevel.
+Het licht is statisch zonder bewegende spots of wisselende kleuren.
+.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 8 van 18
+3 WERKWIJZE
+In dit hoofdstuk wordt beschreven hoe is onderzocht welke beschermde , of in de Rode Lijsten
+opgenomen soorten , binnen of nabij het projectgebied vo orkomen.
+Daarnaast wordt gekeken
+naar de ligging van het projectgebied ten opzichte van beschermde gebieden.
+Over het algemeen
+betreft dit een combinatie van literatuuronderzoek en een veldbezoek.
+Deze onderdelen worden
+hieronder nader toegelicht.
+3.1 Literatuurstudie
+Gebiedsbescherming
+Beschermde gebieden binnen de Omgevingswet worden onderverdeeld in Natura 2000-
+gebieden en het Natuurnetwerk Nederland (NNN).
+De provincie Noord-Holland heeft daarnaast
+meerdere gebieden aangewezen als Bijzonder Provinciaal Landschap.
+De meeste gemeentes
+hebben in hun Omgevingsvisie ook een aantal beschermde gebieden opgenomen.
+Om te
+beoordelen of de werkzaamheden invloed hebben op de natuurwaarden van deze beschermde
+gebieden en om de afstand tot deze gebieden te bepalen zijn de AERIUS Calculator® en
+provinciale en gemeentelijke digitale kaarten geraadpleegd.
+Soortbescherming
+Voorafgaand aan het veldbezoek worden gegevens opgevraagd uit de database van de Nationale
+Databank Flora en Fauna (NDFF).
+Hierbij wordt niet alleen naar het projectgebied, maar ook naar
+het gebied tot 1 km rond het projectgebied gekeken.
+Veel soorten zijn namelijk zodanig mobiel
+dat, als de omstandigheden ter plekke geschikt zijn, ze ook in het projectgebied verwacht mogen
+worden.
+Gedurende het veldbezoek wordt nagegaan welke biotopen in en rond het projectgebied
+aanwezig zijn en wordt gericht gezocht naar (sporen van) beschermde en in de Rode Lijsten
+opgenomen soorten.
+Het gegeven dat er van een bepaalde soort geen waarnemingen in de
+database zitten, sluit het voorkomen van die soort immers niet uit.
+3.2 Veldbezoek
+Het veldbezoek is op 18 april 2025 uitgevoerd door L.
+Kee, ecologisch adviseur bij Groenadvies
+Amsterdam bv.
+Tijdens het veldbezoek waren de weersomstandigheden bewolkt met een matige
+wind bij circa 12°C.
+Het gehele projectgebied was goed toegankelijk.
+Met behulp van de vrijwilligers van de kerk
+hebben we ook de binnenzijde van de kerk kunnen bekijken.
+Het was echter niet mogelijk de
+koepel en daken te bezoeken.
+Deze zijn met behulp van een verrekijker onderzocht aan zowel
+de buiten - als de binnenzijde.
+Tevens is gezocht naar sporen als keutels, vr aatrestanten en
+eventuele dode dieren.
+De vrijw illigers zijn ook bevraagd over eventuele waarnemingen en
+vondsten uit het verleden.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 9 van 18
+4 GEBIEDSBESCHERMING
+4.1 Natura 2000
+Natura 2000 is een Europees netwerk van beschermde natuurgebieden.
+In de Natura 2000 -
+gebieden worden bepaalde dieren, planten en hun natuurlijke leefomgeving beschermd om de
+biodiversiteit te behouden.
+In 1979 is de Vogelrichtlijn opgesteld en in 1992 de Habitatrichtlijn.
+Deze richtlijnen bestaan uit twee delen: soortenbescherming en gebiedsbescherming.
+Alle EU -
+lidstaten wijzen beschermde gebieden aan voor specifieke (leefgebieden van) (vogel -)soorten.
+De onder beide richtlijnen aangewezen beschermde gebieden vormen het Natura 2000-netwerk.
+De dichtstbijzijnde Natura 2000 -gebieden ten opzichte van het plangebied liggen op 230 meter
+(Markermeer en IJmeer), 8,6 kilometer (Polder Zeevang) en 12,2 km (Eilandspolder), (zie Figuur
+3).
+Alleen in dit laatste gebied liggen stikstofgevoelige habitats.
+Het dichtstbijzijnde
+stikstofgevoelige habitat ligt op 14,1 kilometer afstand (zie Figuur 4).
+Overige Natura 2000-gebieden bevinden zich op meer dan 15 km afstand van het projectgebied.
+Figuur 3: Ligging projectgebied ten opzichte van de dichtstbijzijnde Natura 2000-gebieden.
+Bron: Aerius
+calculator.
+De kerk ligt dus op een afstand van 230 meter van de begrenzing van het Natura2000 gebied.
+Dit gebied is aangewezen vanwege het belang voor de visetende vogels fuut, aalscholver,
+nonnetje, grote zaagbek, dwergmeeuw, zwarte stern, voor de schelpdier -etende vogelsoorten
+kuifeend, tafeleend, topper en voor de waterplanten etende vogelsoorten krooneend en
+meerkoet.
+Tevens is het open water foerageergebied voor de meervleermuis.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 10 van 18
+Figuur 4: Ligging projectgebied ten opzichte van de dichtstbijzijnde stikstofgevoelige gebieden (in paars).
+Bron: AERIUS® Calculator.
+4.2 Natuurnetwerk Nederland
+Het Natuurnetwerk Nederland (NNN, voorheen Ecologische Hoofdstructuur) is het Nederlandse
+netwerk van bestaande en nieuw aan te leggen natuurgebieden.
+Het netwerk moet
+natuurgebieden beter verbinden met elkaar en met het omringende agrarisch gebied.
+Door middel
+van deze verbindingszones moeten soorten zich tussen de gebieden kunnen verplaatsen.
+Het plangebied ligt buiten het NNN (zie figuur 7 op de volgende pagina ).
+De dichtstbijzijnde
+onderdelen van het NNN zijn de buitendijkse polders (Uiterdijk en de Hulk) en de Putten van
+Oosterleek en Kleiput de Neck nabij Schellinkhout en het weidevogelgebied rondom Scharwoude
+en Schardam.
+Deze gebieden zijn aangewezen voor broedvogels.
+Deze gebieden liggen op 2,7
+tot 5 kilometer van de kerk.
+Indien een project een negatief effect kan hebben op één of meer onderdelen van het NNN moet
+deze beoordeeld worden in relatie tot de wezenlijke kenmerken en waarden van het NNN.
+Afgaande op de beschrijving van wezenlijke kenmerken en waarden op de site va n de provincie
+Noord-Holland, moet daarbij rekening worden gehouden met externe werking van factoren als
+stilte en licht.
+Ten aanzien van het NNN geldt daarom hetzelfde als voor de bescherming van het
+N-2000 gebied ‘Markermeer en IJmeer’.
+De ingreep moet ook getoetst worden aan de wezenlijke
+kenmerken en waarden van het NNN als deze grenst aan het NNN.
+Echter, omdat het plangebied
+op meer dan 2,5 kilometer van het dichtstbijzijnde NNN verwijderd is, is nadere toetsing van de
+effecten niet nodig.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 11 van 18
+Figuur 5: Ligging projectgebied ten opzichte van Natuurnetwerk Nederland.
+Bron: NNN Adreszoeker.
+4.3 Bijzonder Provinciaal Landschap
+Het Bijzonder Provinciaal Landschap (BPL) is het regime voor bescherming in Noord -Holland
+voor gebieden die landschappelijk, aardkundig, ecologisch of cultuurhistorisch van bijzondere
+waarde zijn.
+In totaal zijn er 32 gebieden aangewezen.
+Het BPL is beschreven in kernkwaliteiten
+per deelgebied.
+De voormalige beschermingsregimes, Bufferzones, Aardkundige Monumenten
+en Weidevogelleefgebied zijn geborgd in de kernkwaliteiten.
+Aan weerszijden van Hoorn liggen twee Bijzonder Provinciaal Landschappen.
+Aan de westelijke
+zijde Opmeer-Wognum en aan de oostelijke zijde Schellinkhout e.o..
+Het projectgebied ligt buiten
+deze Bijzonder Provinciaal Landschappen.
+De werkzaamheden hebben geen negatieve effecten
+op de kernwaarden van die Bijzonder Provinciaal Landschappen.
+4.4 Houtopstanden
+Binnen het plangebied worden geen bomen gekapt.
+Dit beschermingsregime is niet van
+toepassing op dit project.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 12 van 18
+5 SOORTBESCHERMING
+In de omgeving van het projectgebied zijn waarnemingen bekend van beschermde soorten
+behorende tot de groepen amfibieën , vaatplanten, vogels en zoogdieren (zie Bijlage 1 voor
+details).
+De resultaten per soortgroep worden hieronder weergegeven.
+Amfibieën
+Uit het kilometerblok met de kerk en de aangrenzende blokken zijn drie a lgemene amfibie en
+soorten (bastaardkikker, gewone pad en kleine watersalamander ) bekend.
+Rond de kerk
+ontbreekt geschikt leefgebied.
+De aanwezigheid van amfibieen kan worden uitgesloten.
+Vaatplanten
+Akkerboterbloem komt in de omgeving van Hoorn niet wild voor.
+De waarneming waarop het
+voorkomen hier gebaseerd is, is in de Floron verspreidingsatlas als ‘niet wild’ opgenomen.
+Sowieso ontbreekt rond de kerk geschikt biotoop.
+Vogels
+In Bijlage 1 zijn alleen de vogelsoorten met een jaarrond beschermd nest opgenomen.
+Opname
+in de lijst betekent echter niet dat de soort hier ook broedend is vastgesteld.
+Het geeft alleen aan
+dat de soort hier ooit is waargenomen.
+De meeste in de lijst opgenomen soorten zijn gebonden aan bos of grotere boomgroepen;
+habitats die rond de kerk ontbreken.
+Negatieve effecten op deze soorten kunnen worden
+uitgesloten.
+Huismus en gierzwaluw zijn in gebouwen broedende soorten met een jaarrond beschermd nest
+in categorie 2.
+Ook huiszwaluw en zwarte roodstaart zijn vogelsoorten met jaarrond beschermde
+nesten die voornamelijk broeden in bebouwing.
+Het projectgebied biedt geen geschikte
+nestgelegenheid voor deze soorten.
+Er zijn geen stootvoegen, holtes of openingen aanwezig.
+De
+openingen in de torens zijn afgedicht met fijn gaas waar de soorten niet doorheen passen.
+Tevens
+worden de daken en torens niet aangetast bij de werkzaamheden.
+Negatieve effecten kunnen
+worden uitgesloten op al deze soorten.
+Van slechtvalk is één waarneming van een tweetal slechtvalken op de kerk bekend (22 december
+2018).
+Tijdens het veldbezoek is daarom gericht gezocht naar eventuele nesten en prooiresten
+van deze soort.
+Deze zijn niet aangetroffen.
+Negatieve effecten op deze soort kunnen worden
+uitgesloten.
+In de bomen en struiken in en naast het projectgebied kunnen algemene broedvogels zoals
+houtduif, Turkse tortel, winterkoning, merel, heggenmus, vink, tjiftjaf en roodborst etc. tot broeden
+komen.
+Zoogdieren
+Egels mogen verwacht worden rondom het projectgebied.
+De tuinen van de woonhuizen en
+winkels naast het projectgebied voldoen aan de habitateisen van deze soort.
+Echter worden deze
+plekken niet aangetast bij de aanlichting van de kerk.
+Daarnaast is egel vrijgesteld bij ruimtelijke
+ingrepen in Noord-Holland (zie Bijlage 2).
+Er is één waarneming van wezel bekend in de omgeving van het projectgebied in de afgelopen
+vijf jaar.
+Voor deze soort is er geen geschikt habitat aanwezig binnen en direct rondom het
+kerkgebouw.
+Het aanlichten van de gevel en koepel heeft geen nadelige gev olgen op het
+leefgebied voor deze soort.
+Negatieve effecten kunnen worden uitgesloten.
+In Hoorn en omgeving zijn meerdere vleermuissoorten bekend.
+De tweekleurige vleermuis is in
+de afgelopen tien jaar meermaals waargenomen in het centrum van de stad .
+De soort leeft in
+Scandinavië, ’s zomers in bosachtige berggebieden en ‘s winters in bebouwd gebied .
+In
+Nederland en Vlaanderen worden ze vooral nabij hoge flats in het kustgebied waargenomen.
+Het
+gebouw is niet toegankelijk voor deze soort.
+Negatieve effecten op deze soort kunnen worden
+uitgesloten.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 13 van 18
+Vleermuissoorten die zich wel in Nederland voortplanten zijn gewone dwergvleermuis, ruige
+dwergvleermuis en laatvlieger.
+Alle drie de soorten hebben hun verblijf- en voortplantingslocaties
+in gebouwen, hoewel de ruige dwergvleermuis zich ook in bomen kan vestigen en voortplanten.
+Omdat er geen voor ruige dwergvleermuis geschikte bomen worden gekapt of aangelicht kunnen
+de negatieve effecten op die verblijfplaatsen worden uitgesloten.
+Tevens zijn er geen geschikte
+openingen aan de buitenzijde van het gebouw gevonden d ie door de vleermuissoorten gebruikt
+kunnen worden.
+Achter de openingen in de klokkentorens zit fijn gaas waar vleermuizen niet
+doorheen kunnen.
+Daarnaast werden aan de binnenzijde van de kerk geen sporen gevonden van
+vleermuizen.
+De aanwezige vrijwilliger s hadden nooit vleermuizen waargenomen in de kerk of
+uitwerpselen opgeruimd.
+Negatieve effecten op de verblijfplaatsen van deze soorten kunnen
+worden uitgesloten.
+Omdat het aanlichten van de kerk enkel de voorgevel en de voorzijde van de koepel betreft,
+kunnen negatieve effecten op de vliegroutes van vleermuissoorten worden uitgesloten.
+Er worden
+geen (grote) bomen aangelicht en de kerk zelf maakt geen onderdeel uit van een vliegroute.
+Rode Lijst-soorten
+Op de Rode Lijsten staan verdwenen, (ernstig) bedreigde, kwetsbare en gevoelige planten en
+dieren in Nederland.
+De minister van Landbouw, Natuur en Voedselkwaliteit (LNV) stelt de lijsten
+vast (artikel 2.19, lid 5, onder a, onder 3 ° van de Omgevingswet).
+Voor 18 soortgroepen bestaat
+zo’n Rode Lijst.
+De Rode Lijsten hebben geen juridische status en zijn niet bedoeld om in een Omgevingsvisie op
+te nemen.
+Het provinciebestuur is echter wel verantwoordelijk voor het treffen van maatregelen
+die nodig zijn voor het behoud of herstel van Rode Lijst-soorten.
+Ook kan het voorkomen dat een
+Rode Lijst-soort tevens een soort van nationaal belang is of onder de Vogel-of Habitatrichtlijn valt.
+Voor die soorten gelden wel specifieke beschermingsregels.
+Voor de soortgroepen amfibieën, haften, kokerjuffers, libellen, steenvliegen en vissen kan de
+aanwezigheid binnen het projectgebied van voortplantende populaties worden uitgesloten .
+Het
+projectgebied bevat geen waterpartijen .
+Tevens vallen d e wateren nabij het projectgebied niet
+onder invloedsfeer van de werkzaamheden.
+Negatieve effecten kunnen hierdoor worden
+uitgesloten.
+Voor het behoud of herstel van Rode Lijst -soorten is het belangrijk dat geschikte biotopen voor
+de desbetreffende soorten behouden blijven of gecreëerd worden.
+Voor bijvoorbeeld sprinkhanen
+en krekels vormen met name veranderingen in de biotopen een gevaar voor het voortbestaan
+van de soorten.
+Het projectgebied biedt geen dusdanig geschikt biotoop dat tijdelijke verstoring
+ervan gevolgen zou hebben voor soortgroepen als sprinkhanen en krekels, platwormen,
+paddenstoelen en bijen.
+Negatieve effecten op bovengenoemde soortgroepen kunnen dan ook
+worden uitgesloten.
+In het projectgebied werden geen noemenswaardige mossen of korstmossen aangetroffen.
+Het
+gebouw biedt geen geschikt habitat voor mossen of korstmossen die op de Rode Lijst staan .
+Negatieve effecten kunnen dan ook worden uitgesloten.
+Overige Rode Lijst -soorten die een soort van nationaal belang zijn, of onder de Vogel - of
+Habitatrichtlijn vallen, zijn eerder in dit hoofdstuk besproken.
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 14 van 18
+6 CONCLUSIES
+6.1 Gebiedsbescherming
+In het kader van de Omgevingswet moet uitgesloten worden dat significante negatieve effecten
+optreden in Natura 2000-gebieden als gevolg van de in paragraaf 2.3 genoemde
+werkzaamheden.
+Voor het plaatsen van de armaturen en de verlichting zelf zijn alleen
+werkzaamheden met lichte apparatuur noodzakelijk.
+Tijdens de gebruiksfase leidt de ingreep tot
+een toename van stroomverbruik.
+Deze stroom wordt elders in het land, op een niet aan te duiden
+locatie opgewekt.
+De te verwachten toename in stikstofdepositie in de aanleg- en de gebruiksfase
+is daarom zo gering dat een negatief effect op N2000 gebieden in de regio Hoorn op voorhand is
+uit te sluiten.
+Wat wel problematisch zou kunnen zijn is het effect van de verlichting op de watervogels en
+meervleermuis waarvoor het Natura2000 gebied is aangewezen en het effect op vleermuizen
+rond de kerk.
+Voor de natuurwaarden in de omliggende NNN gebieden en het BPL geldt, anders dan de Natura
+2000-gebieden, geen externe werking.
+De bepalingen uit de Omgevingsverordening van de
+provincie over het Natuurnetwerk Nederland zijn hier niet van toepassing, omdat het
+projectgebied niet als NNN is aangewezen of direct aan een NNN grenst.
+6.2 Soortbescherming
+Vogels
+De verlichting concentreert zich op de koepel en de voorgevel.
+Er staan daar, naast de kleine
+leibomen, geen bomen of heesters waarin vogels zouden kunnen broeden.
+In de leibomen zijn
+vanwege het ontbreken van een noemenswaardige kroon, geen broedende vogels te verwachten.
+Voor wat betreft broedvogels zijn hier geen problemen te verwachten.
+De verlichting beperkt zich tot de voorgevel en de koepel.
+Volgens mededeling van de gemeente
+worden de spots zo geplaatst dat er geen strooilicht langs de koepel en gevel zichtbaar is.
+De te
+verlichten vlakken zijn van het Natura2000 gebied afgekeerd zodat de verlichting daarvan niet of
+marginaal zichtbaar is vanaf het water.
+Onze inschatting is dat de geplande verlichting wegvalt
+temidden van de nu al aanwezige verlichting.
+Zie ook de foto op de volgende pagina met het
+huidige nachtbeeld vanaf het water.
+Stadsgezicht in de nacht (aangeleverd door gemeente Hoorn).
+De Cyriacuskerk staat rechts
+van het midden, het betreft de toren met het groen verlichte kruis.
+Zoogdieren
+Het aanlichten van de voorgevel en voorzijde van de koepel heeft geen negatieve effecten op de
+verblijfplaatsen en vliegroutes van vleermuizen.
+Het gebouw biedt geen geschikte verblijfplaatsen
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 15 van 18
+die door het aanlichten verstoord kunnen raken.
+Daarnaast zijn de aanwezige bomen te
+geïsoleerd om onderdeel van een vliegroute uit te kunnen maken.
+Eventuele nadelige effecten van het aanlichten van de kerk op de boven het Natura2000
+foeragerende meervleermuizen kunnen worden uitgesloten.
+Zoals bovenstaande afbeelding laat
+zien, is het effect van het gericht aanlichten van de voorgevel en koepel van de kerk
+verwaarloosbaar bij de al bestaande vervuiling.
+6.3 Zorgplicht
+Naast de bescherming van de soorten genoemd in de Omgevingswet, is er ook nog de zorgplicht.
+Dit houdt in dat er zodanig gewerkt dient te worden dat er zo min mogelijk schade ontstaat aan
+flora en fauna.
+Dit geldt ook voor de niet beschermde soorten!
+Indien tijdens de werkzaamheden onverhoopt beschermde flora en/of fauna wordt geconstateerd
+die tijdens eerdere onderzoeken niet is geconstateerd, dient het werk stilgelegd te worden en
+direct contact te worden opgenomen met de begeleidend ecoloog.
+Samen met de ecoloog wordt
+vervolgens besproken of extra maatregelen voor de aangetroffen soort(en) noodzakelijk zijn.
+6.4 Vereiste acties
+Gebiedsbescherming Soortbescherming
+AERIUS® berekening uitvoeren Bij uitvoering de algemene zorgplicht naleven
+(zie paragraaf 6.3)
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 16 van 18
+BIJLAGE 1
+Waarnemingen binnen een straal van 1 km van het projectgebied van de afgelopen 10 jaar opgehaald van
+de Nationale Database Flora en Fauna (NDFF).
+Alle soorten genoemd in deze tabel hebben een
+beschermde status.
+Wnb = Wet natuurbescherming;
+Hrl = Habitatrichtlijn.
+NAAM GROEP BESCHERMINGSREGIME AFSTAND
+BASTAARDKIKKER Amfibieën wnb-andere 0 - 1 km
+GEWONE PAD Amfibieën wnb-andere 0 - 1 km
+KLEINE WATERSALAMANDER Amfibieën wnb-andere 0 - 1 km
+AKKERBOTERBLOEM Vaatplanten wnb-andere 0 - 1 km
+BLAUWE REIGER Vogels jaarrond nest 0 - 1 km
+BOERENZWALUW Vogels jaarrond nest 0 - 1 km
+BONTE VLIEGENVANGER Vogels jaarrond nest 0 - 1 km
+BOOMKRUIPER Vogels jaarrond nest 0 - 1 km
+BOOMVALK Vogels jaarrond nest 0 - 1 km
+BRILDUIKER Vogels jaarrond nest 0 - 1 km
+BUIZERD Vogels jaarrond nest 0 - 1 km
+EKSTER Vogels jaarrond nest 0 - 1 km
+GIERZWALUW Vogels jaarrond nest 0 - 1 km
+GRAUWE VLIEGENVANGER Vogels jaarrond nest 0 - 1 km
+GROENE SPECHT Vogels jaarrond nest 0 - 1 km
+GROTE BONTE SPECHT Vogels jaarrond nest 0 - 1 km
+GROTE GELE KWIKSTAART Vogels jaarrond nest 0 - 1 km
+HUISMUS Vogels jaarrond nest 0 - 1 km
+HUISZWALUW Vogels jaarrond nest 0 - 1 km
+IJSVOGEL Vogels jaarrond nest 0 - 1 km
+KOOLMEES Vogels jaarrond nest 0 - 1 km
+OEVERZWALUW Vogels jaarrond nest 0 - 1 km
+OOIEVAAR Vogels jaarrond nest 0 - 1 km
+PIMPELMEES Vogels jaarrond nest 0 - 1 km
+RANSUIL Vogels jaarrond nest 0 - 1 km
+ROEK Vogels jaarrond nest 0 - 1 km
+SPERWER Vogels jaarrond nest 0 - 1 km
+SPREEUW Vogels jaarrond nest 0 - 1 km
+TAPUIT Vogels jaarrond nest 0 - 1 km
+TORENVALK Vogels jaarrond nest 0 - 1 km
+ZWARTE KRAAI Vogels jaarrond nest 0 - 1 km
+ZWARTE MEES Vogels jaarrond nest 0 - 1 km
+ZWARTE ROODSTAART Vogels jaarrond nest 0 - 1 km
+EGEL Zoogdieren wnb-andere 0 - 1 km
+GEWONE DWERGVLEERMUIS Zoogdieren wnb-hrl 0 - 1 km
+LAATVLIEGER Zoogdieren wnb-hrl 0 - 1 km
+RUIGE DWERGVLEERMUIS Zoogdieren wnb-hrl 0 - 1 km
+TWEEKLEURIGE VLEERMUIS Zoogdieren wnb-hrl 0 - 1 km
+WEZEL Zoogdieren wnb-andere 0 - 1 km
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 17 van 18
+BIJLAGE 2
+Overzicht van vrijgestelde soorten in de provincie Noord-Holland.
+Bron: Omgevingsverordening Noord-
+Holland 2022.
+Bijlage 5c.
+Soorten als bedoeld in artikel 4.10 Vrijstelling ruimtelijke inrichting of bestendig
+beheer.
+NEDERLANDSE NAAM WETENSCHAPPELIJKE NAAM
+AARDMUIS Microtus agrestis
+BOSMUIS Apodemus sylvaticus
+DWERGMUIS Micromys minutus
+DWERGSPITSMUIS Sorex minutus
+EGEL Erinaceus europaeus
+GEWONE BOSSPITSMUIS Sorex araneus
+HAAS Lepus europeus
+HUISSPITSMUIS Crocidura russula
+KONIJN Oryctolagus cuniculus
+ONDERGRONDSE WOELMUIS Pitymys subterraneus
+REE Capreolus capreolus
+ROSSE WOELMUIS Clethrionomys glareolus
+TWEEKLEURIGE BOSSPITSMUIS Sorex coronatus
+VELDMUIS Microtus arvalis
+VOS Vulpes vulpes
+WOELRAT Arvicola terrestris
+BRUINE KIKKER Rana temporaria
+GEWONE PAD Bufo bufo
+KLEINE WATERSALAMANDER Triturus vulgaris
+MEERKIKKER Rana ridibunda
+MIDDELSTE GROENE KIKKER Rana esculenta
+Quickscan flora en fauna Cyriacuskerk te Hoorn
+24 april 2025 Pagina 18 van 18
+BIJLAGE 3
+Overzicht jaarrond beschermde vogelnesten in Nederland.
+Bron: Artikel 11.38, lid 1 onderdeel B Besluit
+activiteiten leefomgeving (Bal).
+NEDERLANDSE NAAM BESCHERMING NEDERLANDSE NAAM BESCHERMING
+STEENUIL Categorie 1 EIDEREEND Categorie 5
+GIERZWALUW Categorie 2 EKSTER Categorie 5
+HUISMUS Categorie 2 GEKRAAGDE ROODSTAART Categorie 5
+ROEK Categorie 2 GLANSKOP Categorie 5
+GROTE GELE KWIKSTAART Categorie 3 GRAUWE VLIEGENVANGER Categorie 5
+KERKUIL Categorie 3 GROENE SPECHT Categorie 5
+OEHOE Categorie 3 GROTE BONTE SPECHT Categorie 5
+OOIEVAAR Categorie 3 HUISZWALUW Categorie 5
+SLECHTVALK Categorie 3 IJSVOGEL Categorie 5
+BOOMVALK Categorie 4 KLEINE BONTE SPECHT Categorie 5
+BUIZERD Categorie 4 KLEINE VLIEGENVANGER* Categorie 5
+HAVIK Categorie 4 KOOLMEES Categorie 5
+RANSUIL Categorie 4 KORTSNAVELBOOMKRUIPER Categorie 5
+SPERWER Categorie 4 OEVERZWALUW Categorie 5
+WESPENDIEF Categorie 4 PIMPELMEES Categorie 5
+ZWARTE WOUW Categorie 4 RAAF Categorie 5
+BLAUWE REIGER Categorie 5 RUIGPOOTUIL* Categorie 5
+BOERENZWALUW Categorie 5 SPREEUW Categorie 5
+BONTE VLIEGENVANGER Categorie 5 TAPUIT Categorie 5
+BOOMKLEVER Categorie 5 TORENVALK Categorie 5
+BOOMKRUIPER Categorie 5 ZEEAREND Categorie 5
+BOSUIL Categorie 5 ZWARTE KRAAI Categorie 5
+BRILDUIKER Categorie 5 ZWARTE MEES Categorie 5
+DRAAIHALS Categorie 5 ZWARTE ROODSTAART Categorie 5
+ZWARTE SPECHT Categorie 5
+Vetgedrukte soorten zijn categorie 5-soorten met een 'zeer ongunstige' staat van instandhouding.
+Soorten met een * hebben een
+onbekende staat van instandhouding.
+Toelichting categorieën
+Op de volgende categorieën gelden de verbodsbepalingen van de Omgevingswet het gehele seizoen:
+Categorie 1.
+Nesten die, behalve gedurende het broedseizoen als nest, buiten het broedseizoen in gebruik zijn als vaste rust - en
+verblijfplaats (voorbeeld: steenuil).
+Categorie 2.
+Nesten van koloniebroeders die elk broedseizoen op dezelfde plaats broeden en die daarin zeer honkvast zijn of
+afhankelijk van bebouwing of biotoop.
+De (fysieke) voorwaarden voor de nestplaats zijn vaak zeer specifiek en limitatief
+beschikbaar (voorbeeld: roek, gierzwaluw en huismus).
+Categorie 3.
+Nesten van vogels, zijnde geen koloniebroeders, die elk broedseizoen op dezelfde plaats broeden en die daarin ze er
+honkvast zijn of afhankelijk van bebouwing.
+De (fysieke) voorwaarden voor de nestplaats zijn vaak zeer specifiek en limitatie f
+beschikbaar (voorbeeld: ooievaar, kerkuil en slechtvalk).
+Categorie 4.
+Vogels die jaar in jaar uit gebruik maken van hetzelfde nest en die zelf niet of nauwelijks in staat zijn een ne st te
+bouwen (voorbeeld: boomvalk, buizerd en ransuil).
+Categorie 5.
+Nesten van vogels die weliswaar vaak terugkeren naar de plaats waar zij het jaar daarvoor hebben gebroed of de
+directe omgeving daarvan, maar die wel over voldoende flexibiliteit beschikken om, als de broedplaats verloren is gegaan, zic h
+elders te vestigen.
+Deze zijn buiten het broedseizoen niet beschermd.
+Categorie 5 -soorten zijn wel jaarrond beschermd als
+zwaarwegende feiten of ecologische omstandigheden dat rechtvaardigen.
+Indien dit het geval is, is een omgevingscheck benodigd .
