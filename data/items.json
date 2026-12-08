@@ -3,6 +3,479 @@
     "hoorn"
   ],
   "items": {
+    "c5286ea537548ebdba807ef8bfc59cc70be5dff19f88915198ccd5d89db120ae": {
+      "title": "Amendement HL D66 HvH - Marktgelden 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/653cd759-c8c5-4992-b8e4-f5c62257ba74",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-07T15:46:02+00:00",
+      "updated": "2026-12-08T16:34:46+00:00",
+      "last_change": "2026-12-08T16:34:46+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "8551dcaa80166e173b9b8097997ef24957b6a31bc7043aeb3dd1b8ec328d73f3",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement HL D66 HvH - Marktgelden 2027"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement HL D66 HvH - Marktgelden 2027",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/5f7a0d75-200f-4ed4-a8ae-4b31b9e1626f"
+        }
+      ],
+      "content_checked": "2026-12-08T16:34:46+00:00",
+      "kw_sig": "4f53cda18c2b|8551dcaa80166e173b9b8097997ef24957b6a31bc7043aeb3dd1b8ec328d73f3|Amendement HL D66 HvH - Marktgelden 2027|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-08T16:34:46+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "10 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
+          "added": [
+            "Amendement HL D66 HvH VVD CDA HOOP! - Marktgelden 2027",
+            "Amendement HL D66 HvH VVD CDA HOOP! - Marktgelden 2027",
+            "CDA"
+          ],
+          "removed": [
+            "Amendement HL D66 HvH - Marktgelden 2027",
+            "Amendement HL D66 HvH - Marktgelden 2027",
+            "Indiener(s)/politieke partij HL, D66, HvH"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "6df3ad03e3ed8a456170323dffa24c0427499f42a76cea59323b056a4dff31f1": {
+      "title": "Amendement C - HL, VVD, CDA - Vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/42afb671-861b-40ee-90a4-32919fcb5e56",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T10:16:03+00:00",
+      "updated": "2026-12-08T16:34:35+00:00",
+      "last_change": "2026-12-08T16:34:35+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "8989b5058a1d832e9bf9db14b7b604bb4be9ed43a54fa586a238de53b4931871",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement HL vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement HL vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cf342a7f-cfda-412a-aa54-40c48f00e6ee"
+        }
+      ],
+      "content_checked": "2026-12-08T16:34:35+00:00",
+      "kw_sig": "4f53cda18c2b|8989b5058a1d832e9bf9db14b7b604bb4be9ed43a54fa586a238de53b4931871|Amendement C - HL, VVD, CDA - Vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie",
+      "changes": [
+        {
+          "at": "2026-12-08T16:34:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "12 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
+          "added": [
+            "Indiener(s)/politieke partij HL, VVD, CDA Hoorn",
+            "De gemeenteraad besluit het voorgestelde besluit als volgt te wijzigen:",
+            "Het college op te dragen om voor beide locaties quickscans uit te laten voeren op het gebied van"
+          ],
+          "removed": [
+            "Indiener(s)/politieke partij HL, VVD, CDA Hoorn,",
+            "• Het college eerder heeft toegezegd dat de gemeenteraad het bindend adviesrecht heeft bij de",
+            "BOPA-procedure voor de realisatie van de opvanglocaties."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "ccf74a0185660a8076da7b4342449fd98b254673ecc68b6f7f3099d2bcfc7b98": {
+      "title": "Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/b04664d0-1f5c-4b85-997a-119734330fde",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T10:16:03+00:00",
+      "updated": "2026-12-08T16:34:32+00:00",
+      "last_change": "2026-12-08T16:34:32+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "1a56304af0a10f90a96ee20d259d6864e5b41534f7a16060bae857497ee3b658",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement HOOP Vonk"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement HOOP Vonk",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0533a920-89d2-4f88-ad54-05b45963ec10"
+        }
+      ],
+      "content_checked": "2026-12-08T16:34:32+00:00",
+      "kw_sig": "4f53cda18c2b|1a56304af0a10f90a96ee20d259d6864e5b41534f7a16060bae857497ee3b658|Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie",
+      "changes": [
+        {
+          "at": "2026-12-08T16:34:32+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "9 zin(nen) toegevoegd of aangepast, 3 verwijderd of vervangen",
+          "added": [
+            "Amendement D - HOOP, PRO, HL, VVD, D66 - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+            "Amendement D - HOOP, PRO, HL, VVD, D66 - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+            "D66"
+          ],
+          "removed": [
+            "Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+            "Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+            "PRO"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "b5f5739f0a51ab05aa96696dc8a61d15dbacfe84ec652383aa101f0ff3ad487a": {
+      "title": "Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/af7944fc-a9e0-4442-8b8a-54aeada4c20c",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T10:01:26+00:00",
+      "updated": "2026-12-08T16:34:24+00:00",
+      "last_change": "2026-12-08T16:34:24+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingediend bij Griffie · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "Niek Heijne",
+      "motie_status": "Ingediend bij Griffie",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "3a0ccdf88954ae06e1858f0a971fd5617b014c2b3b30b314bc359378a73d26ad",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie SP 'Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties'"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie SP 'Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties'",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d2c08e39-27e4-4f74-bec4-e22db7960d38"
+        }
+      ],
+      "content_checked": "2026-12-08T16:34:24+00:00",
+      "kw_sig": "4f53cda18c2b|3a0ccdf88954ae06e1858f0a971fd5617b014c2b3b30b314bc359378a73d26ad|Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties|Moties · Ingediend bij Griffie · nog open",
+      "changes": [
+        {
+          "at": "2026-12-08T16:34:24+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "4 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Indiener(s)/politieke partij SP, HL, D66, PRO",
+            "Hoorn Lokaal Jessica Visser",
+            "D66 Hoorn Wouter de Vries"
+          ],
+          "removed": [
+            "Indiener(s)/politieke partij SP"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "ec52dc85219000f9e8ab51ce5590cfa375659edcbf42bc0990c81f74f6adeb55": {
+      "title": "Artikel 36 vragen Groef Kersenboogerd",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/bae7f20d-0871-4ff4-a84d-ca8fb3711821",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-26T13:01:51+00:00",
+      "updated": "2026-12-08T16:33:56+00:00",
+      "last_change": "2026-12-08T16:33:56+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-10-14",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "20f7fc65ff8c27b6e51c589ab03fa7675f0d29235bcc3e5be1ef38b64299a9e1",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36 vragen Groef Kersenboogerd",
+        "Beantwoording Artikel 36 vragen Groef Kersenboogerd"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36 vragen Groef Kersenboogerd",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cee521c2-6dfd-4f0f-9850-f249a545f356"
+        },
+        {
+          "t": "Beantwoording Artikel 36 vragen Groef Kersenboogerd",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c2ee766b-189a-49cb-bd00-9490cd931d0d"
+        }
+      ],
+      "content_checked": "2026-12-08T16:33:56+00:00",
+      "kw_sig": "4f53cda18c2b|20f7fc65ff8c27b6e51c589ab03fa7675f0d29235bcc3e5be1ef38b64299a9e1|Artikel 36 vragen Groef Kersenboogerd|Artikel 36 vragen",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T16:21:14+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 37 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "Artikel 36 vragen betreffende parkeerboetes omgeving Groef Kersenboogerd.",
+            "14-10-2026,",
+            "Geacht college,"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:33:56+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "37 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Artikel 36 vragen betreffende parkeerboetes omgeving Groef Kersenboogerd.",
+            "14-10-2026,",
+            "Geacht college,"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "bfc934a320dd425c5275c1882242e33f9ac11384072e9a46414ac46cc13dd84d": {
+      "title": "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1a892c15-f6c1-457a-b141-ccf590519a85",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-26T13:01:51+00:00",
+      "updated": "2026-12-08T16:33:29+00:00",
+      "last_change": "2026-12-08T16:33:29+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-10-27",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "ab1300b217ce499b5ea94640245c292bfaed1d7feda3628c8364cfb16b1f1c38",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+        "Tussenbericht artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+        "Beantwoording Artikel 36 vragen afvalcontainers en aanbiedplaatsen"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1320218b-c299-4fc5-b8f1-d8e51ff1c887"
+        },
+        {
+          "t": "Tussenbericht artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/63220908-4318-44a7-bc99-1efb36ad54ff"
+        },
+        {
+          "t": "Beantwoording Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0605319e-d004-439a-ba59-e63576d7dd46"
+        }
+      ],
+      "content_checked": "2026-12-08T16:33:29+00:00",
+      "kw_sig": "4f53cda18c2b|ab1300b217ce499b5ea94640245c292bfaed1d7feda3628c8364cfb16b1f1c38|Artikel 36 vragen afvalcontainers en aanbiedplaatsen|Artikel 36 vragen",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T16:21:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 30 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "(M",
+            "HOORN",
+            "Forum voor Democratie Fractie Hoorn"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:33:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "30 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "(M",
+            "HOORN",
+            "Forum voor Democratie Fractie Hoorn"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "aa537bf81c4694775aee60c9210b373dfebf88d505b751f9fc3b33b46678e168": {
+      "title": "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/10e1b188-b0a0-4849-91f3-0c5f2dd57281",
+      "source": "Collegebesluiten",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:02+00:00",
+      "updated": "2026-12-08T16:32:53+00:00",
+      "last_change": "2026-12-08T16:32:53+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Brieven College",
+      "kind": "raadsbrief",
+      "rapport": "Brieven College",
+      "last_seen": "2026-12-08",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "doc_date": "2026-10-13",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|66c3d3478e1acd1ccaac048eda79aff60daa6bec3f8f019663e912fd1e754879|Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière|Brieven College",
+      "missing_count": 0,
+      "text_hash": "66c3d3478e1acd1ccaac048eda79aff60daa6bec3f8f019663e912fd1e754879",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/dacb21e4-4661-4eea-a0db-57283d0a928b"
+        }
+      ],
+      "content_checked": "2026-12-08T16:32:53+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T16:19:19+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 43 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "GEMEENTE",
+            "HOORN",
+            "Aan de leden van de raad"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:32:53+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "43 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "GEMEENTE",
+            "HOORN",
+            "Aan de leden van de raad"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "1be30880c2dc2e2cf6017b8509088937cb2073f59980a44daad9c8f9efd310c6": {
+      "title": "Overige vragen maai- en snoeibeleid",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/95499ead-cf96-444a-a42c-d33ad0856d8a",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-26T12:46:32+00:00",
+      "updated": "2026-12-08T16:32:42+00:00",
+      "last_change": "2026-12-08T16:32:42+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Overige vragen raad",
+      "kind": "overzichtsitem",
+      "rapport": "Overige vragen raad",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-10-21",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "c699bb9da0b00db1eb0be6d92be21a62b0cb2ed31bbc43946be3a65d513565ea",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "PRO overige vragen maai- en snoeibeleid",
+        "Beantwoording overige vragen inzake maai- en snoeibeleid"
+      ],
+      "bijlagen": [
+        {
+          "t": "PRO overige vragen maai- en snoeibeleid",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/df3553a3-7f38-457e-b368-a8a548be2a76"
+        },
+        {
+          "t": "Beantwoording overige vragen inzake maai- en snoeibeleid",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a1eb43d9-60b3-4ac3-97cf-ef826c8a980f"
+        }
+      ],
+      "content_checked": "2026-12-08T16:32:42+00:00",
+      "kw_sig": "4f53cda18c2b|c699bb9da0b00db1eb0be6d92be21a62b0cb2ed31bbc43946be3a65d513565ea|Overige vragen maai- en snoeibeleid|Overige vragen raad",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T16:18:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 29 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "Overige vragen: Maaibeleid en herfst snoei Hoorn",
+            "Aan het college van burgemeester en wethouders van Hoorn",
+            "Geacht college,"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:32:42+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "29 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Overige vragen: Maaibeleid en herfst snoei Hoorn",
+            "Aan het college van burgemeester en wethouders van Hoorn",
+            "Geacht college,"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "4dcc3a621a359bd097b746161f889c789326fdc782db8968ea72b3042ff0c910": {
       "title": "Commissieadvies - Belastingverordeningen 2027",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/8838137f-a333-4e3d-b2ca-e846418439ea?documentId=1f2dc2a1-1f05-4692-bf94-31915d52af69&agendaItemId=f655226d-67bb-4530-8148-0f11edbc2ef9",
@@ -2292,74 +2765,8 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9e3e73ca-c19e-4040-b72d-2004f655c5ee"
         }
       ],
-      "content_checked": "2026-12-08T10:31:42+00:00",
+      "content_checked": "2026-12-08T16:34:41+00:00",
       "kw_sig": "4f53cda18c2b|9574884f94ee75d3934ffaa235ddd95f9b9e6711e621ec77696616ceef38fa83|Motie FvD - Participatie eerst bewoners raadplegen|Moties · Ingediend bij Griffie · nog open"
-    },
-    "ccf74a0185660a8076da7b4342449fd98b254673ecc68b6f7f3099d2bcfc7b98": {
-      "title": "Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/b04664d0-1f5c-4b85-997a-119734330fde",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-08T10:16:03+00:00",
-      "updated": "2026-12-08T10:16:03+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "d4227a1eecb5b31ad8196389ca197a47e534b0adae889c248b29c7e3f872f04e",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HOOP Vonk"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HOOP Vonk",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2292b5cc-c20b-417f-a061-f73ab32de5f2"
-        }
-      ],
-      "content_checked": "2026-12-08T10:16:18+00:00",
-      "kw_sig": "4f53cda18c2b|d4227a1eecb5b31ad8196389ca197a47e534b0adae889c248b29c7e3f872f04e|Amendement D - HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie"
-    },
-    "6df3ad03e3ed8a456170323dffa24c0427499f42a76cea59323b056a4dff31f1": {
-      "title": "Amendement C - HL, VVD, CDA - Vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/42afb671-861b-40ee-90a4-32919fcb5e56",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-08T10:16:03+00:00",
-      "updated": "2026-12-08T10:16:03+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "5405420d6e14c6b9af26e6746bb65583f83416620b7adfbc21a926c898b07f3c",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HL vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HL vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/49e182e7-42ae-4e88-82eb-a197d90ba272"
-        }
-      ],
-      "content_checked": "2026-12-08T10:16:19+00:00",
-      "kw_sig": "4f53cda18c2b|5405420d6e14c6b9af26e6746bb65583f83416620b7adfbc21a926c898b07f3c|Amendement C - HL, VVD, CDA - Vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie"
     },
     "9a92308f1cbb3913ce3caca96d6096d3e8d4c908a10878e56ac577f82200fb36": {
       "title": "Amendement A - HVH - Regionale opvang en herverdeling taakstelling",
@@ -2391,43 +2798,8 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cc618d13-3df9-4105-be2b-1c0fe4f68257"
         }
       ],
-      "content_checked": "2026-12-08T10:16:25+00:00",
+      "content_checked": "2026-12-08T16:34:37+00:00",
       "kw_sig": "4f53cda18c2b|8435e28789e1dc06de7793e42eca58afcd9127c6764368ffdf81aa95d4eedd9d|Amendement A - HVH - Regionale opvang en herverdeling taakstelling|Amendementen · Ingediend bij Griffie"
-    },
-    "b5f5739f0a51ab05aa96696dc8a61d15dbacfe84ec652383aa101f0ff3ad487a": {
-      "title": "Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/af7944fc-a9e0-4442-8b8a-54aeada4c20c",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-08T10:01:26+00:00",
-      "updated": "2026-12-08T10:01:26+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingediend bij Griffie · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "Niek Heijne",
-      "motie_status": "Ingediend bij Griffie",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "34e00e248fdfcd531972961756cbb44f9c00c31f43c8c81a146cdee941441290",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie SP 'Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties'"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie SP 'Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties'",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/443421d1-305b-423a-8ac2-2fb542884035"
-        }
-      ],
-      "content_checked": "2026-12-08T10:01:58+00:00",
-      "kw_sig": "4f53cda18c2b|34e00e248fdfcd531972961756cbb44f9c00c31f43c8c81a146cdee941441290|Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties|Moties · Ingediend bij Griffie · nog open"
     },
     "66cb354e717f7ac9ec209fcae9d2ee1f99c1e0494a6b7e7f2103b04efd17f43f": {
       "title": "Brief inwoner - Gebrek aan respect en bagatelliseren van zorgen en feiten",
@@ -2456,7 +2828,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "77d0324cee2c8b3061393b3b407941c77f6c2a61fd604bb2a5adf55e30ea4600",
-      "content_checked": "2026-12-08T10:01:44+00:00",
+      "content_checked": "2026-12-08T16:34:20+00:00",
       "kw_sig": "4f53cda18c2b|77d0324cee2c8b3061393b3b407941c77f6c2a61fd604bb2a5adf55e30ea4600|Brief inwoner - Gebrek aan respect en bagatelliseren van zorgen en feiten|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "8c9326a36245462e977303f6553a95e144037d13f5886b98809cb8c81365806d": {
@@ -3043,7 +3415,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cce58974-0ab4-4835-b411-a4f09ca72eef"
         }
       ],
-      "content_checked": "2026-12-08T09:47:48+00:00",
+      "content_checked": "2026-12-08T16:34:17+00:00",
       "kw_sig": "4f53cda18c2b|54e5aca326c78cd747ff4c6e8f2809af92e0b6c37aac7246330d41f0972c7585|Motie D66 - Cybersecurity|Moties · Ingediend bij Griffie · nog open",
       "changes": [
         {
@@ -3850,256 +4222,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "ec52dc85219000f9e8ab51ce5590cfa375659edcbf42bc0990c81f74f6adeb55": {
-      "title": "Artikel 36 vragen Groef Kersenboogerd",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/bae7f20d-0871-4ff4-a84d-ca8fb3711821",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-26T13:01:51+00:00",
-      "updated": "2026-12-07T16:21:14+00:00",
-      "last_change": "2026-12-07T16:21:14+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Artikel 36 vragen",
-      "kind": "overzichtsitem",
-      "rapport": "Artikel 36 vragen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-10-14",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "4ef26d6eb72945455af5246a385cc95ac242210fb80108ff9c706a29ebb85737",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Artikel 36 vragen Groef Kersenboogerd",
-        "Beantwoording Artikel 36 vragen Groef Kersenboogerd"
-      ],
-      "bijlagen": [
-        {
-          "t": "Artikel 36 vragen Groef Kersenboogerd",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cee521c2-6dfd-4f0f-9850-f249a545f356"
-        },
-        {
-          "t": "Beantwoording Artikel 36 vragen Groef Kersenboogerd",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c2ee766b-189a-49cb-bd00-9490cd931d0d"
-        }
-      ],
-      "content_checked": "2026-12-07T16:21:14+00:00",
-      "kw_sig": "4f53cda18c2b|4ef26d6eb72945455af5246a385cc95ac242210fb80108ff9c706a29ebb85737|Artikel 36 vragen Groef Kersenboogerd|Artikel 36 vragen",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T16:21:14+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 37 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "Artikel 36 vragen betreffende parkeerboetes omgeving Groef Kersenboogerd.",
-            "14-10-2026,",
-            "Geacht college,"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "bfc934a320dd425c5275c1882242e33f9ac11384072e9a46414ac46cc13dd84d": {
-      "title": "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1a892c15-f6c1-457a-b141-ccf590519a85",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-26T13:01:51+00:00",
-      "updated": "2026-12-07T16:21:01+00:00",
-      "last_change": "2026-12-07T16:21:01+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Artikel 36 vragen",
-      "kind": "overzichtsitem",
-      "rapport": "Artikel 36 vragen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-10-27",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "666f40867c006807863ff76fdafd80a663e142ff17a7b24b1cdd1d0d862bb59e",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-        "Tussenbericht artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-        "Beantwoording Artikel 36 vragen afvalcontainers en aanbiedplaatsen"
-      ],
-      "bijlagen": [
-        {
-          "t": "Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1320218b-c299-4fc5-b8f1-d8e51ff1c887"
-        },
-        {
-          "t": "Tussenbericht artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/63220908-4318-44a7-bc99-1efb36ad54ff"
-        },
-        {
-          "t": "Beantwoording Artikel 36 vragen afvalcontainers en aanbiedplaatsen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0605319e-d004-439a-ba59-e63576d7dd46"
-        }
-      ],
-      "content_checked": "2026-12-07T16:21:01+00:00",
-      "kw_sig": "4f53cda18c2b|666f40867c006807863ff76fdafd80a663e142ff17a7b24b1cdd1d0d862bb59e|Artikel 36 vragen afvalcontainers en aanbiedplaatsen|Artikel 36 vragen",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T16:21:01+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 30 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "(M",
-            "HOORN",
-            "Forum voor Democratie Fractie Hoorn"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "aa537bf81c4694775aee60c9210b373dfebf88d505b751f9fc3b33b46678e168": {
-      "title": "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/10e1b188-b0a0-4849-91f3-0c5f2dd57281",
-      "source": "Collegebesluiten",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:02+00:00",
-      "updated": "2026-12-07T16:19:19+00:00",
-      "last_change": "2026-12-07T16:19:19+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Brieven College",
-      "kind": "raadsbrief",
-      "rapport": "Brieven College",
-      "last_seen": "2026-12-08",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "doc_date": "2026-10-13",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|c55321e7ca59d3b1a8f829479ff2680948f0f8846f32edaa59abb98b42de37b7|Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière|Brieven College",
-      "missing_count": 0,
-      "text_hash": "c55321e7ca59d3b1a8f829479ff2680948f0f8846f32edaa59abb98b42de37b7",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière"
-      ],
-      "bijlagen": [
-        {
-          "t": "Raadsbrief reactie op raadsvragen mogelijkheden doneren Stadsvolière",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/dacb21e4-4661-4eea-a0db-57283d0a928b"
-        }
-      ],
-      "content_checked": "2026-12-07T16:19:19+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T16:19:19+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 43 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "GEMEENTE",
-            "HOORN",
-            "Aan de leden van de raad"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "1be30880c2dc2e2cf6017b8509088937cb2073f59980a44daad9c8f9efd310c6": {
-      "title": "Overige vragen maai- en snoeibeleid",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/95499ead-cf96-444a-a42c-d33ad0856d8a",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-26T12:46:32+00:00",
-      "updated": "2026-12-07T16:18:26+00:00",
-      "last_change": "2026-12-07T16:18:26+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Overige vragen raad",
-      "kind": "overzichtsitem",
-      "rapport": "Overige vragen raad",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-10-21",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "94251f271ffec274bdcb71cb8014005ae2f929969b72e69b7c098b19ff8c99a2",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "PRO overige vragen maai- en snoeibeleid",
-        "Beantwoording overige vragen inzake maai- en snoeibeleid"
-      ],
-      "bijlagen": [
-        {
-          "t": "PRO overige vragen maai- en snoeibeleid",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/df3553a3-7f38-457e-b368-a8a548be2a76"
-        },
-        {
-          "t": "Beantwoording overige vragen inzake maai- en snoeibeleid",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a1eb43d9-60b3-4ac3-97cf-ef826c8a980f"
-        }
-      ],
-      "content_checked": "2026-12-07T16:18:26+00:00",
-      "kw_sig": "4f53cda18c2b|94251f271ffec274bdcb71cb8014005ae2f929969b72e69b7c098b19ff8c99a2|Overige vragen maai- en snoeibeleid|Overige vragen raad",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T16:18:26+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 29 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "Overige vragen: Maaibeleid en herfst snoei Hoorn",
-            "Aan het college van burgemeester en wethouders van Hoorn",
-            "Geacht college,"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "c5286ea537548ebdba807ef8bfc59cc70be5dff19f88915198ccd5d89db120ae": {
-      "title": "Amendement HL D66 HvH - Marktgelden 2027",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/653cd759-c8c5-4992-b8e4-f5c62257ba74",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-07T15:46:02+00:00",
-      "updated": "2026-12-07T15:46:02+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "b7a2b7ee5512cadcf4cd10a3f98e88d843ead29d477c3bb68f1733277511cdae",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HL D66 HvH - Marktgelden 2027"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HL D66 HvH - Marktgelden 2027",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/848fe0d8-9240-47c6-b9e6-6a7cfae30076"
-        }
-      ],
-      "content_checked": "2026-12-08T10:31:47+00:00",
-      "kw_sig": "4f53cda18c2b|b7a2b7ee5512cadcf4cd10a3f98e88d843ead29d477c3bb68f1733277511cdae|Amendement HL D66 HvH - Marktgelden 2027|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-08T00:01:21+00:00"
-    },
     "82bb80529b96dcdf31a7d84120ceebdf0ace5c51a2b096b3233877bfb0871537": {
       "title": "Inwoners uitgenodigd voor raadscafé in De Witte Valk",
       "url": "https://www.hoorn.nl/nieuws/Inwoners-uitgenodigd-voor-raadscafe-in-De-Witte-Valk.html?utm_campaign=RSSfeed",
@@ -4447,7 +4569,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "fe31fce73282933bd1d1e4cf7d14a12e15746cf5522a8047aa52bcf64b7fb753",
-      "content_checked": "2026-12-08T10:16:27+00:00",
+      "content_checked": "2026-12-08T16:34:39+00:00",
       "kw_sig": "4f53cda18c2b|fe31fce73282933bd1d1e4cf7d14a12e15746cf5522a8047aa52bcf64b7fb753|Brief inwoner - Draagkracht van de Blauwe Berg bij de voorgenomen opvang- en huisvestingslocaties; verzoek om de cumulatieve belasting te betrekken|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "b684125144e4bf54c887b5867aeae6fb0ccb40fe991b117b2ff90ed9adce7980": {
@@ -4477,7 +4599,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Verzameloverzicht raadsvergadering 10 december 2026",
       "missing_count": 0,
       "text_hash": "9d246e127df4ce2d34f69ce420a5b7bf93328ea9738545efae9e02127343815b",
-      "content_checked": "2026-12-08T10:16:26+00:00",
+      "content_checked": "2026-12-08T16:34:38+00:00",
       "kw_sig": "4f53cda18c2b|9d246e127df4ce2d34f69ce420a5b7bf93328ea9738545efae9e02127343815b|Bijlage 7 - Financiële consequenties raadsvergadering|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Verzameloverzicht raadsvergadering 10 december 2026"
     },
     "8d43e3693abd89f0e4bfa059d50cf94863762491f3a54737bcc06219522d4e63": {
@@ -6639,7 +6761,7 @@
       "kw_sig": "4f53cda18c2b|d4ea91475b5149007c399601d4587f4415ceef668300460da6564e4228075c60|Gemeenteraad neemt besluit over toeristisch beleid|<p>Op dinsdag 20 oktober 2026 vindt er in de raadzaal van het stadhuis een raadsvergadering plaats. Het college heeft nieuw toeristisch beleid gemaakt en de gemeenteraad gaat hierover stemmen.</p>",
       "missing_count": 0,
       "text_hash": "d4ea91475b5149007c399601d4587f4415ceef668300460da6564e4228075c60",
-      "content_checked": "2026-12-07T16:18:02+00:00",
+      "content_checked": "2026-12-08T16:32:21+00:00",
       "changes": [
         {
           "at": "2026-11-28T13:02:11+00:00",
@@ -7236,7 +7358,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "8fd76525064eadd1aca52be0402d100e76737cb1fe1c4a1022a8b23da6443f2a",
-      "content_checked": "2026-12-08T09:47:35+00:00",
+      "content_checked": "2026-12-08T16:34:02+00:00",
       "kw_sig": "4f53cda18c2b|8fd76525064eadd1aca52be0402d100e76737cb1fe1c4a1022a8b23da6443f2a|Brief inwoner - Dringend verzoek aan gemeenteraad – informatievoorziening omwonenden Middelweg-Venneweg|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "eb33eef18cb51f3b6489fb07aa796382afaa7c1e795b6774629ca4df403f27ff": {
@@ -12895,7 +13017,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "0b8374171c07f1cacef95ccd53d0d7fccdf429e57150d30423a382152397fee2",
-      "content_checked": "2026-12-08T09:47:38+00:00",
+      "content_checked": "2026-12-08T16:34:06+00:00",
       "kw_sig": "4f53cda18c2b|0b8374171c07f1cacef95ccd53d0d7fccdf429e57150d30423a382152397fee2|Brief inwoner- Bezwaar tegen voorgestelde opvanglocatie Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "7c9190cbac0ff1a910e39d2139d5e0daf84e0716e2b6234eb4b8ba9c51c9cc1b": {
@@ -12925,7 +13047,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "af5cb35d219701fa4df936e33a9d8a546bf55ae25507a7f63f42ebc4ebdfaae9",
-      "content_checked": "2026-12-08T09:47:41+00:00",
+      "content_checked": "2026-12-08T16:34:08+00:00",
       "kw_sig": "4f53cda18c2b|af5cb35d219701fa4df936e33a9d8a546bf55ae25507a7f63f42ebc4ebdfaae9|Brief inwoner - Bezwaar AZC|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "22accb9f3714f442b4b506f73bf5ca17e4358384d2dd7f2074f1f51a77ffa3b7": {
@@ -21540,7 +21662,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4445aae2-1580-474a-9692-9bc6dc6c8ec7"
         }
       ],
-      "content_checked": "2026-12-07T16:21:08+00:00",
+      "content_checked": "2026-12-08T16:33:50+00:00",
       "kw_sig": "4f53cda18c2b|51e772c65929078ad0b097c7a67611034eb10065e9573188f078c6ea8a1dbc17|Artikel 36 vragen natuurbegraafplaats Zuiderveld IIII|Artikel 36 vragen",
       "report_pass": "2026-12-08T00:01:21+00:00"
     },
@@ -21697,7 +21819,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/826378fc-a39f-42d7-91e9-743bf603cf20"
         }
       ],
-      "content_checked": "2026-12-07T16:18:35+00:00",
+      "content_checked": "2026-12-08T16:32:48+00:00",
       "kw_sig": "4f53cda18c2b|f624d11b13fb34c029cb038f2dcc303afee5d1deac07393f9e71364b0905fed8|Artikel 36 vragen over communicatie rond werkzaamheden Plevier|Artikel 36 vragen",
       "report_pass": "2026-12-08T00:01:21+00:00"
     },
@@ -71530,8 +71652,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/df45c121-7dce-4de3-95ce-ac2f3f5fbe21"
         }
       ],
-      "content_checked": "2026-12-07T16:18:20+00:00",
-      "content_error": "429 Client Error: Too Many Requests for url: https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/a964dcfa-f359-47e4-bce"
+      "content_checked": "2026-12-08T16:32:39+00:00"
     },
     "bff0404a7eb1211c40c09b86cf38b30df00c76cc8b2a4eea543b378b8373e918": {
       "title": "Vraag aangebrachte graffiti op de nieuwe speeltoestellen aan de Johannes Poststraat",
@@ -75732,8 +75853,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ff56f172-4dfe-41a9-890e-7010d95183aa"
         }
       ],
-      "content_checked": "2026-12-07T16:18:01+00:00",
-      "content_error": "HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', port=443): Read timed out. (read timeout=30)"
+      "content_checked": "2026-12-08T16:32:21+00:00"
     },
     "810cd81f67d2074a2d1efcf3cbec306f7d0eaa5810bb5da98c1bce64cc4dae4b": {
       "title": "Artikel 36 vragen capaciteit en wachttijden bij Veilig Thuis Noord-Holland Noord",
@@ -75771,7 +75891,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/63058e9e-6406-4225-8c52-d061d12c14b3"
         }
       ],
-      "content_checked": "2026-12-07T16:18:18+00:00"
+      "content_checked": "2026-12-08T16:32:37+00:00"
     },
     "0b7ff0c9080ccc06aead476a6e8624ae8c2331df124c2427b7cce15b409c057a": {
       "title": "Artikel 36 vragen dak- en thuisloosheid en huisvesting bijzondere doelgroepen",
@@ -75809,7 +75929,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f34c6206-fa0a-4b5a-b0de-e6bbadb86333"
         }
       ],
-      "content_checked": "2026-12-07T16:19:50+00:00"
+      "content_checked": "2026-12-08T16:33:00+00:00"
     },
     "dbda65408cba16196bd3c421127b0c5cc8f25841e2d6691c2557834e05600094": {
       "title": "Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk",
@@ -75847,7 +75967,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/5e5225d2-b147-4ac8-a5be-a7f10635a656"
         }
       ],
-      "content_checked": "2026-12-07T16:20:17+00:00"
+      "content_checked": "2026-12-08T16:33:03+00:00"
     },
     "0abbcd79159d45b13bfb2b9b83d0bc6e5d8857f0c9071190976f5a87cbe7f2e5": {
       "title": "Artikel 36 vragen bijenvereniging Aziatische Hoornaar",
@@ -75885,7 +76005,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7e3ee672-c425-4d17-b06b-6946ac0acb0b"
         }
       ],
-      "content_checked": "2026-12-07T16:20:38+00:00"
+      "content_checked": "2026-12-08T16:33:05+00:00"
     },
     "11c60c99d4f8777c821be70f0780eedf56709eb3e39a30b8ac1d6254007b94c2": {
       "title": "Artikel 36 vragen parkeren Dijklander Ziekenhuis",
@@ -83645,7 +83765,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c463eddc-7688-4c16-8916-26e4683cfe53"
         }
       ],
-      "content_checked": "2026-12-07T16:18:09+00:00"
+      "content_checked": "2026-12-08T16:32:31+00:00"
     },
     "4aa7c46655207d978e0b1c4c064d4ef0974542a0d9260899b3cdfd5cf9c54f1d": {
       "title": "Raadsbrief tussentijdse rapportage MPG 2026",
@@ -83678,8 +83798,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6f866ced-b542-4ec5-8776-39f198a9667f"
         }
       ],
-      "content_checked": "2026-12-07T16:18:14+00:00",
-      "content_error": "429 Client Error: Too Many Requests for url: https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/45ca0d43-5181-47da-ad3"
+      "content_checked": "2026-12-08T16:32:32+00:00"
     },
     "f667dd6fe62e75b9694ef6acc1223653b0fc424282a1ec7b475ecd0290bc7a12": {
       "title": "Raadsbrief stand van zaken BIZ",
@@ -83712,8 +83831,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1d1f3c2b-8556-4c77-b712-860beba8c3fc"
         }
       ],
-      "content_checked": "2026-12-07T16:19:05+00:00",
-      "content_error": "HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', port=443): Read timed out. (read timeout=30)"
+      "content_checked": "2026-12-08T16:32:51+00:00"
     },
     "12efb8f34b25dd4e05d6b5bc4fcb8f333c09e8a32b8aebce62cd48a014bc164a": {
       "title": "Rapport GGD Regenboogpeiling Noord-Holland Noord 2026",
@@ -86443,7 +86561,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c11a6c70-abac-4038-bd7d-cd61abbe5386"
         }
       ],
-      "content_checked": "2026-12-07T16:20:45+00:00"
+      "content_checked": "2026-12-08T16:33:08+00:00"
     },
     "139c0c7dd0a4682938df33f3c4b189e0cce93bf2d9d0bc85efd2275976b7fd20": {
       "title": "Besluitenlijst 6 oktober 2026",
@@ -96845,7 +96963,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "39c16e0384c1b24e2f9fc364611ea21ebee621ec32fad06cee6ff27f5939c966",
-      "content_checked": "2026-12-08T09:47:30+00:00",
+      "content_checked": "2026-12-08T16:33:57+00:00",
       "kw_sig": "4f53cda18c2b|39c16e0384c1b24e2f9fc364611ea21ebee621ec32fad06cee6ff27f5939c966|Brief inwoner - Bezwaar tegen AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "010dca347bce3bc8478378d581c4c9e1bcda872a5eb4a9337d54f4dbe6b0d1bb": {
@@ -96880,7 +96998,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1be1e8b0eec49629905fc56ea50f8a6d224865876c57579d62107e7694ad0b86",
-      "content_checked": "2026-12-08T09:47:31+00:00",
+      "content_checked": "2026-12-08T16:33:57+00:00",
       "kw_sig": "4f53cda18c2b|1be1e8b0eec49629905fc56ea50f8a6d224865876c57579d62107e7694ad0b86|Brief inwoner - Bezwaarschrift komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "f5ec9d4dbe6eb94c7e3c6c113cb45f40070e011c9594c381cbe3d83fb2af030b": {
@@ -96915,7 +97033,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "90abbe7cccbf370a2c7f3077aa229c600f91a41db097d5146e365f6032221a3d",
-      "content_checked": "2026-12-08T09:47:32+00:00",
+      "content_checked": "2026-12-08T16:33:59+00:00",
       "kw_sig": "4f53cda18c2b|90abbe7cccbf370a2c7f3077aa229c600f91a41db097d5146e365f6032221a3d|Brief inwoner - Bezwaar komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "a5f71e6219c5c5b47002d1601cbe522720594240fc2951858f6938bc5b57861d": {
@@ -96950,7 +97068,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f60f947b212e67925ac8b7a3107712396095e01c57911a542130b31137b4918d",
-      "content_checked": "2026-12-08T09:47:33+00:00",
+      "content_checked": "2026-12-08T16:34:01+00:00",
       "kw_sig": "4f53cda18c2b|f60f947b212e67925ac8b7a3107712396095e01c57911a542130b31137b4918d|Brief inwoner - Bezwaar komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "89923f6c56ef501b31fa6b1b7ed55981138f0ef2e4732dd5baebc2edd33bd09e": {
@@ -96985,7 +97103,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3e4c435ec0ba25572f5fed6ada004a1d9c552b8be88eabf120c828a00f090645",
-      "content_checked": "2026-12-08T09:47:34+00:00",
+      "content_checked": "2026-12-08T16:34:02+00:00",
       "kw_sig": "4f53cda18c2b|3e4c435ec0ba25572f5fed6ada004a1d9c552b8be88eabf120c828a00f090645|Brief inwoner - Bezwaar komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "b790b7020367e5b058812d79d5b8f2c98a9ee18de767acc6ba20f7ecb985b55f": {
@@ -97020,7 +97138,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "aafab0c90a695a70704e136fa52d03a3621f9754b7d4e537d45c90bc2dccdf0d",
-      "content_checked": "2026-12-08T09:47:36+00:00",
+      "content_checked": "2026-12-08T16:34:03+00:00",
       "kw_sig": "4f53cda18c2b|aafab0c90a695a70704e136fa52d03a3621f9754b7d4e537d45c90bc2dccdf0d|Brief inwoner - Bezwaar komst AZC Blauwe Berg Hoorn|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "218be8b57f93a690dd0a0300931c3cde35b0c47277519da7afbc1bbf7c26c8b6": {
@@ -97055,7 +97173,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "978e8015246c2fe26bb443539b1578cb2e8308262c0f48099f6ff0d27ead4170",
-      "content_checked": "2026-12-08T09:47:36+00:00",
+      "content_checked": "2026-12-08T16:34:04+00:00",
       "kw_sig": "4f53cda18c2b|978e8015246c2fe26bb443539b1578cb2e8308262c0f48099f6ff0d27ead4170|Brief inwoner - Bezwaren en aandachtspunten Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "ffe5961af955647cdf470681b0b32b8caf2fa123dd6751446327f82f511f8f12": {
@@ -97090,7 +97208,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "dff70c458e80997d97fe89e73bb5605b95086627238e30c44713ffddec2cc9d3",
-      "content_checked": "2026-12-08T09:47:37+00:00",
+      "content_checked": "2026-12-08T16:34:04+00:00",
       "kw_sig": "4f53cda18c2b|dff70c458e80997d97fe89e73bb5605b95086627238e30c44713ffddec2cc9d3|Bezwaar inwoner - AZC|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "ff9c53bd65cb2b08135a3df8c83792c72da9459fe224623580cb19fc5ddaf84d": {
@@ -97125,7 +97243,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1ab301953801fdeb27b60f3f8bce9c579d83aeae7a0af981065faa2e8b694833",
-      "content_checked": "2026-12-08T09:47:37+00:00",
+      "content_checked": "2026-12-08T16:34:05+00:00",
       "kw_sig": "4f53cda18c2b|1ab301953801fdeb27b60f3f8bce9c579d83aeae7a0af981065faa2e8b694833|Bezwaarschrift inzake vestiging AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "6c3e2612bd3705476fca463781c9f05b1820b265caf6a9c10c1cd8e3c31fb0ec": {
@@ -97160,7 +97278,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6ce82678abb79d984c4f371360e6dc340611d7d5f0ace5012cb7ab4fdf3a1f9a",
-      "content_checked": "2026-12-08T09:47:39+00:00",
+      "content_checked": "2026-12-08T16:34:07+00:00",
       "kw_sig": "4f53cda18c2b|6ce82678abb79d984c4f371360e6dc340611d7d5f0ace5012cb7ab4fdf3a1f9a|Brief inbreng en bezwaren onderzoek tijdelijke huisvesting Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "ca0ebd9a82c2dc52ea4bc29d96f26aa6c65a1af635d8e762a27ae704c935fa00": {
@@ -97195,7 +97313,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9dc602aa9e40d2b3b040d8a3cf882ae57ce1aeb4ebe4c89e5624b37d8652a2c2",
-      "content_checked": "2026-12-08T09:47:42+00:00",
+      "content_checked": "2026-12-08T16:34:10+00:00",
       "kw_sig": "4f53cda18c2b|9dc602aa9e40d2b3b040d8a3cf882ae57ce1aeb4ebe4c89e5624b37d8652a2c2|Brief inwoner - Bezwaar komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "9ec5a05b66e72887b9accf7d38325a2b7c37d3d36802d84c631de8be7a6902c4": {
@@ -97230,7 +97348,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "bbfa29fb662ec68c449508e0639826b79d92fa59832072323c37d90bcadeeae4",
-      "content_checked": "2026-12-08T09:47:43+00:00",
+      "content_checked": "2026-12-08T16:34:10+00:00",
       "kw_sig": "4f53cda18c2b|bbfa29fb662ec68c449508e0639826b79d92fa59832072323c37d90bcadeeae4|Brief inwoner - Plannen voor AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "c28f90579259223feaf5fa3f165ec3bf967e56a08521605e87d19b0858dbe6dc": {
@@ -97265,7 +97383,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "68b8d79078a62ab969a0abf0c9330e854366b35decf3e59b97bcfac3cb41a256",
-      "content_checked": "2026-12-08T09:47:43+00:00",
+      "content_checked": "2026-12-08T16:34:11+00:00",
       "kw_sig": "4f53cda18c2b|68b8d79078a62ab969a0abf0c9330e854366b35decf3e59b97bcfac3cb41a256|Brief inwoner - Bezwaar komst AZC Blauwe Berg zevenster|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "1cb9c2e6a850cdb47197b7cb45a02d1239758049017b36d522db54b44d0afa6f": {
@@ -97300,7 +97418,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9045d74dc197cb75af38c0842797fa43acabba516ef264e5d047643d94d39e7e",
-      "content_checked": "2026-12-08T09:47:43+00:00",
+      "content_checked": "2026-12-08T16:34:12+00:00",
       "kw_sig": "4f53cda18c2b|9045d74dc197cb75af38c0842797fa43acabba516ef264e5d047643d94d39e7e|Bezwaarschrift inwoner - AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "e5f3da2925cbca0b3ea00a3890f6836a774b472bad6f53dfc0ec8d016567a949": {
@@ -97335,7 +97453,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f400cd6f4502b1ac9e11b1787813edc5b2d35f02388d75f6343f2544491bcf28",
-      "content_checked": "2026-12-08T09:47:44+00:00",
+      "content_checked": "2026-12-08T16:34:12+00:00",
       "kw_sig": "4f53cda18c2b|f400cd6f4502b1ac9e11b1787813edc5b2d35f02388d75f6343f2544491bcf28|Brief inwoner - Informatie onderzoekslocatie Blauwe Berg Middelweg/Venneweg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "5f2c0a6016d7edef95137603fc00b2ed703459adfab63158e07dfb619d730cf0": {
@@ -97370,7 +97488,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "b5206af08a51ddec078a0857af76704c07a76f07039323cfd95444f906bdd5f6",
-      "content_checked": "2026-12-08T09:47:45+00:00",
+      "content_checked": "2026-12-08T16:34:13+00:00",
       "kw_sig": "4f53cda18c2b|b5206af08a51ddec078a0857af76704c07a76f07039323cfd95444f906bdd5f6|Bezwaarschrift inwoner - Inzake onderzoek locatie Middelweg Hoorn Grote Waal|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "04b22d193f4e3ac71a045523690ffecceeaf5d08fa7e3f37592d4d9b35744b95": {
@@ -97405,7 +97523,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "db25f78fabaf8f6367aa71b8bbc9b1b3530fcd6daa04df2b628e90e97cf3fcd8",
-      "content_checked": "2026-12-08T09:47:45+00:00",
+      "content_checked": "2026-12-08T16:34:14+00:00",
       "kw_sig": "4f53cda18c2b|db25f78fabaf8f6367aa71b8bbc9b1b3530fcd6daa04df2b628e90e97cf3fcd8|Brief inwoner - Bezwaar AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "375968e460206d7bb764d3e178b9c8356bc4d4754535bffd71956caa7b7f7f7c": {
@@ -97440,7 +97558,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "582094d7590948b4961075dad10b207d1c15e410832a5946adf9ae846cf57dd9",
-      "content_checked": "2026-12-08T09:47:46+00:00",
+      "content_checked": "2026-12-08T16:34:14+00:00",
       "kw_sig": "4f53cda18c2b|582094d7590948b4961075dad10b207d1c15e410832a5946adf9ae846cf57dd9|Brief inwoner - Bezwaar komst AZC blauwe berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "53a7712d7556a8f32a89bf87e5d462d9cb864c8d0914199a888aaf7084cf7d3f": {
@@ -97475,7 +97593,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "b0c74c65146b7d09200d165c952bbec4b8068c0eaae6287f57e4ed7e66a91246",
-      "content_checked": "2026-12-08T09:47:54+00:00",
+      "content_checked": "2026-12-08T16:34:18+00:00",
       "kw_sig": "4f53cda18c2b|b0c74c65146b7d09200d165c952bbec4b8068c0eaae6287f57e4ed7e66a91246|Brief inwoner - Tegen een AZC op de Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "7d8ce24abf3d94feb16096094b0524e3a31ed9e3adb224f0f722f963b2ff9897": {
@@ -97510,7 +97628,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "788f85f2a48288cbc9a5b39bd1f8ed1a560749fd2e6d936a967811f2840539fe",
-      "content_checked": "2026-12-08T09:47:55+00:00",
+      "content_checked": "2026-12-08T16:34:19+00:00",
       "kw_sig": "4f53cda18c2b|788f85f2a48288cbc9a5b39bd1f8ed1a560749fd2e6d936a967811f2840539fe|Brief inwoner - Bezwaar komst AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "4dc5fb09dc35dc01c7175bc5a0b0f928c52500a83dadc84e7ecd0cb5afd715db": {
@@ -107858,22 +107976,22 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "ok": true,
         "count": 154,
         "new": 0,
         "note": "Laatste 30 dagen: 154 van 154 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T16:16:43+00:00",
+        "checked": "2026-12-08T16:31:11+00:00",
         "ok": true,
         "count": 8,
-        "new": 1,
+        "new": 0,
         "error": null,
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 519 documenten bekend. Dekking: vergaderingen van 2026-10-09 t/m 2027-01-22 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-08T16:17:53+00:00",
+        "checked": "2026-12-08T16:32:03+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -107881,14 +107999,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 571, Artikel 36 vragen 1052, Moties 816, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-08T16:17:54+00:00",
+        "checked": "2026-12-08T16:32:04+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-08T16:17:54+00:00",
+        "checked": "2026-12-08T16:32:04+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -107903,25 +108021,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T16:17:58+00:00",
+        "checked": "2026-12-08T16:32:04+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T16:21:18+00:00",
+        "checked": "2026-12-08T16:34:46+00:00",
         "ok": true,
         "count": 50,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (36 pdf), 1204 gevolgd (alle gemeenten), 31 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer. 1 pdf zonder tekst deze run."
+        "note": "50 documenten gecontroleerd (26 pdf), 1204 gevolgd (alle gemeenten), 24 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T16:21:18+00:00",
+        "checked": "2026-12-08T16:34:46+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T16:21:18+00:00",
+        "checked": "2026-12-08T16:34:46+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -107938,7 +108056,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -107972,7 +108090,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -107989,7 +108107,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -108003,7 +108121,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -108019,7 +108137,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -108111,7 +108229,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -108132,7 +108250,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -108152,7 +108270,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-08T16:15:38+00:00",
+        "checked": "2026-12-08T16:30:44+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -108268,7 +108386,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-08T16:00:55+00:00"
+      "hoorn": "2026-12-08T16:30:46+00:00"
     },
     "reports": {
       "hoorn": {
