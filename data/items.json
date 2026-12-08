@@ -3,6 +3,124 @@
     "hoorn"
   ],
   "items": {
+    "d284af25be978986ede364c8864d4fc0a5d774ec9d82dc29d0c274449a6b7d68": {
+      "title": "Amendement A - HVH - Regionale opvang en herverdeling taakstelling",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/90648cb4-91e9-4ebd-9a57-a90e68d29adb",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-04T14:45:55+00:00",
+      "updated": "2026-12-08T11:46:22+00:00",
+      "last_change": "2026-12-08T11:46:22+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "8435e28789e1dc06de7793e42eca58afcd9127c6764368ffdf81aa95d4eedd9d",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement HVH Regionale opvang en herverdeling taakstelling"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement HVH Regionale opvang en herverdeling taakstelling",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cc618d13-3df9-4105-be2b-1c0fe4f68257"
+        }
+      ],
+      "content_checked": "2026-12-08T11:46:22+00:00",
+      "kw_sig": "4f53cda18c2b|8435e28789e1dc06de7793e42eca58afcd9127c6764368ffdf81aa95d4eedd9d|Amendement A - HVH - Regionale opvang en herverdeling taakstelling|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T17:02:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "19:00"
+          ],
+          "removed": [
+            "19:30"
+          ]
+        },
+        {
+          "at": "2026-12-08T11:46:22+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "● Hoorn met 3.683 inwoners per km² tot de dichtstbevolkte gemeenten van Noord-Holland",
+            "● het college in de beantwoording van de technische vragen het ruimtegebrek van Hoorn",
+            "expliciet benoemt als een van de redenen voor het opnemen van een regionale AMV-"
+          ],
+          "removed": [
+            "● Hoorn met 3.683 inwoners per km² land tot de dichtstbevolkte gemeenten van Noord-Holland",
+            "Beslispunt 1a blijft ongewijzigd."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "b2828abcb3539ff992545a2d95d268e406661e969a157ff27dad5e3d263b474f": {
+      "title": "Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/97534250-f359-48bc-8dd1-924d739a38ad",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-04T14:45:55+00:00",
+      "updated": "2026-12-08T11:46:16+00:00",
+      "last_change": "2026-12-08T11:46:16+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "036abb15494d2dda15d6dffeaad5b63510dd38ff7471f3e3888840b5fb25d855",
+      "text_v": 2,
+      "bijlagen_titels": [],
+      "bijlagen": [],
+      "content_checked": "2026-12-08T11:46:16+00:00",
+      "kw_sig": "4f53cda18c2b|036abb15494d2dda15d6dffeaad5b63510dd38ff7471f3e3888840b5fb25d855|Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-07T17:01:55+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "19:00"
+          ],
+          "removed": [
+            "19:30"
+          ]
+        },
+        {
+          "at": "2026-12-08T11:46:16+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "32 zin(nen) toegevoegd of aangepast, 98 verwijderd of vervangen",
+          "added": [
+            "Raadsleden hebben het recht om een voorstel te doen een raadsbesluit aan te passen.",
+            "Zo’n aanpassingsvoorstel wordt een amendement genoemd.",
+            "Wanneer een amendement wordt aangenomen, moet het College dit precies zo uitvoeren."
+          ],
+          "removed": [
+            "Vorige pagina",
+            "Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing",
+            "ID"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "9167e234b278af33178540b8d3bb1dd622e90826678c5eff8cfe324aad25bdd5": {
       "title": "Raadsvergaderingen over voorkeurslocaties, stadsstrand, belastingen en sportbedrijf",
       "url": "https://www.hoorn.nl/nieuws/Raadsvergaderingen-over-voorkeurslocaties-stadsstrand-belastingen-en-sportbedrijf.html?utm_campaign=RSSfeed",
@@ -1723,7 +1841,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bd365142-da30-4a5b-a4be-ffb9f274bf76"
         }
       ],
-      "content_checked": "2026-12-08T05:31:59+00:00",
+      "content_checked": "2026-12-08T11:46:23+00:00",
       "kw_sig": "4f53cda18c2b|bff81351260ded9b9898463a951bad71c99cead39dcfdf3d40b9e46abec1e683|Motie VVD - Zorgvuldige vervolgparticipatie en leefomgevingsplan|Moties · Ingediend bij Griffie · nog open",
       "changes": [
         {
@@ -1740,102 +1858,6 @@
       ],
       "change_type": "Tekst gewijzigd",
       "report_pass": "2026-12-08T00:01:21+00:00"
-    },
-    "d284af25be978986ede364c8864d4fc0a5d774ec9d82dc29d0c274449a6b7d68": {
-      "title": "Amendement A - HVH - Regionale opvang en herverdeling taakstelling",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/90648cb4-91e9-4ebd-9a57-a90e68d29adb",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-04T14:45:55+00:00",
-      "updated": "2026-12-07T17:02:02+00:00",
-      "last_change": "2026-12-07T17:02:02+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "375fd7e673ed3acf74a783cd6a74d35ea3a1a20ea72ff890317c6327cd887f69",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HVH Regionale opvang en herverdeling taakstelling"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HVH Regionale opvang en herverdeling taakstelling",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c852b6a9-bcbb-445e-b133-59abc0467177"
-        }
-      ],
-      "content_checked": "2026-12-08T05:31:49+00:00",
-      "kw_sig": "4f53cda18c2b|375fd7e673ed3acf74a783cd6a74d35ea3a1a20ea72ff890317c6327cd887f69|Amendement A - HVH - Regionale opvang en herverdeling taakstelling|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T17:02:02+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "19:00"
-          ],
-          "removed": [
-            "19:30"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "b2828abcb3539ff992545a2d95d268e406661e969a157ff27dad5e3d263b474f": {
-      "title": "Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/97534250-f359-48bc-8dd1-924d739a38ad",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-04T14:45:55+00:00",
-      "updated": "2026-12-07T17:01:55+00:00",
-      "last_change": "2026-12-07T17:01:55+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "1d457d2127133454a68c311819713c93e4595c26e59082c53bbbbfa6d2c366e6",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HvH Geen locatiekeuze zonder volledige onderbouwing"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HvH Geen locatiekeuze zonder volledige onderbouwing",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/004045cd-9b18-4c51-ae34-8470b88bccd6"
-        }
-      ],
-      "content_checked": "2026-12-08T05:31:48+00:00",
-      "kw_sig": "4f53cda18c2b|1d457d2127133454a68c311819713c93e4595c26e59082c53bbbbfa6d2c366e6|Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-08T00:01:21+00:00",
-      "changes": [
-        {
-          "at": "2026-12-07T17:01:55+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "19:00"
-          ],
-          "removed": [
-            "19:30"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "ced55a35b915b24a4b54e938b44efed5e7bb30184e4f45eca8895568be78675a": {
       "title": "Fietsschouw: waar voelen inwoners zich onveilig?",
@@ -106809,14 +106831,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "ok": true,
         "count": 154,
         "new": 0,
         "note": "Laatste 30 dagen: 154 van 154 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T11:31:24+00:00",
+        "checked": "2026-12-08T11:46:00+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -106824,7 +106846,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 509 documenten bekend. Dekking: vergaderingen van 2026-10-09 t/m 2027-01-22 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-08T11:32:05+00:00",
+        "checked": "2026-12-08T11:46:13+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -106832,14 +106854,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 620, Brieven College 3026, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1052, Moties 812, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-08T11:32:06+00:00",
+        "checked": "2026-12-08T11:46:14+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-08T11:32:06+00:00",
+        "checked": "2026-12-08T11:46:14+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -106854,25 +106876,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T11:32:06+00:00",
+        "checked": "2026-12-08T11:46:14+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T11:33:13+00:00",
+        "checked": "2026-12-08T11:46:23+00:00",
         "ok": true,
-        "count": 50,
+        "count": 3,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (45 pdf), 1184 gevolgd (alle gemeenten), 3 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (0 pdf), 1184 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T11:33:13+00:00",
+        "checked": "2026-12-08T11:46:23+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T11:33:13+00:00",
+        "checked": "2026-12-08T11:46:23+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -106889,7 +106911,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -106923,7 +106945,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -106940,7 +106962,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -106954,7 +106976,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -106970,7 +106992,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -107062,7 +107084,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -107083,7 +107105,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -107103,7 +107125,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-08T11:30:51+00:00",
+        "checked": "2026-12-08T11:45:41+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
