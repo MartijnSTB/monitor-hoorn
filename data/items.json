@@ -3,6 +3,211 @@
     "hoorn"
   ],
   "items": {
+    "81ba717bc636ebf03d5cff9ab0b2b09c4e8b5e320d3c2d03c51515b5c4a8e12b": {
+      "title": "Amendement HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/eb488fe3-24b7-4313-974d-97b390463269",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-07T14:16:01+00:00",
+      "updated": "2026-12-08T14:47:29+00:00",
+      "last_change": "2026-12-08T14:47:29+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "036abb15494d2dda15d6dffeaad5b63510dd38ff7471f3e3888840b5fb25d855",
+      "text_v": 2,
+      "bijlagen_titels": [],
+      "bijlagen": [],
+      "content_checked": "2026-12-08T14:47:29+00:00",
+      "kw_sig": "4f53cda18c2b|036abb15494d2dda15d6dffeaad5b63510dd38ff7471f3e3888840b5fb25d855|Amendement HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-08T00:01:21+00:00",
+      "changes": [
+        {
+          "at": "2026-12-08T14:47:29+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "32 zin(nen) toegevoegd of aangepast, 66 verwijderd of vervangen",
+          "added": [
+            "Raadsleden hebben het recht om een voorstel te doen een raadsbesluit aan te passen.",
+            "Zo’n aanpassingsvoorstel wordt een amendement genoemd.",
+            "Wanneer een amendement wordt aangenomen, moet het College dit precies zo uitvoeren."
+          ],
+          "removed": [
+            "Vorige pagina",
+            "Amendement HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
+            "ID"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "f644bc43106bf5d7df1e5a798e81f6cf98fc4adb3edf3b3b2b5b288de63577df": {
+      "title": "Middelbrand op Gouw in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QWUl4Um53R3dxTWpqblU1bHp3aWtmSTd5RlpaOHRCSVFWUG4wQVU5QllTOWhSclFGQzVhUk1MVHZKRVBDOTF1UGM0SGZBa2lKRWR6UjByMTRwdUViaDNjbFJ1YjBJU2ZLQ3M0eFB5Z3llWkJLVDZiN3lsdjJfdw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T13:06+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Middelbrand op Gouw in Hoorn|"
+    },
+    "d7019b540b4c2e595f919510f94db97750f9ae0592e0ec8a1ad0dd4c4a9c7ee1": {
+      "title": "Brand in een winkel op Gouw in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaVQ1d29NODhoU2NyUDA5WjAxQmo5XzU3c0d2czdITWRIUzhENm1ZTUVWaktwQllMYW1hRE5uOXk4QWk5QWxYOXhPb2pZUm5MQ3VITERQQldMUG9yQTN5N2pnOVEybEJydEw0OTl1NVlGR3QtYzlvaHlFWE5wa1dGNDhiaExnR25rQVFtME9nQkpmWm5qM0w4ZXk4Y1ZtQVRMcnJXTjBsbWxvRGhJbzRjX0FiTERaaGM?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Alarmeringen.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T13:06+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand in een winkel op Gouw in Hoorn|"
+    },
+    "b981d397a450c034c8cce7798823af941a3f2e9da027fd828107f3733ea05f1a": {
+      "title": "Scootmobielgroep verrast bewoners Betsy Perk in Hoorn met sinterklaaslekkernijen",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVlhCMGowTmp3ZEdKY2g1NEdKZFdaTzhxckgyOWZ1RkFzSG4tOFlMNWhiZGc5eWNMbTZRUW0yX1Q4cHVzOXloNEZHc0ZvRVNHS20taEhFd2ZLdVZqSEdSekxvX2tydlB0V1pmUUh2Z1huajU0TFVrNjBFd2J4cUpjb2lrb2VnTjZPQl9fMGw2RG1GZi1YdnR2QmlzUFJvbnQwODBrVWtQazNqazRRd1hTRFdCQTZwYWl5SlY1SQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T14:25+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Scootmobielgroep verrast bewoners Betsy Perk in Hoorn met sinterklaaslekkernijen|"
+    },
+    "388095e67c259528f39548caece13f4e816bc7d28d4185b1ab43ac96f33d1936": {
+      "title": "Patientendossiers failliete tandarts in Hoorn terecht",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV3Nnel9tbzJ2UGF0Z1M3WmlDeWVuY3NISWUzSlRYbHdXVkJCTFN4MzBKUHNvV3lqelZXdFZrMEhBSmV0aHBQRnlob09rb3V1RHlmVUV5MWlYMmdaX2l0MGZTWlR4OURUN2F0d0xpeEJBNFNQOTdaX3hoRnduV0cyRDNaSi1DRXJtUzBETUp5cGFEUWY1eXB3NzFsRQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Streekomroep West-Friesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T14:22+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Patientendossiers failliete tandarts in Hoorn terecht|"
+    },
+    "aa980fe74a3d11f6f20c356bf45c6b84daf1052ca5d8a153767352aa28637ddb": {
+      "title": "Binnenstad Hoorn viert Kerstival met kerstmarkt en Santa Run",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ0RyZHBaV3NtQ2V4aV80VW1SNzdDbXZYWmtNZ010dUxZbnJmV3NLLVVWUHFiQ2t1U2kyQ3FKNTRWNG9MczhpMFZ4ZVR5S1FOc1ExLWFmdlp3UjNGbGVpWkx0MnQwcVlBLVp6d3EtU1VhU2REU2xrcXJnT3J3bTVuMWpFcjNUUlk2LWt3TTdYeVozbk84Ql9TQTJn?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T14:40+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Binnenstad Hoorn viert Kerstival met kerstmarkt en Santa Run|"
+    },
+    "0e19e1e247ad3959a9fc84b06ee8289a6a819f340105ed2de3c16ea60ebec5da": {
+      "title": "Gezocht: gezichten van Hoorn en omgeving",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaktuc1Z6MGVaRG9seHVUNk9uejRPLXhBZ2hBczBfcXRsTmJ4ZHRhdHpGOVVfT01fUjhsNV9OaGltVjU4SnJwV2QtMDBuUVBmaVRFSTVHaG1hc1lHMnFBOTBwa0ktTkFvb2pSRWRUaFFjSW4waDQxbzdMVHIwTUt6MGVZRmVzQQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T13:59+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gezocht: gezichten van Hoorn en omgeving|"
+    },
+    "9fa841a0953172dac7d072d7d17cfa97d8ff481889a74c469872ad464613f368": {
+      "title": "Brand in meterkast bij Wibra in centrum van Hoorn, klanten naar buiten",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONS1YSTNZMWhxa3NTbUhLZzdGd3Z6MWVEMUN0Y0sxcFp4YVRzeUtiUl9YZ1lOWFB0Q25GZ0lhOUNTOGFDNDJ1T0dUYWp3dFJUaEpsYmVYSmZqWkRQRjRVM1A5MnBSQWJ6REl6UXdPTTZHdVMtY0hvQnVJRnctSm9mQTNySmpGcmx3REFkN2QxV1NQMnlCeWZmRUMtNFEtNXdWVE1kWS1xcGh2RVh3a1RIcUlZQ1hVZ3dsODhTSnJxUFNIQTJCMkRPNHBvdjF1bjhBM3k5YVNyQ2Q?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "tekst",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T14:24+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand in meterkast bij Wibra in centrum van Hoorn, klanten naar buiten|"
+    },
+    "ffc083598738f5079530cde671f455b038882ad960c5c06609eb7357de7c3ad8": {
+      "title": "Hart van Hoorn bedankt twintig plusbewoners met kerststol op stadhuis",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNkVxaFZGRmlTSV9kQlVNYWxKdFpidk5MSnI4OExHaGxId3NnZjRhWGlDM2lhSkpOcmQ2TXJxS2hUN29RRXFvb0JTa2VTYk96SlhmMmlKY1BGQXR4UjhCWWY2Tm5rajBVNTc0SEdzTGRHa29vc1BnX1ByZHJqUk83X3FFU25YbGdlN21BRHJPMlRiRWJmY2d4Q2NieTQycU4tcmg2b2U1NzBwODdNUFE?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-08T14:46:38+00:00",
+      "updated": "2026-12-08T14:46:38+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-08T13:40+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Hart van Hoorn bedankt twintig plusbewoners met kerststol op stadhuis|"
+    },
     "598c5847621311946f944596b543d5a5da14588a0c0464e9347d32093afff3fc": {
       "title": "Motie 2 - HC, FvD - INGETROKKEN - Geef manifesto een volwaardige plek in de toekomst van de Hoornse popcultuur",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/68e52744-d713-41bb-adca-948cb27e21fe",
@@ -1348,7 +1553,7 @@
       "last_seen": "2026-12-08",
       "doc_date": "2026-12-08",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-08T10:34+01:00",
+      "published_at": "2026-12-08T11:30+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Ex-vriend uit Hoorn die tijdens vakantie planten water zou geven, begint hennepkwekerij. Taakstraf en terugbetaling van criminele inkomsten|"
     },
@@ -2060,7 +2265,7 @@
       "last_seen": "2026-12-08",
       "doc_date": "2026-12-08",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-08T10:52+01:00",
+      "published_at": "2026-12-08T11:40+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Van nieuwe keuken tot vrijwilligerswerk: bewoners in Hoorn delen miljoen euro dankzij Postcode Loterij|"
     },
@@ -3991,40 +4196,6 @@
       "kw_sig": "4f53cda18c2b|493d32fed3656c922920947ee5ec02fe5e598665245c09b3af2ab38f1ed1e2df|Belastingverordeningen 2027|Toezeggingen",
       "report_pass": "2026-12-08T00:01:21+00:00"
     },
-    "81ba717bc636ebf03d5cff9ab0b2b09c4e8b5e320d3c2d03c51515b5c4a8e12b": {
-      "title": "Amendement HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/eb488fe3-24b7-4313-974d-97b390463269",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-07T14:16:01+00:00",
-      "updated": "2026-12-07T14:16:01+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-08",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "76b6bdca2fc9d47d76f3a678c3d86ecef76f611cd17ac8dc27a737ee21b209ea",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HOOP! en PRO - Vonk"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HOOP! en PRO - Vonk",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ce042d8a-f27a-408d-a1ac-3eadab5924e9"
-        }
-      ],
-      "content_checked": "2026-12-08T08:46:18+00:00",
-      "kw_sig": "4f53cda18c2b|76b6bdca2fc9d47d76f3a678c3d86ecef76f611cd17ac8dc27a737ee21b209ea|Amendement HOOP, PRO - Wijs Vonkgebouw niet aan als mogelijke locatie voor huisvesting bijzondere doelgroepen|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-08T00:01:21+00:00"
-    },
     "ae71c56a23c2e94039f06ee4bf9ead3252f3ca7b7b91dafaeb125468239bf154": {
       "title": "Bezwaar inwoners - AZC Middelweg-Venneweg Hoorn",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/a0bcc86f-2052-430e-a202-05864f315788?documentId=f52a4e61-385e-40ee-bcd5-9b3c15ddbc11&agendaItemId=9d49404d-dfe0-4ada-aa82-705c7d45bdca",
@@ -4052,7 +4223,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "132bdc8bd12613e36abb39fe686f3da3641019ed1768cbc6527a5f2532662497",
-      "content_checked": "2026-12-08T08:31:22+00:00",
+      "content_checked": "2026-12-08T14:46:41+00:00",
       "kw_sig": "4f53cda18c2b|132bdc8bd12613e36abb39fe686f3da3641019ed1768cbc6527a5f2532662497|Bezwaar inwoners - AZC Middelweg-Venneweg Hoorn|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "09a7c6f0bbf7152d2a2efc2dd60d919e660a495d86b8ee8c5d2f75bb3a2a8dee": {
@@ -6097,10 +6268,10 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-05",
-      "doc_date": "2026-12-02",
+      "last_seen": "2026-12-08",
+      "doc_date": "2026-12-08",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-02T13:13+01:00",
+      "published_at": "2026-12-08T13:57+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Lezing in Hoorn over ‘republiek’ Wadway in Westfries Archief|"
     },
@@ -6786,7 +6957,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9ca5c4ef-9226-49e3-9997-b66c2d29ad17"
         }
       ],
-      "content_checked": "2026-12-08T08:31:50+00:00",
+      "content_checked": "2026-12-08T14:47:17+00:00",
       "kw_sig": "4f53cda18c2b|d70e3aee9774d273bc1b05284936fd96d1b29611842226be475a71f2dff51c0d|Brief inzake graffiti Praxis|Overige acties raad",
       "report_pass": "2026-12-08T00:01:21+00:00"
     },
@@ -10014,7 +10185,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4d7c29d7-9288-4cec-b020-996cbc0ffdf6"
         }
       ],
-      "content_checked": "2026-12-08T08:46:30+00:00",
+      "content_checked": "2026-12-08T14:47:30+00:00",
       "changes": [
         {
           "at": "2026-12-02T22:05:56+00:00",
@@ -10208,7 +10379,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9d4198b1-d06f-4c2c-9304-0a784db4073c"
         }
       ],
-      "content_checked": "2026-12-08T08:31:34+00:00",
+      "content_checked": "2026-12-08T14:47:02+00:00",
       "changes": [
         {
           "at": "2026-12-02T22:04:47+00:00",
@@ -12863,7 +13034,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "d4ffbb2c39840c778a3b0bcad431712bf963099e4daab6ecdfe619cc6841f4eb",
-      "content_checked": "2026-12-08T08:46:31+00:00",
+      "content_checked": "2026-12-08T14:47:31+00:00",
       "kw_sig": "4f53cda18c2b|d4ffbb2c39840c778a3b0bcad431712bf963099e4daab6ecdfe619cc6841f4eb|Mail inwoner - Medemenselijkheid|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "46d5f7bcb46290d0cf3acb8cbdbc99b00e0af3dd24a28ba4b4f9eea19f237be2": {
@@ -68246,7 +68417,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4b151a48-8e56-4c8f-86d8-99d1bd4dbefe"
         }
       ],
-      "content_checked": "2026-12-08T08:31:38+00:00"
+      "content_checked": "2026-12-08T14:47:04+00:00"
     },
     "9da0f197d1b752c604cece6736ca1c3969312ef2a7e64951c42a28e33679b22d": {
       "title": "Verordening_Rechtspositie raads- en commissieleden 2026",
@@ -68277,7 +68448,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8394fcc5-d830-42cf-9ddd-8acc4d7c5ac5"
         }
       ],
-      "content_checked": "2026-12-08T08:31:53+00:00"
+      "content_checked": "2026-12-08T14:47:20+00:00"
     },
     "e2833fa2aecfb20c1c519ad4b02df14bceed87d21d8b5aaa81e1c58326d111e6": {
       "title": "Verordening Vertrouwenscommissie 2020",
@@ -68308,7 +68479,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d2b4d7a2-03b4-44dc-b0f7-f0d1a3533170"
         }
       ],
-      "content_checked": "2026-12-08T08:31:55+00:00"
+      "content_checked": "2026-12-08T14:47:24+00:00"
     },
     "66bf7d3c713f3ecf2aa22f35ab805ef291a6b6eaeff210b5082dd8b84ddc40a5": {
       "title": "Verordening onderzoek doelmatigheid 213A",
@@ -68339,7 +68510,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fd7e149f-6e97-4b0e-95af-3a91260d6b82"
         }
       ],
-      "content_checked": "2026-12-08T08:31:58+00:00"
+      "content_checked": "2026-12-08T14:47:28+00:00"
     },
     "7746c66202b50e257a310992b6befafa85b093733386b7327c8b7154dcf4c755": {
       "title": "Verordening Auditcommissie Hoorn",
@@ -68370,7 +68541,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ff5cc5ed-a556-42b6-a19c-a9215c8c8942"
         }
       ],
-      "content_checked": "2026-12-08T08:46:35+00:00"
+      "content_checked": "2026-12-08T14:47:33+00:00"
     },
     "1c59c3355ede8ad6e2e330345d1c7819f107a49169576ff34163fffefff415db": {
       "title": "Screening wethouders raadsbesluit",
@@ -107247,14 +107418,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "ok": true,
         "count": 154,
         "new": 0,
         "note": "Laatste 30 dagen: 154 van 154 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T14:30:58+00:00",
+        "checked": "2026-12-08T14:46:19+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -107262,24 +107433,26 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 513 documenten bekend. Dekking: vergaderingen van 2026-10-09 t/m 2027-01-22 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-08T14:31:11+00:00",
+        "checked": "2026-12-08T14:46:37+00:00",
         "ok": true,
         "count": 491,
-        "new": 4,
+        "new": 0,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1052, Moties 814, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-08T14:31:12+00:00",
+        "checked": "2026-12-08T14:46:38+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-08T14:31:12+00:00",
+        "checked": "2026-12-08T14:46:41+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 49,
+        "new": 8,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -107292,25 +107465,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T14:31:12+00:00",
+        "checked": "2026-12-08T14:46:41+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T14:34:47+00:00",
+        "checked": "2026-12-08T14:47:33+00:00",
         "ok": true,
-        "count": 38,
+        "count": 11,
         "errors": 0,
-        "note": "38 documenten gecontroleerd (0 pdf), 1194 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "11 documenten gecontroleerd (2 pdf), 1194 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T14:34:47+00:00",
+        "checked": "2026-12-08T14:47:33+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T14:34:47+00:00",
+        "checked": "2026-12-08T14:47:33+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -107327,7 +107500,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -107361,7 +107534,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -107378,7 +107551,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -107392,7 +107565,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -107408,7 +107581,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -107500,7 +107673,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -107521,7 +107694,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -107541,7 +107714,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-08T14:30:41+00:00",
+        "checked": "2026-12-08T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
