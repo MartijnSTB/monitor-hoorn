@@ -2541,7 +2541,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cc618d13-3df9-4105-be2b-1c0fe4f68257"
         }
       ],
-      "content_checked": "2026-12-08T11:46:22+00:00",
+      "content_checked": "2026-12-08T18:02:13+00:00",
       "kw_sig": "4f53cda18c2b|8435e28789e1dc06de7793e42eca58afcd9127c6764368ffdf81aa95d4eedd9d|Amendement A - HVH - Regionale opvang en herverdeling taakstelling|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-08T00:01:21+00:00",
       "changes": [
@@ -2596,7 +2596,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-08T11:46:16+00:00",
+      "content_checked": "2026-12-08T18:02:07+00:00",
       "kw_sig": "4f53cda18c2b|036abb15494d2dda15d6dffeaad5b63510dd38ff7471f3e3888840b5fb25d855|Amendement C - HvH - Geen locatiekeuze zonder volledige onderbouwing|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-08T00:01:21+00:00",
       "changes": [
@@ -3913,7 +3913,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "9285ca73246578b918ae6be38dd3b4fb6ba67b9050e78281f23cfb468b404d58",
-      "content_checked": "2026-12-08T12:02:04+00:00",
+      "content_checked": "2026-12-08T18:02:16+00:00",
       "kw_sig": "4f53cda18c2b|9285ca73246578b918ae6be38dd3b4fb6ba67b9050e78281f23cfb468b404d58|Beantwoording aanvullende technische vragen EénHoorn|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "19e8643925287cc49ff82d16adb68651fc513d2247dea012069720136d02b14c": {
@@ -3943,7 +3943,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "46c0bd9820f360812abadb1c380ea514d1ee21d9b7b486527393ab3041a8fbf9",
-      "content_checked": "2026-12-08T12:02:04+00:00",
+      "content_checked": "2026-12-08T18:02:16+00:00",
       "kw_sig": "4f53cda18c2b|46c0bd9820f360812abadb1c380ea514d1ee21d9b7b486527393ab3041a8fbf9|Beantwoording 4e set technische vragen FvD|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "8bcb8d844e8d1e427122dd5567bcc79d2e433e01041019230c08c97ea1042f2b": {
@@ -4128,7 +4128,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bd365142-da30-4a5b-a4be-ffb9f274bf76"
         }
       ],
-      "content_checked": "2026-12-08T11:46:23+00:00",
+      "content_checked": "2026-12-08T18:02:15+00:00",
       "kw_sig": "4f53cda18c2b|bff81351260ded9b9898463a951bad71c99cead39dcfdf3d40b9e46abec1e683|Motie VVD - Zorgvuldige vervolgparticipatie en leefomgevingsplan|Moties · Ingediend bij Griffie · nog open",
       "changes": [
         {
@@ -21611,7 +21611,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6d4f4cd32a5a52a38536daa85db5e67b463272760390fd5f46491e7aa0ff631f",
-      "content_checked": "2026-12-08T11:33:13+00:00",
+      "content_checked": "2026-12-08T18:02:07+00:00",
       "kw_sig": "4f53cda18c2b|6d4f4cd32a5a52a38536daa85db5e67b463272760390fd5f46491e7aa0ff631f|Technische aanvullende vragen FvD|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "265ffcc2db5d33cd89761334d2900141269862cc6059093ff45d21fe824ed1c8": {
@@ -108157,14 +108157,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "ok": true,
         "count": 154,
         "new": 0,
         "note": "Laatste 30 dagen: 154 van 154 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-08T17:46:10+00:00",
+        "checked": "2026-12-08T18:01:38+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -108172,22 +108172,22 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 519 documenten bekend. Dekking: vergaderingen van 2026-10-09 t/m 2027-01-22 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-08T17:46:42+00:00",
+        "checked": "2026-12-08T18:02:03+00:00",
         "ok": true,
         "count": 491,
-        "new": 1,
+        "new": 0,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 571, Artikel 36 vragen 1052, Moties 817, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-08T17:46:42+00:00",
+        "checked": "2026-12-08T18:02:03+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-08T17:46:45+00:00",
+        "checked": "2026-12-08T18:02:06+00:00",
         "ok": true,
         "count": 53,
         "new": 0,
@@ -108204,25 +108204,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-08T17:46:45+00:00",
+        "checked": "2026-12-08T18:02:06+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-08T17:47:57+00:00",
+        "checked": "2026-12-08T18:02:16+00:00",
         "ok": true,
-        "count": 50,
+        "count": 6,
         "errors": 0,
-        "note": "50 documenten gecontroleerd (44 pdf), 1206 gevolgd (alle gemeenten), 4 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "6 documenten gecontroleerd (3 pdf), 1206 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-08T17:47:57+00:00",
+        "checked": "2026-12-08T18:02:16+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-08T17:47:57+00:00",
+        "checked": "2026-12-08T18:02:16+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -108239,7 +108239,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -108273,7 +108273,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -108290,7 +108290,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -108304,7 +108304,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -108320,7 +108320,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -108412,7 +108412,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -108433,7 +108433,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -108453,7 +108453,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-08T17:45:28+00:00",
+        "checked": "2026-12-08T18:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -108569,7 +108569,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-08T17:30:53+00:00"
+      "hoorn": "2026-12-08T18:00:56+00:00"
     },
     "reports": {
       "hoorn": {
