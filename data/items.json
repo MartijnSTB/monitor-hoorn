@@ -3,6 +3,79 @@
     "hoorn"
   ],
   "items": {
+    "17c9c2d8eeaab23853ea35ef92601e9149afbdb615191dfc18d25d826bdf3df7": {
+      "title": "Verordening burgerinitiatief",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5af5bf86-2dca-4b8c-b17e-8cbd4208150a",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:27+00:00",
+      "updated": "2026-12-09T15:32:08+00:00",
+      "last_change": "2026-12-09T15:32:08+00:00",
+      "hash": "",
+      "revisions": 4,
+      "excerpt": "Interne regelingen Raad en Commissies",
+      "kind": "overzichtsitem",
+      "rapport": "Interne regelingen Raad en Commissies",
+      "last_seen": "2026-12-09",
+      "report_pass": "2026-12-09T00:02:05+00:00",
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|acde8a3609c15a4a870e14a59a8d38a23c89c4b264e68f7ec12ba45e7ffd416c|Verordening burgerinitiatief|Interne regelingen Raad en Commissies",
+      "missing_count": 0,
+      "text_hash": "acde8a3609c15a4a870e14a59a8d38a23c89c4b264e68f7ec12ba45e7ffd416c",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Verordening burgerinitiatief Hoorn Overheid.nl"
+      ],
+      "bijlagen": [
+        {
+          "t": "Verordening burgerinitiatief Hoorn Overheid.nl",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4d7c29d7-9288-4cec-b020-996cbc0ffdf6"
+        }
+      ],
+      "content_checked": "2026-12-09T15:32:08+00:00",
+      "changes": [
+        {
+          "at": "2026-12-02T22:05:56+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 145 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "Raadsbesluit gemeente Hoorn",
+            "| 1",
+            "Verordening burgerinitiatief Hoorn 2002"
+          ]
+        },
+        {
+          "at": "2026-12-03T04:17:52+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "145 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Raadsbesluit gemeente Hoorn",
+            "| 1",
+            "Verordening burgerinitiatief Hoorn 2002"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        },
+        {
+          "at": "2026-12-09T15:32:08+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 145 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', ]"
+          ],
+          "removed": [
+            "Raadsbesluit gemeente Hoorn",
+            "| 1",
+            "Verordening burgerinitiatief Hoorn 2002"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "687b962896455d86f34a1f7ebead9af266d906d1b1fd106a89f457c0a641f584": {
       "title": "Gemeente helpt project Plusbewoners",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1ed880d3-cee4-4f1e-9147-da9d4f29e0bd",
@@ -8718,7 +8791,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9ca5c4ef-9226-49e3-9997-b66c2d29ad17"
         }
       ],
-      "content_checked": "2026-12-09T09:16:17+00:00",
+      "content_checked": "2026-12-09T15:31:21+00:00",
       "kw_sig": "4f53cda18c2b|d70e3aee9774d273bc1b05284936fd96d1b29611842226be475a71f2dff51c0d|Brief inzake graffiti Praxis|Overige acties raad",
       "report_pass": "2026-12-09T00:02:05+00:00"
     },
@@ -11917,66 +11990,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "17c9c2d8eeaab23853ea35ef92601e9149afbdb615191dfc18d25d826bdf3df7": {
-      "title": "Verordening burgerinitiatief",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5af5bf86-2dca-4b8c-b17e-8cbd4208150a",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:27+00:00",
-      "updated": "2026-12-03T04:17:52+00:00",
-      "last_change": "2026-12-03T04:17:52+00:00",
-      "hash": "",
-      "revisions": 3,
-      "excerpt": "Interne regelingen Raad en Commissies",
-      "kind": "overzichtsitem",
-      "rapport": "Interne regelingen Raad en Commissies",
-      "last_seen": "2026-12-09",
-      "report_pass": "2026-12-09T00:02:05+00:00",
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|cf6852641a9e953526e24cd28ad30903519834a0f74fddf0c6c8bdcb4f4033c4|Verordening burgerinitiatief|Interne regelingen Raad en Commissies",
-      "missing_count": 0,
-      "text_hash": "cf6852641a9e953526e24cd28ad30903519834a0f74fddf0c6c8bdcb4f4033c4",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Verordening burgerinitiatief Hoorn Overheid.nl"
-      ],
-      "bijlagen": [
-        {
-          "t": "Verordening burgerinitiatief Hoorn Overheid.nl",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4d7c29d7-9288-4cec-b020-996cbc0ffdf6"
-        }
-      ],
-      "content_checked": "2026-12-09T09:16:23+00:00",
-      "changes": [
-        {
-          "at": "2026-12-02T22:05:56+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 145 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "Raadsbesluit gemeente Hoorn",
-            "| 1",
-            "Verordening burgerinitiatief Hoorn 2002"
-          ]
-        },
-        {
-          "at": "2026-12-03T04:17:52+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "145 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
-          "added": [
-            "Raadsbesluit gemeente Hoorn",
-            "| 1",
-            "Verordening burgerinitiatief Hoorn 2002"
-          ],
-          "removed": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "106e211e8d89691785ee23c4cb05f4d8bf166451790a894a26256551a15730be": {
       "title": "Verzamelmap ingekomen stukken derden tbv verkiezingsprogramma's en coalitieakkoord",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/09a9cc23-b092-414f-9c65-e4df3db14cf9",
@@ -14741,7 +14754,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "d4ffbb2c39840c778a3b0bcad431712bf963099e4daab6ecdfe619cc6841f4eb",
-      "content_checked": "2026-12-09T09:16:24+00:00",
+      "content_checked": "2026-12-09T15:32:10+00:00",
       "kw_sig": "4f53cda18c2b|d4ffbb2c39840c778a3b0bcad431712bf963099e4daab6ecdfe619cc6841f4eb|Mail inwoner - Medemenselijkheid|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "46d5f7bcb46290d0cf3acb8cbdbc99b00e0af3dd24a28ba4b4f9eea19f237be2": {
@@ -70124,7 +70137,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4b151a48-8e56-4c8f-86d8-99d1bd4dbefe"
         }
       ],
-      "content_checked": "2026-12-09T09:16:13+00:00"
+      "content_checked": "2026-12-09T15:31:16+00:00"
     },
     "9da0f197d1b752c604cece6736ca1c3969312ef2a7e64951c42a28e33679b22d": {
       "title": "Verordening_Rechtspositie raads- en commissieleden 2026",
@@ -70155,7 +70168,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8394fcc5-d830-42cf-9ddd-8acc4d7c5ac5"
         }
       ],
-      "content_checked": "2026-12-09T09:16:19+00:00"
+      "content_checked": "2026-12-09T15:31:23+00:00"
     },
     "e2833fa2aecfb20c1c519ad4b02df14bceed87d21d8b5aaa81e1c58326d111e6": {
       "title": "Verordening Vertrouwenscommissie 2020",
@@ -70186,7 +70199,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d2b4d7a2-03b4-44dc-b0f7-f0d1a3533170"
         }
       ],
-      "content_checked": "2026-12-09T09:16:20+00:00"
+      "content_checked": "2026-12-09T15:31:25+00:00"
     },
     "66bf7d3c713f3ecf2aa22f35ab805ef291a6b6eaeff210b5082dd8b84ddc40a5": {
       "title": "Verordening onderzoek doelmatigheid 213A",
@@ -70217,7 +70230,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fd7e149f-6e97-4b0e-95af-3a91260d6b82"
         }
       ],
-      "content_checked": "2026-12-09T09:16:22+00:00"
+      "content_checked": "2026-12-09T15:31:27+00:00"
     },
     "7746c66202b50e257a310992b6befafa85b093733386b7327c8b7154dcf4c755": {
       "title": "Verordening Auditcommissie Hoorn",
@@ -70248,7 +70261,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ff5cc5ed-a556-42b6-a19c-a9215c8c8942"
         }
       ],
-      "content_checked": "2026-12-09T09:16:26+00:00"
+      "content_checked": "2026-12-09T15:32:12+00:00"
     },
     "1c59c3355ede8ad6e2e330345d1c7819f107a49169576ff34163fffefff415db": {
       "title": "Screening wethouders raadsbesluit",
@@ -96965,7 +96978,7 @@
       "kw_sig": "4f53cda18c2b||Werkversie Begroting 2027 ( aangepaste versie)|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Werkversie Begroting 2027 ( aangepaste versie).pdf\"; filename*=UTF-8''Werkversie%20Begroting%202027%20%28%20aangepaste%20versie%29.pdf|04038152d7ce484b905d020b3836bc917b32c419124bd8ec4fddc92566ae7b35",
-      "content_checked": "2026-12-08T15:16:59+00:00"
+      "content_checked": "2026-12-09T15:31:13+00:00"
     },
     "56c9fbce5550792fa0e0c83ea543a7cffb9c74aa6900eee87214edc219206204": {
       "title": "Ontwikkelingen en beleidsaccenten Begroting 2027",
@@ -96995,7 +97008,7 @@
       "kw_sig": "4f53cda18c2b|2a6770db54ba8ec0aaa5202a224b2f550682eba2ec7fe7c87ac1edd09378b244|Ontwikkelingen en beleidsaccenten Begroting 2027|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "2a6770db54ba8ec0aaa5202a224b2f550682eba2ec7fe7c87ac1edd09378b244",
-      "content_checked": "2026-12-08T15:17:01+00:00"
+      "content_checked": "2026-12-09T15:31:14+00:00"
     },
     "bb7361cc083fcfb2b2774b60180849c0750070b30b61a6078084d8d44fa3fd0b": {
       "title": "Technische vragen HvH",
@@ -108999,14 +109012,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "ok": true,
         "count": 159,
         "new": 0,
         "note": "Laatste 30 dagen: 159 van 159 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-09T15:15:45+00:00",
+        "checked": "2026-12-09T15:30:58+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -109014,22 +109027,22 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 520 documenten bekend. Dekking: vergaderingen van 2026-10-10 t/m 2027-01-23 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-09T15:15:58+00:00",
+        "checked": "2026-12-09T15:31:10+00:00",
         "ok": true,
         "count": 491,
-        "new": 2,
+        "new": 0,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1052, Moties 819, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-09T15:15:58+00:00",
+        "checked": "2026-12-09T15:31:10+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-09T15:15:58+00:00",
+        "checked": "2026-12-09T15:31:10+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -109044,25 +109057,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-09T15:15:58+00:00",
+        "checked": "2026-12-09T15:31:10+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-09T15:17:16+00:00",
+        "checked": "2026-12-09T15:32:12+00:00",
         "ok": true,
-        "count": 42,
+        "count": 10,
         "errors": 0,
-        "note": "42 documenten gecontroleerd (27 pdf), 1202 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "10 documenten gecontroleerd (2 pdf), 1202 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-09T15:17:16+00:00",
+        "checked": "2026-12-09T15:32:12+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-09T15:17:16+00:00",
+        "checked": "2026-12-09T15:32:12+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -109079,7 +109092,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -109113,7 +109126,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -109130,7 +109143,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -109144,7 +109157,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -109160,7 +109173,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -109252,7 +109265,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -109273,7 +109286,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -109293,7 +109306,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-09T15:15:29+00:00",
+        "checked": "2026-12-09T15:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -109409,7 +109422,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-09T15:00:56+00:00"
+      "hoorn": "2026-12-09T15:30:42+00:00"
     },
     "reports": {
       "hoorn": {
