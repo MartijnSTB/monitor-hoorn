@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "36d7c86ace75fa8ce12780a490a8ca3daeb98a803f1d92585c81577b90b81f63": {
+      "title": "Tijdelijk cameratoezicht bij fietstunnel onder de Westfrisiaweg",
+      "url": "https://www.hoorn.nl/nieuws/Tijdelijk-cameratoezicht-bij-fietstunnel-onder-de-Westfrisiaweg.html?utm_campaign=RSSfeed",
+      "source": "Nieuws",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T14:45:59+00:00",
+      "updated": "2026-12-09T20:46:02+00:00",
+      "last_change": "2026-12-09T20:46:02+00:00",
+      "hash": "",
+      "revisions": 2,
+      "doc_date": "2026-12-09",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "published_at": "2026-12-09T16:30+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>",
+      "missing_count": 0,
+      "text_hash": "656c6ed336cab241a86327e9b8f6ecca2ba7108ca6c5e2d638942d2d39c56340",
+      "content_checked": "2026-12-09T20:46:02+00:00",
+      "kw_sig": "4f53cda18c2b|656c6ed336cab241a86327e9b8f6ecca2ba7108ca6c5e2d638942d2d39c56340|Tijdelijk cameratoezicht bij fietstunnel onder de Westfrisiaweg|<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>",
+      "changes": [
+        {
+          "at": "2026-12-09T20:46:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "5 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [
+            "Online formulieren tijdelijk niet bruikbaar",
+            "Melding sluiten",
+            "Vanwege onderhoud is het niet mogelijk om de online formulieren te gebruiken."
+          ],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "31bbd5e782502a65b3a62b28944f208efd6db3c93117a6810d69d4e46c2baffe": {
       "title": "Motie D66 - Kansrijke innovatieclusters",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/45291b87-8770-48c5-a66f-be84c052c41f",
@@ -2157,28 +2197,6 @@
         }
       ],
       "change_type": "Tekst gewijzigd"
-    },
-    "36d7c86ace75fa8ce12780a490a8ca3daeb98a803f1d92585c81577b90b81f63": {
-      "title": "Tijdelijk cameratoezicht bij fietstunnel onder de Westfrisiaweg",
-      "url": "https://www.hoorn.nl/nieuws/Tijdelijk-cameratoezicht-bij-fietstunnel-onder-de-Westfrisiaweg.html?utm_campaign=RSSfeed",
-      "source": "Nieuws",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T14:45:59+00:00",
-      "updated": "2026-12-09T14:45:59+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "doc_date": "2026-12-09",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "published_at": "2026-12-09T16:30+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>",
-      "missing_count": 0,
-      "text_hash": "bb191a15e27d7c5398e294b0c7a0602d357eb7fb09edf979ac46837b3e145c3a",
-      "content_checked": "2026-12-09T14:46:00+00:00",
-      "kw_sig": "4f53cda18c2b|bb191a15e27d7c5398e294b0c7a0602d357eb7fb09edf979ac46837b3e145c3a|Tijdelijk cameratoezicht bij fietstunnel onder de Westfrisiaweg|<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>"
     },
     "650e05e6efaeb0cab561cd3a2a25156fa5a0e7f468e52c8ff929cf36fd2c25b3": {
       "title": "Overige vragen halfjaarrapportage jeugdzorg",
@@ -109766,14 +109784,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "ok": true,
         "count": 159,
         "new": 0,
         "note": "Laatste 30 dagen: 159 van 159 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-09T20:43:21+00:00",
+        "checked": "2026-12-09T20:45:47+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -109781,7 +109799,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 520 documenten bekend. Dekking: vergaderingen van 2026-10-10 t/m 2027-01-23 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-09T20:43:32+00:00",
+        "checked": "2026-12-09T20:46:01+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -109789,14 +109807,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1052, Moties 819, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-09T20:43:33+00:00",
+        "checked": "2026-12-09T20:46:01+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-09T20:43:33+00:00",
+        "checked": "2026-12-09T20:46:01+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -109811,25 +109829,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-09T20:43:33+00:00",
+        "checked": "2026-12-09T20:46:01+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-09T20:44:05+00:00",
+        "checked": "2026-12-09T20:46:02+00:00",
         "ok": true,
-        "count": 26,
+        "count": 1,
         "errors": 0,
-        "note": "26 documenten gecontroleerd (18 pdf), 1213 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 1213 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-09T20:44:05+00:00",
+        "checked": "2026-12-09T20:46:02+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-09T20:44:05+00:00",
+        "checked": "2026-12-09T20:46:02+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -109846,7 +109864,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -109880,7 +109898,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -109897,7 +109915,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -109911,7 +109929,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -109927,7 +109945,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -110019,7 +110037,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -110040,7 +110058,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -110060,7 +110078,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-09T20:43:05+00:00",
+        "checked": "2026-12-09T20:45:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
