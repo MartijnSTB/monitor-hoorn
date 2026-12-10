@@ -3,6 +3,190 @@
     "hoorn"
   ],
   "items": {
+    "e5fbf636522e3afe65b3b8c9ecf27a6fa952f29e79610c4c0e285b3857ae801d": {
+      "title": "Verkeersbesluit – parkeerverbod Botter, te Hoorn",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-573989.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Lijn 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Gemeente Hoorn Parkeerverbod Botter 65/72",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verkeersbesluit – parkeerverbod Botter, te Hoorn|Gemeente Hoorn Parkeerverbod Botter 65/72"
+    },
+    "44d61ee1f403b81e76cbe45fc0daf8b7bf7963a210d563df897d6fb83d58745e": {
+      "title": "EVENEMENTAANVRAAG Kermis DB One",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572072.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Dubbele Buurt, Hoorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||EVENEMENTAANVRAAG Kermis DB One|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "c8577c768b265d64b39eb60465d04225bf5fb7dc4e7f4fd4ba593d18bfdbe762": {
+      "title": "Oude Doelenkade 13 VERLENGEN BESLISTERMIJN OMGEVINGSVERGUNNING",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-574576.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "geo": [
+        52.638597,
+        5.063671
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Oude Doelenkade 13 te Hoorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Oude Doelenkade 13 VERLENGEN BESLISTERMIJN OMGEVINGSVERGUNNING|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "c0915554c0940d2ae8bde14ed251493f04ef8b42ba05dcf9166f422d1696b9f9": {
+      "title": "Verkeersbesluit – parkeerverbod Pissarrohof, te Hoorn",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-573952.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "verkeersbesluit of -mededeling",
+      "locatie": "Vlak 1",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Gemeente Hoorn Parkeerverbod Pissarohof",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||Verkeersbesluit – parkeerverbod Pissarrohof, te Hoorn|Gemeente Hoorn Parkeerverbod Pissarohof"
+    },
+    "0c98875d2f3fdf2809fc4fabfbfcc181b4d632a4e5f424a7f037db33dd71e441": {
+      "title": "EVENEMENTAANVRAAG Koningsnacht- dag DB One",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572080.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Dubbele Buurt, Hoorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||EVENEMENTAANVRAAG Koningsnacht- dag DB One|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
+    "d2921144384c1a24c287eefcee2fb9930028ca7d45697b0d67335753432a5c24": {
+      "title": "EVENEMENTAANVRAAG Carnaval Zwaag",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-572062.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T08:15:30+00:00",
+      "updated": "2026-12-10T08:15:30+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-10",
+      "koop_dates": {
+        "available": "2026-12-10",
+        "issued": null,
+        "date": "2026-12-10"
+      },
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "koop_type": "evenementenvergunning",
+      "locatie": "Dorpsstraat, Zwaag",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10",
+      "published_at_tried": true,
+      "published_at": "2026-12-10T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "geo_tried": true,
+      "kw_sig": "4f53cda18c2b||EVENEMENTAANVRAAG Carnaval Zwaag|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-10"
+    },
     "4b6120ba03bc6d044c6f9bcba071fee83a13cd0216b01eb0dca97b09be3f935b": {
       "title": "Vier van Noord-Holland: Schaatscompetitie start donderdag in Hoorn",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcDNyMm9Cb3YyTW9DRW9NOTdUTG1JMGRzbnpjckhXbjEtSnVlN1BWUlRoOTI3d1J3X3RacUFNdGFKcXlGckxEUm43VlUwOVY4OFNwWmYxYVpvZXAwc3RLWWE2dFhva0FyWXlpMFdUa2ZITEktMGZNV2xWdDdtSDgzVWM5bkFlenRaRlVtY050bmF1XzBTM0ZoT2hleVI?oc=5",
@@ -644,7 +828,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a6fef9c1-7678-4dca-b0b1-2c737847d12f"
         }
       ],
-      "content_checked": "2026-12-10T02:01:38+00:00",
+      "content_checked": "2026-12-10T08:16:20+00:00",
       "kw_sig": "4f53cda18c2b|757cc713ab5f38ca91298dce2584fc8429622611e9e3049fbf07dc0a1b06a2ce|8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters|Moties · Ingediend bij Griffie · nog open",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -680,7 +864,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3755f76-d86a-49f9-95dc-ca8072668a18"
         }
       ],
-      "content_checked": "2026-12-10T02:01:39+00:00",
+      "content_checked": "2026-12-10T08:16:21+00:00",
       "kw_sig": "4f53cda18c2b|d0a530554696b233aaa4f893baaf1bbfb96158c21eea81b76563f2c6ae633fc0|8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Ingediend bij Griffie · nog open",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -716,7 +900,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bc333300-2e8c-4852-8ea8-ae1e6d547fc9"
         }
       ],
-      "content_checked": "2026-12-10T02:01:42+00:00",
+      "content_checked": "2026-12-10T08:16:23+00:00",
       "kw_sig": "4f53cda18c2b|ea97f52d38efda49cc5d0352fd5582c0652baa4ffc862662363642aff68e3b77|8.2.2 Motie EH, HC - Toeristenbelasting|Moties · Ingediend bij Griffie · nog open",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -752,7 +936,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/53c90c73-3d12-4130-a243-548375fb85bb"
         }
       ],
-      "content_checked": "2026-12-10T02:01:43+00:00",
+      "content_checked": "2026-12-10T08:16:31+00:00",
       "kw_sig": "4f53cda18c2b|23669eb08099dcc6591fe7ef8155824c003dc8fab5b85441883c19a0b9efe1cc|8.5.5 Motie Geef de raad op tijd zicht op wat Hoorn overhoudt|Moties · Ingediend bij Griffie · nog open",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -786,7 +970,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3116d09-8b45-472e-81ef-1ad6610494a3"
         }
       ],
-      "content_checked": "2026-12-10T02:01:29+00:00",
+      "content_checked": "2026-12-10T08:16:12+00:00",
       "kw_sig": "4f53cda18c2b|84ab9fb03d3638f17641bc417433d4c80d0875e27c2c40357fe07f9ba9478b41|8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -820,7 +1004,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4b2069dd-f7bd-4c33-b476-68a5e340d4bf"
         }
       ],
-      "content_checked": "2026-12-10T02:01:31+00:00",
+      "content_checked": "2026-12-10T08:16:14+00:00",
       "kw_sig": "4f53cda18c2b|ac3ef3a68d63a565ce6baf07fb349845d58ad540f0d6d87372c2bca8571beb6d|8.3.C Amendement PvdD - Gezond doen, gezond eten|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -854,7 +1038,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0575d9c3-17fa-4a4c-b6e6-0e6ac2ce6ee7"
         }
       ],
-      "content_checked": "2026-12-10T02:01:34+00:00",
+      "content_checked": "2026-12-10T08:16:17+00:00",
       "kw_sig": "4f53cda18c2b|3d81b0ba025ead77d8e85aa7807f6f603a4acb47d17fe16919a19b1f4ac66e8e|8.2.B Amendement HL D66 HvH VVD CDA HOOP! HC - Marktgelden 2027|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -888,7 +1072,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/10fb3fe1-3682-4ecb-828e-ad0cde2c19b2"
         }
       ],
-      "content_checked": "2026-12-10T02:01:45+00:00",
+      "content_checked": "2026-12-10T08:16:33+00:00",
       "kw_sig": "4f53cda18c2b|453d8528db444aec32df120e7ddfe25f20ff7efb4c3b42fce687642567a5e5a3|8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid|Amendementen · Ingediend bij Griffie",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -109212,14 +109396,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "ok": true,
-        "count": 155,
-        "new": 0,
-        "note": "Laatste 30 dagen: 155 van 155 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 161,
+        "new": 6,
+        "note": "Laatste 30 dagen: 161 van 161 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T08:01:09+00:00",
+        "checked": "2026-12-10T08:15:54+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -109227,7 +109411,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 520 documenten bekend. Dekking: vergaderingen van 2026-10-11 t/m 2027-01-24 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:03+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -109235,14 +109419,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1052, Moties 819, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:04+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:04+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -109257,25 +109441,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:04+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:33+00:00",
         "ok": true,
-        "count": 0,
+        "count": 8,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1196 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "8 documenten gecontroleerd (0 pdf), 1196 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:33+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T08:01:20+00:00",
+        "checked": "2026-12-10T08:16:33+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -109292,7 +109476,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -109326,7 +109510,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -109343,7 +109527,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -109357,7 +109541,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -109373,7 +109557,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -109465,7 +109649,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -109486,7 +109670,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -109506,7 +109690,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-10T08:00:52+00:00",
+        "checked": "2026-12-10T08:15:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
