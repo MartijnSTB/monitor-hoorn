@@ -3,6 +3,68 @@
     "hoorn"
   ],
   "items": {
+    "22accb9f3714f442b4b506f73bf5ca17e4358384d2dd7f2074f1f51a77ffa3b7": {
+      "title": "Bestuurlijke planning - versie 17 november 2026",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/de8eb11a-788e-4632-9dc9-386eed420b94",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-01T09:45:57+00:00",
+      "updated": "2026-12-10T23:31:15+00:00",
+      "last_change": "2026-12-10T23:31:15+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Belangrijke documenten",
+      "kind": "overzichtsitem",
+      "rapport": "Belangrijke documenten",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-11-17",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "0018a2343dcbcfc066cd67022848a3992e9d375d95db467765ea4041a426ae3d",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Bestuurlijke planning 17 november 2026"
+      ],
+      "bijlagen": [
+        {
+          "t": "Bestuurlijke planning 17 november 2026",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e15aa451-77e4-4509-a295-60065da07c01"
+        }
+      ],
+      "content_checked": "2026-12-10T23:31:15+00:00",
+      "kw_sig": "4f53cda18c2b|0018a2343dcbcfc066cd67022848a3992e9d375d95db467765ea4041a426ae3d|Bestuurlijke planning - versie 17 november 2026|Belangrijke documenten",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-09T23:17:52+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 537 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "Rood: nieuw op de planning of gewijzigd t.o.v. vorige planning",
+            "Groen: wijzigingen griffie incl. voorstel aan Agendacommissie",
+            "doorvertaling naar de bestuurlijke planning vergaderagenda raad"
+          ]
+        },
+        {
+          "at": "2026-12-10T23:31:15+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "537 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Rood: nieuw op de planning of gewijzigd t.o.v. vorige planning",
+            "Groen: wijzigingen griffie incl. voorstel aan Agendacommissie",
+            "doorvertaling naar de bestuurlijke planning vergaderagenda raad"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "8067ce25855b6792800d7dcaf3a60b67e3e91ac6cc507309780895eb371e82b2": {
       "title": "8.5.5 Motie HVH - Geef de raad op tijd zicht op wat Hoorn overhoudt",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/590b300f-3a2d-4251-949e-931b3d0f9f05",
@@ -4338,55 +4400,6 @@
       "published_at": "2026-12-09T20:14+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Ongeval op Materieel Dorpsstraat in Zwaag|"
-    },
-    "22accb9f3714f442b4b506f73bf5ca17e4358384d2dd7f2074f1f51a77ffa3b7": {
-      "title": "Bestuurlijke planning - versie 17 november 2026",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/de8eb11a-788e-4632-9dc9-386eed420b94",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-01T09:45:57+00:00",
-      "updated": "2026-12-09T23:17:52+00:00",
-      "last_change": "2026-12-09T23:17:52+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Belangrijke documenten",
-      "kind": "overzichtsitem",
-      "rapport": "Belangrijke documenten",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-11-17",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "1018b4d2973b8ee3ca8a2ee1913786e66a793dd4700b9dad91b9c9332c4c6221",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Bestuurlijke planning 17 november 2026"
-      ],
-      "bijlagen": [
-        {
-          "t": "Bestuurlijke planning 17 november 2026",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e15aa451-77e4-4509-a295-60065da07c01"
-        }
-      ],
-      "content_checked": "2026-12-09T23:17:52+00:00",
-      "kw_sig": "4f53cda18c2b|1018b4d2973b8ee3ca8a2ee1913786e66a793dd4700b9dad91b9c9332c4c6221|Bestuurlijke planning - versie 17 november 2026|Belangrijke documenten",
-      "report_pass": "2026-12-10T00:01:31+00:00",
-      "changes": [
-        {
-          "at": "2026-12-09T23:17:52+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 537 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "Rood: nieuw op de planning of gewijzigd t.o.v. vorige planning",
-            "Groen: wijzigingen griffie incl. voorstel aan Agendacommissie",
-            "doorvertaling naar de bestuurlijke planning vergaderagenda raad"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "17c9c2d8eeaab23853ea35ef92601e9149afbdb615191dfc18d25d826bdf3df7": {
       "title": "Verordening burgerinitiatief",
@@ -23246,7 +23259,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/984ba185-3377-4398-8d4d-301f7ac2aa4b"
         }
       ],
-      "content_checked": "2026-12-09T23:17:55+00:00",
+      "content_checked": "2026-12-10T23:31:16+00:00",
       "changes": [
         {
           "at": "2026-11-27T08:16:49+00:00",
@@ -26436,7 +26449,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bb731801-cbde-466e-b16c-cb8fee82e515"
         }
       ],
-      "content_checked": "2026-12-09T23:18:05+00:00",
+      "content_checked": "2026-12-10T23:31:18+00:00",
       "kw_sig": "4f53cda18c2b|3efc5ec1103155fc9eddc97d9fcaddfb7401c482c50eaef489929f0b3be2127c|Artikel 36 (vervolg) vragen inzake Hoofd2B|Artikel 36 vragen",
       "report_pass": "2026-12-10T00:01:31+00:00"
     },
@@ -112299,14 +112312,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "ok": true,
         "count": 169,
         "new": 0,
         "note": "Laatste 30 dagen: 169 van 169 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T23:15:49+00:00",
+        "checked": "2026-12-10T23:30:58+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -112314,7 +112327,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 523 documenten bekend. Dekking: vergaderingen van 2026-10-11 t/m 2027-01-24 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-10T23:16:00+00:00",
+        "checked": "2026-12-10T23:31:11+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -112322,18 +112335,16 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1054, Moties 823, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-10T23:16:01+00:00",
+        "checked": "2026-12-10T23:31:12+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-10T23:16:04+00:00",
-        "ok": true,
-        "count": 87,
-        "new": 0,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2026-12-10T23:31:12+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       }
     },
     "algemeen": {
@@ -112346,25 +112357,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T23:16:04+00:00",
+        "checked": "2026-12-10T23:31:12+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T23:16:18+00:00",
+        "checked": "2026-12-10T23:31:18+00:00",
         "ok": true,
-        "count": 14,
+        "count": 3,
         "errors": 0,
-        "note": "14 documenten gecontroleerd (8 pdf), 1236 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "3 documenten gecontroleerd (0 pdf), 1236 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T23:16:18+00:00",
+        "checked": "2026-12-10T23:31:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T23:16:18+00:00",
+        "checked": "2026-12-10T23:31:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -112381,7 +112392,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -112418,7 +112429,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -112435,7 +112446,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -112449,7 +112460,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -112465,7 +112476,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -112557,7 +112568,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -112578,7 +112589,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -112598,7 +112609,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-10T23:15:29+00:00",
+        "checked": "2026-12-10T23:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -112714,7 +112725,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-10T23:00:56+00:00"
+      "hoorn": "2026-12-10T23:30:42+00:00"
     },
     "reports": {
       "hoorn": {
@@ -112978,7 +112989,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-10T22:31:14+00:00"
+      "pause_until": "2026-12-11T01:31:12+00:00"
     },
     "elders": {
       "woo": "2026-12-10T22:31:19+00:00"
