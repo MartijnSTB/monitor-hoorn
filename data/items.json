@@ -3,6 +3,58 @@
     "hoorn"
   ],
   "items": {
+    "4164fdf0e2787de2bbddfa03572856c6002532e56bc16e5e70a23472264f86f4": {
+      "title": "Artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/7d887c22-db28-4158-b071-defbf0445c4e",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:11+00:00",
+      "updated": "2026-12-10T19:46:04+00:00",
+      "last_change": "2026-12-10T19:46:04+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-10",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "doc_date": "2026-11-16",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|8e17dc9682cfd6d6a01b816cf27f23a86c4354931ed7e08e86355345e9df0122|Artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier|Artikel 36 vragen",
+      "missing_count": 0,
+      "text_hash": "8e17dc9682cfd6d6a01b816cf27f23a86c4354931ed7e08e86355345e9df0122",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36 vragen - Toekomst voormalige Philipsfabriek Holenkwartier 16 november 2026 HC",
+        "Beantwoording artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36 vragen - Toekomst voormalige Philipsfabriek Holenkwartier 16 november 2026 HC",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9d3789a6-8c55-40e4-b8bd-c714ad94ba7c"
+        },
+        {
+          "t": "Beantwoording artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8e97ba86-9a14-4ed2-9dd3-19da022d754d"
+        }
+      ],
+      "content_checked": "2026-12-10T19:46:04+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T19:46:04+00:00",
+          "type": "Bijlage toegevoegd",
+          "summary": "nieuwe bijlage: Beantwoording artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier; 106 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Fractie Hoorn Centraal en SP",
+            "Onderwerp: Beantwoording artikel 36-vragen van fractie Hoorn Centraal en",
+            "SP over Toekomst voormalige Philipsfabriek Holenkwartier"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Bijlage toegevoegd"
+    },
     "9167e234b278af33178540b8d3bb1dd622e90826678c5eff8cfe324aad25bdd5": {
       "title": "Raadsvergaderingen over voorkeurslocaties, stadsstrand, belastingen en sportbedrijf",
       "url": "https://www.hoorn.nl/nieuws/Raadsvergaderingen-over-voorkeurslocaties-stadsstrand-belastingen-en-sportbedrijf.html?utm_campaign=RSSfeed",
@@ -79446,39 +79498,6 @@
       ],
       "content_checked": "2026-12-10T01:31:28+00:00"
     },
-    "4164fdf0e2787de2bbddfa03572856c6002532e56bc16e5e70a23472264f86f4": {
-      "title": "Artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/7d887c22-db28-4158-b071-defbf0445c4e",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:11+00:00",
-      "updated": "2026-11-25T10:36:11+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Artikel 36 vragen",
-      "kind": "overzichtsitem",
-      "rapport": "Artikel 36 vragen",
-      "last_seen": "2026-12-10",
-      "report_pass": "2026-12-10T00:01:31+00:00",
-      "doc_date": "2026-11-16",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|a300b2eb4f968459f5c4afec0480663f658af4ca6a92c5e4b87ecf8b16ad0bf6|Artikel 36 vragen toekomst voormalige Philipsfabriek Holenkwartier|Artikel 36 vragen",
-      "missing_count": 0,
-      "text_hash": "a300b2eb4f968459f5c4afec0480663f658af4ca6a92c5e4b87ecf8b16ad0bf6",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Artikel 36 vragen - Toekomst voormalige Philipsfabriek Holenkwartier 16 november 2026 HC"
-      ],
-      "bijlagen": [
-        {
-          "t": "Artikel 36 vragen - Toekomst voormalige Philipsfabriek Holenkwartier 16 november 2026 HC",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9d3789a6-8c55-40e4-b8bd-c714ad94ba7c"
-        }
-      ],
-      "content_checked": "2026-12-09T19:31:41+00:00"
-    },
     "984aac9c94325794662b0b1d6b82d392b9bfb32b0f8c66513710d0820f012591": {
       "title": "Artikel 36 vragen afslag Kersenboogerd op provinciale weg",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/17416c3c-7c30-4f28-9618-44dbb717ddc2",
@@ -79510,7 +79529,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/15768163-b999-4a72-b3c5-1192e342a4ff"
         }
       ],
-      "content_checked": "2026-12-09T19:31:43+00:00"
+      "content_checked": "2026-12-10T19:46:05+00:00"
     },
     "4517e89d1fed52f5774e8298ce9554c9805799dda57f5c2b76ad206c52c662a2": {
       "title": "Artikel 36 vragen (aanvullend) over De Koggen",
@@ -86841,7 +86860,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1d5a8728-edf5-405e-a106-f47284f244ba"
         }
       ],
-      "content_checked": "2026-12-09T19:31:51+00:00"
+      "content_checked": "2026-12-10T19:46:14+00:00"
     },
     "67459d8e5a22fe79e935209944d38eb654fe667a231a4c155519a295d467efd9": {
       "title": "Raadsbrief Meerjarenagenda 2026-2030 Arbeidsmarktregio Noord-Holland Noord",
@@ -86874,7 +86893,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f2200c14-6385-4caa-9dff-e0ae0937f93d"
         }
       ],
-      "content_checked": "2026-12-09T19:31:53+00:00"
+      "content_checked": "2026-12-10T19:46:17+00:00"
     },
     "99c3e9677c27970cfaa0ddf43aff241366801a979919c6a72de239736e2efb88": {
       "title": "Raadsbrief Haalbaarheidsonderzoek parkeergarage Noorderveemarkt",
@@ -86907,7 +86926,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a71dc094-a378-4eab-a21c-69b44d86f0bc"
         }
       ],
-      "content_checked": "2026-12-09T19:31:55+00:00"
+      "content_checked": "2026-12-10T19:46:18+00:00"
     },
     "1ee793e6de707a1a35af69ac364b979dfe512363f3d12c0223c907020562d4fd": {
       "title": "Raadsbrief toekomstperspectief sportpark Middelweg",
@@ -86940,7 +86959,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0a0ce33e-ad97-4716-96ce-2c7ccf530df7"
         }
       ],
-      "content_checked": "2026-12-09T19:31:46+00:00"
+      "content_checked": "2026-12-10T19:46:08+00:00"
     },
     "0b9f45cb52f16d973e157aada5512a475f8ca3cfedafc51cb8706dcec587311c": {
       "title": "Raadsbrief maatschappelijke opdracht Sportbedrijf Hoorn",
@@ -86978,7 +86997,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f4054655-3cc8-4c41-be4c-c8d67cf7c171"
         }
       ],
-      "content_checked": "2026-12-09T19:31:49+00:00"
+      "content_checked": "2026-12-10T19:46:11+00:00"
     },
     "9929b7d64a6510d5fcc0b3f501fe9668f8c50b0f870871d97085a8ae6f1b160b": {
       "title": "Raadsbrief dienstregeling 2027 en omleiding Poortwachter",
@@ -111766,14 +111785,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "ok": true,
         "count": 169,
         "new": 0,
         "note": "Laatste 30 dagen: 169 van 169 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T19:31:02+00:00",
+        "checked": "2026-12-10T19:45:50+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -111781,7 +111800,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 523 documenten bekend. Dekking: vergaderingen van 2026-10-11 t/m 2027-01-24 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-10T19:31:18+00:00",
+        "checked": "2026-12-10T19:46:00+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -111789,14 +111808,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1054, Moties 822, Overige acties raad 224, Overige vragen raad 429, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-10T19:31:18+00:00",
+        "checked": "2026-12-10T19:46:01+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-10T19:31:18+00:00",
+        "checked": "2026-12-10T19:46:01+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -111811,25 +111830,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T19:31:18+00:00",
+        "checked": "2026-12-10T19:46:01+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T19:32:01+00:00",
-        "ok": false,
-        "count": 38,
-        "errors": 1,
-        "note": "38 documenten gecontroleerd (34 pdf), 1233 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-10T19:46:18+00:00",
+        "ok": true,
+        "count": 7,
+        "errors": 0,
+        "note": "7 documenten gecontroleerd (0 pdf), 1233 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T19:32:01+00:00",
+        "checked": "2026-12-10T19:46:18+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T19:32:01+00:00",
+        "checked": "2026-12-10T19:46:18+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -111846,7 +111865,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -111883,7 +111902,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -111900,7 +111919,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -111914,7 +111933,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -111930,7 +111949,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -112022,7 +112041,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -112043,7 +112062,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -112063,7 +112082,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-10T19:30:40+00:00",
+        "checked": "2026-12-10T19:45:35+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
