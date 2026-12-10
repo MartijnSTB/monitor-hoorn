@@ -3,6 +3,412 @@
     "hoorn"
   ],
   "items": {
+    "b164d99a4e170f0d8ee92dae848736aba0a3e808297961b1f4a89943b1ac8763": {
+      "title": "8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c723106e-0d1b-4e3f-9683-d695548957f4",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:18+00:00",
+      "updated": "2026-12-10T14:31:35+00:00",
+      "last_change": "2026-12-10T14:31:35+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-08",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "3077b50d59a010ad59d444581b3643a0fef043360bd02b10d8c3be8de6843cc7",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement SP 'Geen prestigeproject vermomd als sociale veiligheid'"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement SP 'Geen prestigeproject vermomd als sociale veiligheid'",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/10fb3fe1-3682-4ecb-828e-ad0cde2c19b2"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:35+00:00",
+      "kw_sig": "4f53cda18c2b|3077b50d59a010ad59d444581b3643a0fef043360bd02b10d8c3be8de6843cc7|8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.1.A - Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid",
+            "8.1.A - Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid"
+          ],
+          "removed": [
+            "8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid",
+            "8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "abf74a2d26c96156d83ccca53888ba30fb4cb747bce6db182758b23ac1c5467d": {
+      "title": "8.5.5 Motie Geef de raad op tijd zicht op wat Hoorn overhoudt",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5bc75e47-056f-436c-a63e-73a4dc4d6118",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:21+00:00",
+      "updated": "2026-12-10T14:31:32+00:00",
+      "last_change": "2026-12-10T14:31:32+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingediend bij Griffie · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-09",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Ingediend bij Griffie",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "5bd1dec9da7830e955e06a70c18d88006ddc3711df2d5b0406cd41d3f598893b",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie HvH Geef de raad op tijd zicht op wat Hoorn overhoudt"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie HvH Geef de raad op tijd zicht op wat Hoorn overhoudt",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/53c90c73-3d12-4130-a243-548375fb85bb"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:32+00:00",
+      "kw_sig": "4f53cda18c2b|5bd1dec9da7830e955e06a70c18d88006ddc3711df2d5b0406cd41d3f598893b|8.5.5 Motie Geef de raad op tijd zicht op wat Hoorn overhoudt|Moties · Ingediend bij Griffie · nog open",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:32+00:00",
+          "type": "Bijlage toegevoegd",
+          "summary": "nieuwe bijlage: Motie HvH Geef de raad op tijd zicht op wat Hoorn overhoudt; 4 zin(nen) toegevoegd of aangepast, 4 verwijderd of vervangen",
+          "added": [
+            "Motie - Geef de raad op tijd zicht op wat Hoorn overhoudt",
+            "Indiener(s)/politieke partij HvH",
+            "Datum raadsvergadering 10 december 2026"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Bijlage toegevoegd"
+    },
+    "7a7219ac7195ba274e771ea992d9736dc59a2f4d29f3fe408663739d6d53f7e5": {
+      "title": "8.2.2 Motie EH, HC - Toeristenbelasting",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/29ecb4d7-b6f8-4cc1-9e38-93f98209fb32",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:21+00:00",
+      "updated": "2026-12-10T14:31:30+00:00",
+      "last_change": "2026-12-10T14:31:30+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingediend bij Griffie · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Ingediend bij Griffie",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "24e3393fc35408d6444fda28145db8f7dfae7f1d367db770fba795bf7f0c77e8",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie EH HC toeristenbelasting"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie EH HC toeristenbelasting",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bc333300-2e8c-4852-8ea8-ae1e6d547fc9"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:30+00:00",
+      "kw_sig": "4f53cda18c2b|24e3393fc35408d6444fda28145db8f7dfae7f1d367db770fba795bf7f0c77e8|8.2.2 Motie EH, HC - Toeristenbelasting|Moties · Ingediend bij Griffie · nog open",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.2.2 - Motie EH, HC - Toeristenbelasting",
+            "8.2.2 - Motie EH, HC - Toeristenbelasting"
+          ],
+          "removed": [
+            "8.2.2 Motie EH, HC - Toeristenbelasting",
+            "8.2.2 Motie EH, HC - Toeristenbelasting"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "ed2fd61830937fb726205c782bfef1e261b5e31b4db1b928bcf757f01eb416d1": {
+      "title": "8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6e2f8596-1d0a-4d90-93d7-cbc87461b62c",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:21+00:00",
+      "updated": "2026-12-10T14:31:28+00:00",
+      "last_change": "2026-12-10T14:31:28+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingediend bij Griffie · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Ingediend bij Griffie",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "e3740f1815668e8594784591816b0c3a6037485f5248719e534a07f96504806e",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie HC, EH, FvD, VVD, SHTT - Geef sportverenigingen een stem 10 december 2026"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie HC, EH, FvD, VVD, SHTT - Geef sportverenigingen een stem 10 december 2026",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3755f76-d86a-49f9-95dc-ca8072668a18"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:28+00:00",
+      "kw_sig": "4f53cda18c2b|e3740f1815668e8594784591816b0c3a6037485f5248719e534a07f96504806e|8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Ingediend bij Griffie · nog open",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+            "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen"
+          ],
+          "removed": [
+            "8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+            "8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "3026de535722127a87fda10656a57cb1b428842f8f00db7a2b54ed8c2b68adc3": {
+      "title": "8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/974ba72c-1a98-4734-b1fe-6ea6e66f1525",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:21+00:00",
+      "updated": "2026-12-10T14:31:26+00:00",
+      "last_change": "2026-12-10T14:31:26+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingediend bij Griffie · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "Yousuf Yousufi",
+      "motie_status": "Ingediend bij Griffie",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "4c2468264ebc728e0c794b600e437879842cb6cf3b63b3c2d051ee0a4b0d4f6e",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie D66 HC - Kansrijke innovatieclusters"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie D66 HC - Kansrijke innovatieclusters",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a6fef9c1-7678-4dca-b0b1-2c737847d12f"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:26+00:00",
+      "kw_sig": "4f53cda18c2b|4c2468264ebc728e0c794b600e437879842cb6cf3b63b3c2d051ee0a4b0d4f6e|8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters|Moties · Ingediend bij Griffie · nog open",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.4.4 - Motie D66, Hoorn Centraal - Kansrijke innovatieclusters",
+            "8.4.4 - Motie D66, Hoorn Centraal - Kansrijke innovatieclusters"
+          ],
+          "removed": [
+            "8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters",
+            "8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "3730ee5123e1cc4ce7863fb1ee3a0ae259345cba1f7b834f135adfb261ef644b": {
+      "title": "8.2.B Amendement HL D66 HvH VVD CDA HOOP! HC - Marktgelden 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/a8ede3d6-8267-4296-9458-75d18235f6f8",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:18+00:00",
+      "updated": "2026-12-10T14:31:23+00:00",
+      "last_change": "2026-12-10T14:31:23+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "6c79a2ffe93b283a0b05e1e8c1a5262857932715770e6e3e1b133ea457f23029",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement HL D66 HvH CDA VVD HOOP! HC - Marktgelden 2027"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement HL D66 HvH CDA VVD HOOP! HC - Marktgelden 2027",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0575d9c3-17fa-4a4c-b6e6-0e6ac2ce6ee7"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:23+00:00",
+      "kw_sig": "4f53cda18c2b|6c79a2ffe93b283a0b05e1e8c1a5262857932715770e6e3e1b133ea457f23029|8.2.B Amendement HL D66 HvH VVD CDA HOOP! HC - Marktgelden 2027|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:23+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.2.B - Amendement HL D66 HvH VVD CDA HOOP!",
+            "8.2.B - Amendement HL D66 HvH VVD CDA HOOP!"
+          ],
+          "removed": [
+            "8.2.B Amendement HL D66 HvH VVD CDA HOOP!",
+            "8.2.B Amendement HL D66 HvH VVD CDA HOOP!"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "9f3fa5080f04f0421d904a795fb6b88fccbdeb5256c8888b5a16059f43f3b36b": {
+      "title": "8.3.C Amendement PvdD - Gezond doen, gezond eten",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/643def6f-6659-46a0-9aa9-0ff87c651dc4",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:18+00:00",
+      "updated": "2026-12-10T14:31:19+00:00",
+      "last_change": "2026-12-10T14:31:19+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "d944ac6122ae32a41a96dbbbd186a48614316de00e62b6e642aacc51b23eb587",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement PvdD Gezond doen, gezond eten"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement PvdD Gezond doen, gezond eten",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4b2069dd-f7bd-4c33-b476-68a5e340d4bf"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:19+00:00",
+      "kw_sig": "4f53cda18c2b|d944ac6122ae32a41a96dbbbd186a48614316de00e62b6e642aacc51b23eb587|8.3.C Amendement PvdD - Gezond doen, gezond eten|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:19+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.3.C - Amendement PvdD - Gezond doen, gezond eten",
+            "8.3.C - Amendement PvdD - Gezond doen, gezond eten"
+          ],
+          "removed": [
+            "8.3.C Amendement PvdD - Gezond doen, gezond eten",
+            "8.3.C Amendement PvdD - Gezond doen, gezond eten"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "8e1b6e0a29258cfcf45b66cfb00063e97148ebf031d353c2a9eeb719d0017a35": {
+      "title": "8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/693cbb67-c48f-4439-9828-28efebbaeca7",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-09T19:46:18+00:00",
+      "updated": "2026-12-10T14:31:17+00:00",
+      "last_change": "2026-12-10T14:31:17+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-10",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "4b918b39ef2228a1aa6343f8d999ad310eedae8ee8d259facfb9aab996f59794",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Amendement PvdD Ontwikkelperspectief voor natuur en milieu"
+      ],
+      "bijlagen": [
+        {
+          "t": "Amendement PvdD Ontwikkelperspectief voor natuur en milieu",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3116d09-8b45-472e-81ef-1ad6610494a3"
+        }
+      ],
+      "content_checked": "2026-12-10T14:31:17+00:00",
+      "kw_sig": "4f53cda18c2b|4b918b39ef2228a1aa6343f8d999ad310eedae8ee8d259facfb9aab996f59794|8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-10T00:01:31+00:00",
+      "changes": [
+        {
+          "at": "2026-12-10T14:31:17+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
+            "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu"
+          ],
+          "removed": [
+            "8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
+            "8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "12a48ab6074b413adf200a4e978821ab388f2e425419db5983c3f54ffeeedb37": {
       "title": "Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/89fc5a5f-4abd-4484-b47e-8c3e02b22938",
@@ -2620,286 +3026,6 @@
       "published_at": "2026-12-07T09:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Verleende omgevingsvergunning voor plaatsen dakkapel op voordakvlak woning aan Lijndraaier 147 in Hoorn|"
-    },
-    "3026de535722127a87fda10656a57cb1b428842f8f00db7a2b54ed8c2b68adc3": {
-      "title": "8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/974ba72c-1a98-4734-b1fe-6ea6e66f1525",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:21+00:00",
-      "updated": "2026-12-09T19:46:21+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingediend bij Griffie · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "Yousuf Yousufi",
-      "motie_status": "Ingediend bij Griffie",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "757cc713ab5f38ca91298dce2584fc8429622611e9e3049fbf07dc0a1b06a2ce",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie D66 HC - Kansrijke innovatieclusters"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie D66 HC - Kansrijke innovatieclusters",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a6fef9c1-7678-4dca-b0b1-2c737847d12f"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:20+00:00",
-      "kw_sig": "4f53cda18c2b|757cc713ab5f38ca91298dce2584fc8429622611e9e3049fbf07dc0a1b06a2ce|8.4.4 Motie D66, Hoorn Centraal - Kansrijke innovatieclusters|Moties · Ingediend bij Griffie · nog open",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "ed2fd61830937fb726205c782bfef1e261b5e31b4db1b928bcf757f01eb416d1": {
-      "title": "8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6e2f8596-1d0a-4d90-93d7-cbc87461b62c",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:21+00:00",
-      "updated": "2026-12-09T19:46:21+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingediend bij Griffie · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Ingediend bij Griffie",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "d0a530554696b233aaa4f893baaf1bbfb96158c21eea81b76563f2c6ae633fc0",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie HC, EH, FvD, VVD, SHTT - Geef sportverenigingen een stem 10 december 2026"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie HC, EH, FvD, VVD, SHTT - Geef sportverenigingen een stem 10 december 2026",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3755f76-d86a-49f9-95dc-ca8072668a18"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:21+00:00",
-      "kw_sig": "4f53cda18c2b|d0a530554696b233aaa4f893baaf1bbfb96158c21eea81b76563f2c6ae633fc0|8.3.3 Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Ingediend bij Griffie · nog open",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "7a7219ac7195ba274e771ea992d9736dc59a2f4d29f3fe408663739d6d53f7e5": {
-      "title": "8.2.2 Motie EH, HC - Toeristenbelasting",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/29ecb4d7-b6f8-4cc1-9e38-93f98209fb32",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:21+00:00",
-      "updated": "2026-12-09T19:46:21+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingediend bij Griffie · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Ingediend bij Griffie",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "ea97f52d38efda49cc5d0352fd5582c0652baa4ffc862662363642aff68e3b77",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie EH HC toeristenbelasting"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie EH HC toeristenbelasting",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bc333300-2e8c-4852-8ea8-ae1e6d547fc9"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:23+00:00",
-      "kw_sig": "4f53cda18c2b|ea97f52d38efda49cc5d0352fd5582c0652baa4ffc862662363642aff68e3b77|8.2.2 Motie EH, HC - Toeristenbelasting|Moties · Ingediend bij Griffie · nog open",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "abf74a2d26c96156d83ccca53888ba30fb4cb747bce6db182758b23ac1c5467d": {
-      "title": "8.5.5 Motie Geef de raad op tijd zicht op wat Hoorn overhoudt",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5bc75e47-056f-436c-a63e-73a4dc4d6118",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:21+00:00",
-      "updated": "2026-12-09T19:46:21+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingediend bij Griffie · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-09",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Ingediend bij Griffie",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "23669eb08099dcc6591fe7ef8155824c003dc8fab5b85441883c19a0b9efe1cc",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie HvH Geef de raad op tijd zicht op wat Hoorn overhoudt 2"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie HvH Geef de raad op tijd zicht op wat Hoorn overhoudt 2",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/53c90c73-3d12-4130-a243-548375fb85bb"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:31+00:00",
-      "kw_sig": "4f53cda18c2b|23669eb08099dcc6591fe7ef8155824c003dc8fab5b85441883c19a0b9efe1cc|8.5.5 Motie Geef de raad op tijd zicht op wat Hoorn overhoudt|Moties · Ingediend bij Griffie · nog open",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "8e1b6e0a29258cfcf45b66cfb00063e97148ebf031d353c2a9eeb719d0017a35": {
-      "title": "8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/693cbb67-c48f-4439-9828-28efebbaeca7",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:18+00:00",
-      "updated": "2026-12-09T19:46:18+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "84ab9fb03d3638f17641bc417433d4c80d0875e27c2c40357fe07f9ba9478b41",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement PvdD Ontwikkelperspectief voor natuur en milieu"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement PvdD Ontwikkelperspectief voor natuur en milieu",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3116d09-8b45-472e-81ef-1ad6610494a3"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:12+00:00",
-      "kw_sig": "4f53cda18c2b|84ab9fb03d3638f17641bc417433d4c80d0875e27c2c40357fe07f9ba9478b41|8.4.D Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "9f3fa5080f04f0421d904a795fb6b88fccbdeb5256c8888b5a16059f43f3b36b": {
-      "title": "8.3.C Amendement PvdD - Gezond doen, gezond eten",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/643def6f-6659-46a0-9aa9-0ff87c651dc4",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:18+00:00",
-      "updated": "2026-12-09T19:46:18+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "ac3ef3a68d63a565ce6baf07fb349845d58ad540f0d6d87372c2bca8571beb6d",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement PvdD Gezond doen, gezond eten"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement PvdD Gezond doen, gezond eten",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4b2069dd-f7bd-4c33-b476-68a5e340d4bf"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:14+00:00",
-      "kw_sig": "4f53cda18c2b|ac3ef3a68d63a565ce6baf07fb349845d58ad540f0d6d87372c2bca8571beb6d|8.3.C Amendement PvdD - Gezond doen, gezond eten|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "3730ee5123e1cc4ce7863fb1ee3a0ae259345cba1f7b834f135adfb261ef644b": {
-      "title": "8.2.B Amendement HL D66 HvH VVD CDA HOOP! HC - Marktgelden 2027",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/a8ede3d6-8267-4296-9458-75d18235f6f8",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:18+00:00",
-      "updated": "2026-12-09T19:46:18+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "3d81b0ba025ead77d8e85aa7807f6f603a4acb47d17fe16919a19b1f4ac66e8e",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement HL D66 HvH CDA VVD HOOP! HC - Marktgelden 2027"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement HL D66 HvH CDA VVD HOOP! HC - Marktgelden 2027",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0575d9c3-17fa-4a4c-b6e6-0e6ac2ce6ee7"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:17+00:00",
-      "kw_sig": "4f53cda18c2b|3d81b0ba025ead77d8e85aa7807f6f603a4acb47d17fe16919a19b1f4ac66e8e|8.2.B Amendement HL D66 HvH VVD CDA HOOP! HC - Marktgelden 2027|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-10T00:01:31+00:00"
-    },
-    "b164d99a4e170f0d8ee92dae848736aba0a3e808297961b1f4a89943b1ac8763": {
-      "title": "8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c723106e-0d1b-4e3f-9683-d695548957f4",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-09T19:46:18+00:00",
-      "updated": "2026-12-09T19:46:18+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-10",
-      "doc_date": "2026-12-08",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "453d8528db444aec32df120e7ddfe25f20ff7efb4c3b42fce687642567a5e5a3",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement SP 'Geen prestigeproject vermomd als sociale veiligheid'"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement SP 'Geen prestigeproject vermomd als sociale veiligheid'",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/10fb3fe1-3682-4ecb-828e-ad0cde2c19b2"
-        }
-      ],
-      "content_checked": "2026-12-10T08:16:33+00:00",
-      "kw_sig": "4f53cda18c2b|453d8528db444aec32df120e7ddfe25f20ff7efb4c3b42fce687642567a5e5a3|8.1.A Amendement SP, HvH - Geen prestigeproject vermomd als sociale veiligheid|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-10T00:01:31+00:00"
     },
     "3c417ba48e325ab16c9f9b956f81e760458f0465208ebc144b9099ced988dde0": {
       "title": "Kerstmannen, kerstmarkten en koopjes: Hoorn maakt zich op voor een feestelijk weekend (11 t/m 13 december)",
@@ -110944,14 +111070,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "ok": true,
         "count": 169,
         "new": 0,
         "note": "Laatste 30 dagen: 169 van 169 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-10T14:15:49+00:00",
+        "checked": "2026-12-10T14:31:03+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -110959,22 +111085,22 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 522 documenten bekend. Dekking: vergaderingen van 2026-10-11 t/m 2027-01-24 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-10T14:15:59+00:00",
+        "checked": "2026-12-10T14:31:14+00:00",
         "ok": true,
         "count": 491,
-        "new": 12,
+        "new": 0,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3026, Toezeggingen 1469, Amendementen 570, Artikel 36 vragen 1049, Moties 822, Overige acties raad 224, Overige vragen raad 428, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-10T14:15:59+00:00",
+        "checked": "2026-12-10T14:31:15+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-10T14:15:59+00:00",
+        "checked": "2026-12-10T14:31:15+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -110989,25 +111115,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-10T14:15:59+00:00",
+        "checked": "2026-12-10T14:31:15+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-10T14:16:28+00:00",
+        "checked": "2026-12-10T14:31:35+00:00",
         "ok": true,
-        "count": 14,
+        "count": 8,
         "errors": 0,
-        "note": "14 documenten gecontroleerd (0 pdf), 1221 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "8 documenten gecontroleerd (0 pdf), 1221 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-10T14:16:28+00:00",
+        "checked": "2026-12-10T14:31:35+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-10T14:16:28+00:00",
+        "checked": "2026-12-10T14:31:35+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -111024,7 +111150,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -111061,7 +111187,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -111078,7 +111204,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -111092,7 +111218,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -111108,7 +111234,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -111200,7 +111326,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -111221,7 +111347,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -111241,7 +111367,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-10T14:15:30+00:00",
+        "checked": "2026-12-10T14:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -111357,7 +111483,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-10T14:00:55+00:00"
+      "hoorn": "2026-12-10T14:30:45+00:00"
     },
     "reports": {
       "hoorn": {
