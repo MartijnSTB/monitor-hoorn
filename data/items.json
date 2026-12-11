@@ -3,6 +3,245 @@
     "hoorn"
   ],
   "items": {
+    "c50fbd69eb1b88c492df38dfdd7178a548b83ad54be33a9fd5a33e21e6acc367": {
+      "title": "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c07aba93-3724-423c-a836-19b57ace4bfc",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T14:15:53+00:00",
+      "updated": "2026-12-11T14:46:02+00:00",
+      "last_change": "2026-12-11T14:46:02+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Amendementen · Ingediend bij Griffie",
+      "kind": "overzichtsitem",
+      "rapport": "Amendementen",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingediend bij Griffie",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "a28a5519d533d0b70f21ab32c873a2b8aa76e76ce8524d4683ec0ad555e20e61",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu"
+      ],
+      "bijlagen": [
+        {
+          "t": "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7756b92a-d0ed-4b85-bc88-baae3485a9f1"
+        }
+      ],
+      "content_checked": "2026-12-11T14:46:02+00:00",
+      "kw_sig": "4f53cda18c2b|a28a5519d533d0b70f21ab32c873a2b8aa76e76ce8524d4683ec0ad555e20e61|8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Ingediend bij Griffie",
+      "report_pass": "2026-12-11T00:01:10+00:00",
+      "changes": [
+        {
+          "at": "2026-12-11T02:31:07+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "36 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Stemmen",
+            "34% Voor",
+            "66% Tegen"
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-11T14:46:02+00:00",
+          "type": "Bijlage toegevoegd",
+          "summary": "nieuwe bijlage: 8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu; 10 zin(nen) toegevoegd of aangepast, 6 verwijderd of vervangen",
+          "added": [
+            "Amendement Ontwikkelperspectief voor natuur en milieu",
+            "Indiener(s)/politieke partij Partij voor de Dieren",
+            "Datum raadsvergadering 10-12-2026"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Bijlage toegevoegd"
+    },
+    "b9020f9b248c6744498da26ba172225047aab09612d8151583f04a7f989a1fc9": {
+      "title": "Teammanager Ruimtelijke Ontwikkeling en Bouwen (ROB) – Gemeente Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY1MxZ1paS1gwZjR3aUhXX0FqRkx3aDBsQ0VRWGtvbm42Z3JsS0tzWmdqcXNvdE9tQ3ZIaXZwb1BEcWR0SGlTeXdMMzRYTDlxTE5rQTloZFJQb0hSeDlkYnNRd1ktaTlvNnlPOFFXRUFMQWM1VEJHYi1lS1c1dGxqQ2V4SXp4UzltQndVR0RZekpGQTkwMndIeVJVRDhISU54M2c?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Gemeente.nu",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T14:19+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Teammanager Ruimtelijke Ontwikkeling en Bouwen (ROB) – Gemeente Hoorn|"
+    },
+    "65cbd4fa4482a76d4fdcd23a13791dec60473fb137bdc16e08cc2b35dea5b4e1": {
+      "title": "Hoorn verlicht route naar stadsstrand en houdt marktgelden binnen de perken",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORnYyNjlzVjREcWdDSDBxRmFTX0kya1p0QjdIRTZ1SjdTUDkyeHdqenNGQ3hJYVBqUDk5NFY1SW41OVI5bjFTUFFNYm9YQWI2dFptR0Vqa1REdGZ0Q0QwWk8xWTE2NGRRYkktVXQ5MnQ5dWlKU1ZILWxDT2dNM1VCSGhjWTNsR1Yxekd2QTl5ejJvQVEzZzRZVGpqSXRBSV9yU2RUdW5UQVBnamhNanozMzRab2VfVHNUMXdNSWxGN3c?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T10:53+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Hoorn verlicht route naar stadsstrand en houdt marktgelden binnen de perken|"
+    },
+    "91a883c7b82ce976d71129bf17aae0b1afbd9a0870891a1d6800d89eccd10870": {
+      "title": "Raad Hoorn: Gemeentelijke plannen en ontwikkelingen",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTDhncmt5eFBpVTZZQm9jNjBOQ0gtS3NhcFJCMnhROHNGbF82UHNpaGJMcWJPd0VqSDY4T1cwMWdZZ0N5N1hMc2Z1T0ZmdWY0bWQtSi1rZlhnVk1tbTJtSEd3b0w0Y09URWpJOHR6V2VLQ3FubUFUNkc1Zng1S19BOWVzQ0Zaa0hxU2V3U2g3SHJ1VEpST0Q0?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Streekomroep West-Friesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T09:58+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Raad Hoorn: Gemeentelijke plannen en ontwikkelingen|"
+    },
+    "19272276af9d4774486c1d744aa0c11a3f869e8571961c71d1ff87d608cf45e6": {
+      "title": "Raad Hoorn: financiële keuzes en betaalbaarheid onderwerp van debat",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaXlreWhUQkhIZjk3cUdKOHcxdTJleXZsUVZaVDJ6cVE0akdBZE5IM2RxRlltS0JnNHFVM2tSM3JjSkV4SGZFV3dOQnBMUFVMaWpJbjV2cy1WY3NqMzkwakUxcmphN1JMY0ZFR2gxT0lGR3NjVXhTVWRmdGNVTm95U2IybldudGZCMF9TZVp0bnN6RnllY0JfOEE1Y3BoR2ZSWG9NYU5wSFBfeW5S?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Streekomroep West-Friesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T10:13+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Raad Hoorn: financiële keuzes en betaalbaarheid onderwerp van debat|"
+    },
+    "950184833d2986370500180a7972fdbe052433bd06293aeda1058e2f81524c68": {
+      "title": "Weerman Roland van der Zwaag voorspelt temperatuurstijging in Drenthe",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEd0bGVIUnJiY1J4WDRQY1ZFVm1HaEE4WGZSam9QWWpkRWFhZHJsalFEZlF2S2FndUdtUE95YW85bFBqWmlyMEZydloyZ2dpNTZKMGhrVno2TmxJUVhoTUVvbUFEbWVpVjVzR25NSnhfR25sLTRYRTNSWGp4bjM1akFkdnFDYzJwQ0ctT3IxRVNBLUtsZVNSNHJIODY3Rzg?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Head Topics",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T12:19+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Weerman Roland van der Zwaag voorspelt temperatuurstijging in Drenthe|"
+    },
+    "e5adbb8895c9567da70cee45a67b3466c9a0e3f0842a1d40e52d4c0b61807252": {
+      "title": "Veel belangstelling voor winterfeest in azc Hoorn: bewoners en buren ontmoeten elkaar",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeFdycnd4aWFNckZnUXg4ZDhOdEtlTksweXhrdFdPN3hpNlB1QkNXWlA2LVh4NS1OLW0zZ0FCNHJuTk5RNjJiVW1rbUpkd3NCYm4xNmUwRWVhcHRYMDRrcER3czdXSEcxRDZPZEYtNkY5MDhReENaYjdLVkJXUHJXZ1o0a1hXVnlZUkJjRmVpLXEyeTNFTWxxOHkzeVRkUFJiU0dGaW9wN1hLenVYckpzWmVaOFVEWjdReHZ6N1FvRHk4UQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T09:48+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Veel belangstelling voor winterfeest in azc Hoorn: bewoners en buren ontmoeten elkaar|"
+    },
+    "a745a1ddeecdc7cc438974088601fbc44b1fe36771a3eff2668540c08dcd233d": {
+      "title": "Hogere straf voor uiten van doodsbedreigingen aan adres van Hoornse burgemeester. Fouten in huwelijksprocedure blijken oorzaak van woede-uitbarsting",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORkpXZGVBdVp4X3FIbmh5NGhUV0xlaEhBRElMa0lVeEZnLTdCWjV5eldHZlJwSmQ1aWtCTVRHX1ZRTHpYLUkwbkdXT0tpQ0tKaE5ZcUtNM2N3eVhrSlpCVENWbUg4YUF0MkIwMDBmaTVXQXQzblgzRktVNjd2dFROanNfRjVOUWZrbGpnS09XNlo5bW1iODQ0Tmt6amVnTk1LNkxsbER0ZDlMY01MRVhubmpxTXUxN2U2M2lMRGhFdjM0SHJ4MDFfSTF5R3oxNm1hRElmaHdkSTBsUlBETm9CMVhSQ3BqMWhmNmZfelRqTzdPX19hc3R4enZPYmt0MENkaTRGRmYwQjFfZFl4SUJHVVFMbUt0SUlUV3NzVkNxNTByQmdPdWFXR3hleTRmQ0x6STJTTGNTejlTay11d043eFlR?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "tekst",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T13:08+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Hogere straf voor uiten van doodsbedreigingen aan adres van Hoornse burgemeester. Fouten in huwelijksprocedure blijken oorzaak van woede-uitbarsting|"
+    },
+    "35cc1f3483ae90af8ea87eca8c269f9f09081853b1bf97bb0e5bc7836c5d6b53": {
+      "title": "ONS Sneek legt Kees Pranger vast als nieuwe hoofdtrainer | Talsma wint marathon in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeU1mYWotQW5IU1pfTU1UWnM2clpiWTZWU2xaSlQyX292MmRkaHZzN0xfVjExWXdmU0FDd1c5elhPdjJfeUFwYUpJQmVoVVE5T0p2aURxTXE4YThUaWJpMjJmSzlNUWFHZzh4UDBoQmJXZmMxSVhDVmJXSjczVERjLTR2NzlOOUhtVWJaV0RidlRyOGlNSmVpSURHOHU?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Head Topics",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-11T11:35+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||ONS Sneek legt Kees Pranger vast als nieuwe hoofdtrainer | Talsma wint marathon in Hoorn|"
+    },
+    "4a25e53b81ae118b742212ce29eb7ef00d684adc356cfe1d445bf0bdda152853": {
+      "title": "Brand in Schelphoek Hoorn Nh",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96UHpPZ2h5aWQzNmpka2FMWTBhWkFHUW4zY2NINjdjQ1ZDeEViM2EzSXFPMjN5RTdDak1sR20ycjF1alJuVExhbFhhNmFVVWNXbXJLWmZPSWlsdmdqUVJXb1lKaG1nNFpjVUJ2d0JCOFQ4Mk1DMWFDUmh3?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T14:45:58+00:00",
+      "updated": "2026-12-11T14:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-11",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-10T12:18+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand in Schelphoek Hoorn Nh|"
+    },
     "6b5bc8ac639cfe571102a9d9beea990e234e766d45d25dc55ace204ce8214e97": {
       "title": "Spoorwerkzaamheden: afsluitingen en omleidingen",
       "url": "https://www.hoorn.nl/nieuws/Spoorwerkzaamheden-afsluitingen-en-omleidingen.html?utm_campaign=RSSfeed",
@@ -1631,9 +1870,9 @@
       "media_bron": "Wielerflits",
       "media_match": "kop",
       "last_seen": "2026-12-11",
-      "doc_date": "2026-12-11",
+      "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-11T05:30+01:00",
+      "published_at": "2026-12-10T20:30+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Koen Bouwman en Sam Oomen in de wachtkamer, tijd dringt voor Taco van der Hoorn en vier anderen|"
     },
@@ -1850,54 +2089,6 @@
             "Stemmen",
             "100% Voor",
             "Toon stemmen"
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "c50fbd69eb1b88c492df38dfdd7178a548b83ad54be33a9fd5a33e21e6acc367": {
-      "title": "8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c07aba93-3724-423c-a836-19b57ace4bfc",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-10T14:15:53+00:00",
-      "updated": "2026-12-11T02:31:07+00:00",
-      "last_change": "2026-12-11T02:31:07+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Amendementen · Ingediend bij Griffie",
-      "kind": "overzichtsitem",
-      "rapport": "Amendementen",
-      "last_seen": "2026-12-11",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingediend bij Griffie",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "7daf3255f27b5fb3120d7016f84187a0b4bbd96f494f6aa0054fa0f3e22f98de",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Amendement PvdD Ontwikkelperspectief voor natuur en milieu"
-      ],
-      "bijlagen": [
-        {
-          "t": "Amendement PvdD Ontwikkelperspectief voor natuur en milieu",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b3116d09-8b45-472e-81ef-1ad6610494a3"
-        }
-      ],
-      "content_checked": "2026-12-11T08:31:26+00:00",
-      "kw_sig": "4f53cda18c2b|7daf3255f27b5fb3120d7016f84187a0b4bbd96f494f6aa0054fa0f3e22f98de|8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Ingediend bij Griffie",
-      "report_pass": "2026-12-11T00:01:10+00:00",
-      "changes": [
-        {
-          "at": "2026-12-11T02:31:07+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "36 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Stemmen",
-            "34% Voor",
-            "66% Tegen"
           ],
           "removed": []
         }
@@ -112225,14 +112416,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "ok": true,
         "count": 175,
         "new": 0,
         "note": "Laatste 30 dagen: 175 van 175 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-11T14:31:05+00:00",
+        "checked": "2026-12-11T14:45:49+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -112240,7 +112431,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 523 documenten bekend. Dekking: vergaderingen van 2026-10-12 t/m 2027-01-25 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-11T14:31:15+00:00",
+        "checked": "2026-12-11T14:45:57+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -112248,16 +112439,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1054, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-11T14:31:16+00:00",
+        "checked": "2026-12-11T14:45:58+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-11T14:31:16+00:00",
+        "checked": "2026-12-11T14:46:00+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 71,
+        "new": 9,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -112270,25 +112463,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-11T14:31:16+00:00",
+        "checked": "2026-12-11T14:46:00+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-11T14:31:33+00:00",
-        "ok": false,
-        "count": 13,
-        "errors": 1,
-        "note": "13 documenten gecontroleerd (9 pdf), 1226 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-11T14:46:02+00:00",
+        "ok": true,
+        "count": 1,
+        "errors": 0,
+        "note": "1 documenten gecontroleerd (0 pdf), 1226 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-11T14:31:33+00:00",
+        "checked": "2026-12-11T14:46:02+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-11T14:31:33+00:00",
+        "checked": "2026-12-11T14:46:02+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -112305,7 +112498,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -112342,7 +112535,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -112359,7 +112552,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -112373,7 +112566,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -112389,7 +112582,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -112481,7 +112674,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -112502,7 +112695,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -112522,7 +112715,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-11T14:30:44+00:00",
+        "checked": "2026-12-11T14:45:30+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
