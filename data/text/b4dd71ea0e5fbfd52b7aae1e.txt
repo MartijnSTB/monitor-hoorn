@@ -36,14 +36,14 @@ Portefeuillehouder
 Niek Heijne
 Domein
 Status
-Ingediend bij Griffie
+Aangenomen
 Stand van zaken
 Afgedaan
 Niet afgedaan
 Deadline
 Datum afgedaan
 Bijlage(s)
-Motie VVD - Zorgvuldige vervolgparticipatie en leefomgevingsplan
+Motie - Zorgvuldige vervolgparticipatie en leefomgevingsplan
 Stemmen
 63% Voor
 37% Tegen
@@ -80,14 +80,15 @@ Hoorn Centraal (1)
 Rijk, Marieke
 Sociaal Hoorn Team Tonnaer (2)
 Tonnaer, Roger, Veer, Jeroen van der
-[Bijlage: Motie VVD - Zorgvuldige vervolgparticipatie en leefomgevingsplan]
-Motie – Zorgvuldige vervolgparticipatie en leefomgevingsplannen
-Indiener(s)/politieke partij VVD
+[Bijlage: Motie - Zorgvuldige vervolgparticipatie en leefomgevingsplan]
+Hoorn
+Motie - Zorgvuldige vervolgparticipatie en leefomgevingsplannen
+Indiener(s)/politieke partij IVD
 Datum raadsvergadering 8 december 2026
 Agendapunt/nummer 4.1
 Onderwerp Locatieonderzoek huisvesting bijzondere doelgroepen
 Constaterende dat:
-• voor het locatieonderzoek informatiebijeenkomsten zijn georganiseerd en
+• voor het locatieonderzoek informatiebijèenkomsten zijn georganiseerd en
 enquêtes zijn gehouden onder omwonenden en inwoners;
 • het participatietraject voornamelijk informerend en raadplegend was en zich
 vooral richtte op de inpassing van locaties;
@@ -97,12 +98,12 @@ voorzieningen en beheer;
 organiseren, uitmondend in een locatiespecifiek leefomgevingsplan;
 Overwegende dat:
 • betekenisvolle participatie vraagt om tijdige betrokkenheid, duidelijke
-invloedmogelijkheden;
+invloed mogelijkheden;
 • concrete afspraken over beheer, toezicht, veiligheid en leefbaarheid belangrijk
 zijn;
 Verzoekt het college:
 1.
-Per verder uit te werken locatie een participatieplan op te stellen, waarin duidelijk
+Per verder uitte werken locatie een participatieplan op te stellen, waarin duidelijk
 staat welke uitgangspunten vaststaan, waarop inwoners nog invloed kunnen
 uitoefenen en hoe verschillende groepen actief worden betrokken;
 2.
@@ -115,11 +116,11 @@ stellen, met toetsbare afspraken over doelgroepen en omvang, begeleiding,
 professioneel beheer en toezicht, veiligheid, meldingen en handhaving, verkeer,
 voorzieningen en bescherming van groen en bestaande functies;
 4.
-De inbreng van inwoners openbaar terug te koppelen, waarbij gemotiveerd
+De inbreng van inwoners openbaarterugte koppelen, waarbij gemotiveerd
 inzichtelijk wordt gemaakt wat met de zorgen en voorstellen is gedaan
 5.
 Voor ingebruikname een onafhankelijke nulmeting naar leefbaarheid en
-veiligheid uit te voeren en deze na ingebruikname periodiek te herhalen, zodat
+veiligheid uitte voeren en deze na ingebruikname periodiek te herhalen, zodat
 eventuele veranderingen en benodigde maatregelen inzichtelijk worden;
 6.
 De gemeenteraad vóór het eerstvolgende besluitvormingsmoment per locatie te
@@ -129,8 +130,11 @@ besluitvorming.
 En gaat over tot de orde van de dag.
 Namens de fractie(s) van:
 Mohamed Ali Hafi - VVD Hoorn
-De motie wordt aangenomen / ingetrokken / verworpen
+(
+~
+Dernotieword<a:an:geDnomeningetrokken /verworpen
 Raadsgriffier Voorzitter
-Stemverhouding
-Voor:………stemmen Partijen: HvH, PRO, HL, VVD, FvD, D66, CDA, SH/TT, HC, PvdD, HOOP!, EH, SP
-Tegen:…….stemmen Partijen: HvH, PRO, HL, VVD, FvD, D66, CDA, SH/TT, HC, PvdD, HOOP!, EH, SP
+rhouding
+Voor:.22,.stemmen Partijen: Hv PRO@ W , FvDDA, SH/TT, HC PvdD, OOP!, H SP
+Tegen:./.stemmen Partijer1 PRO, HL, W FvD, 66, CD SH/TT C PvdD, HOOP!
+EH, SP
