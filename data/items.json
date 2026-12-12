@@ -3,6 +3,55 @@
     "hoorn"
   ],
   "items": {
+    "be2e2369f4fbe439004d671bb7ba9e007ec5c66bed6b5438626aaf9104af17f5": {
+      "title": "Artikel 36 vragen transformatorruimtes in de openbare ruimte",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/dbb01db5-79b3-4673-9583-7581131d22d1",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T11:45:56+00:00",
+      "updated": "2026-12-12T06:16:40+00:00",
+      "last_change": "2026-12-12T06:16:40+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-12",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "7eac80e92be243370c05540ff8bd97df8a70f2b1be62737622272ce183d6cb89",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36-vragen Transformatorruimtes in de openbare ruimte"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36-vragen Transformatorruimtes in de openbare ruimte",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2c169571-50f4-4d39-933b-306116cc5521"
+        }
+      ],
+      "content_checked": "2026-12-12T06:16:40+00:00",
+      "kw_sig": "4f53cda18c2b|7eac80e92be243370c05540ff8bd97df8a70f2b1be62737622272ce183d6cb89|Artikel 36 vragen transformatorruimtes in de openbare ruimte|Artikel 36 vragen",
+      "report_pass": "2026-12-12T00:01:13+00:00",
+      "changes": [
+        {
+          "at": "2026-12-12T06:16:40+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 39 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', ]"
+          ],
+          "removed": [
+            "Artikel 36-vragen Transformatorruimtes in de openbare ruimte",
+            "Aan het college van burgemeester en wethouder.",
+            "Betreft: Transformatorruimtes in de openbare ruimte"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "1e86f7ce6d194d245d40d1e39c1a9b9f7496430fbedff34aaddd1a607a987c9f": {
       "title": "Hoorn trekt portemonnee voor Plusbewoners",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOckw3MVJBUXNEX0Q2bmUtMEs1UUlxbW1feFhLYmhIQmdjaHk1cEU4N0xhV1h5VjBmdm9GQ28tUDdqM2xTaDR6ZUx2SHNhZ3NPOUdjTV84ZDNZWGYyVjE3SmlHNHdrOGl0WE90c042dnRPa09LWFk1OTBXcmpfY21FRlI5N0pzc2ZpeTlPTGNKd21VOURVMXcyb0txT2s1WkotZVJUaGxLbWxhMm9McG9fUnBFaw?oc=5",
@@ -2415,39 +2464,6 @@
       "kw_sig": "4f53cda18c2b|fb2847010a505930148b44615acd8fe905720868ba2161cc2fa04b5d350bf635|Artikel 36 vragen onafhankelijkheid locatieonderzoek huisvesting bijzondere doelgroepen|Artikel 36 vragen",
       "report_pass": "2026-12-12T00:01:13+00:00"
     },
-    "be2e2369f4fbe439004d671bb7ba9e007ec5c66bed6b5438626aaf9104af17f5": {
-      "title": "Artikel 36 vragen transformatorruimtes in de openbare ruimte",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/dbb01db5-79b3-4673-9583-7581131d22d1",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-11T11:45:56+00:00",
-      "updated": "2026-12-11T11:45:56+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Artikel 36 vragen",
-      "kind": "overzichtsitem",
-      "rapport": "Artikel 36 vragen",
-      "last_seen": "2026-12-12",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "ccadb5ffa73466aad7367f13f6f453b0c712362405d8f09affdb1f130a28e573",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Artikel 36-vragen Transformatorruimtes in de openbare ruimte"
-      ],
-      "bijlagen": [
-        {
-          "t": "Artikel 36-vragen Transformatorruimtes in de openbare ruimte",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2c169571-50f4-4d39-933b-306116cc5521"
-        }
-      ],
-      "content_checked": "2026-12-12T00:01:40+00:00",
-      "kw_sig": "4f53cda18c2b|ccadb5ffa73466aad7367f13f6f453b0c712362405d8f09affdb1f130a28e573|Artikel 36 vragen transformatorruimtes in de openbare ruimte|Artikel 36 vragen",
-      "report_pass": "2026-12-12T00:01:13+00:00"
-    },
     "8abba83adc5016d0b4bf7e80c23505dbbf89de4f2e1bdc3dd538dc549b591ed2": {
       "title": "De Vang 5 INGEDIENDE AANVRAAG OMGEVINGSVERGUNNING",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-582614.html",
@@ -4599,7 +4615,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-12T00:01:36+00:00",
+      "content_checked": "2026-12-12T06:15:57+00:00",
       "kw_sig": "4f53cda18c2b|2e84f9e42ee1101395d79296a70e7c4f6bd94e648026e8d334b00e622c29d8fd|Het gesprek over de weg tussen het missiehuis en de appartementen op te nemen in het vervolg van de participatie|Toezeggingen",
       "report_pass": "2026-12-12T00:01:13+00:00"
     },
@@ -18466,7 +18482,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "a560e9f4837138277159a5fe93f5f5a4b3cb79f7d1fe9834a2dedb6f9885b7a3",
-      "content_checked": "2026-12-12T00:01:37+00:00",
+      "content_checked": "2026-12-12T06:15:58+00:00",
       "kw_sig": "4f53cda18c2b|a560e9f4837138277159a5fe93f5f5a4b3cb79f7d1fe9834a2dedb6f9885b7a3|Mail inwoner - Bezwaarschrift AZC Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "9198286cc821b1549ce69330b24e9dc5520bed5148f6f4937e91a2a20e5a5ac6": {
@@ -18496,7 +18512,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "bd2c60a17a9227acb2d5675caed351632b1e51af199a49af72f63254d3935003",
-      "content_checked": "2026-12-12T00:01:38+00:00",
+      "content_checked": "2026-12-12T06:15:58+00:00",
       "kw_sig": "4f53cda18c2b|bd2c60a17a9227acb2d5675caed351632b1e51af199a49af72f63254d3935003|Mail inwoner - Bezwaarschrift AZC|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "5b1aa3360794344089136d7679fb08a71aa7db5d90258b1947e12c9a2c91f1d4": {
@@ -22087,7 +22103,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "da327f33a59f67173281bfba27eca9f9ba13b9f88d1431cc35e0fe79996a4b45",
-      "content_checked": "2026-12-12T00:01:38+00:00",
+      "content_checked": "2026-12-12T06:15:58+00:00",
       "kw_sig": "4f53cda18c2b|da327f33a59f67173281bfba27eca9f9ba13b9f88d1431cc35e0fe79996a4b45|Brief inwoner- Bezwaar komst AZC|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "e0588adb167f5cc047f13aeb23e8c598cecf9f3e335a4336c77d6dfbbc836418": {
@@ -24436,7 +24452,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "3b498b77b6bc870dae450c2a7fb7c7f410d6c4b2a80ac947283a5e1946f9de1b",
-      "content_checked": "2026-12-12T00:01:38+00:00",
+      "content_checked": "2026-12-12T06:15:59+00:00",
       "kw_sig": "4f53cda18c2b|3b498b77b6bc870dae450c2a7fb7c7f410d6c4b2a80ac947283a5e1946f9de1b|Petitie - Geen AZC op de Blauwe Berg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "5c14cb951b201d2957b4f2e80a5925d64f6316eba398e317624369ca662322d5": {
@@ -112421,14 +112437,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "ok": true,
         "count": 172,
         "new": 0,
         "note": "Laatste 30 dagen: 172 van 172 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-12T06:01:05+00:00",
+        "checked": "2026-12-12T06:15:40+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -112436,7 +112452,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-13 t/m 2027-01-26 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-12T06:01:19+00:00",
+        "checked": "2026-12-12T06:15:48+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -112444,14 +112460,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1054, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-12T06:01:20+00:00",
+        "checked": "2026-12-12T06:15:49+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-12T06:01:23+00:00",
+        "checked": "2026-12-12T06:15:52+00:00",
         "ok": true,
         "count": 68,
         "new": 0,
@@ -112460,7 +112476,7 @@
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-12T05:02:27+00:00",
+        "checked": "2026-12-12T06:15:55+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -112468,25 +112484,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-12T06:01:23+00:00",
+        "checked": "2026-12-12T06:15:55+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-12T06:01:33+00:00",
+        "checked": "2026-12-12T06:16:40+00:00",
         "ok": true,
         "count": 6,
         "errors": 0,
-        "note": "6 documenten gecontroleerd (5 pdf), 1232 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "6 documenten gecontroleerd (4 pdf), 1232 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-12T06:01:33+00:00",
+        "checked": "2026-12-12T06:16:40+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-12T06:01:33+00:00",
+        "checked": "2026-12-12T06:16:40+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -112503,7 +112519,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -112540,7 +112556,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -112557,7 +112573,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -112571,7 +112587,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -112587,7 +112603,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -112679,7 +112695,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -112700,7 +112716,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -112720,7 +112736,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-12T06:00:49+00:00",
+        "checked": "2026-12-12T06:15:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -113103,7 +113119,7 @@
       "pause_until": "2026-12-12T05:46:06+00:00"
     },
     "elders": {
-      "woo": "2026-12-12T05:02:23+00:00"
+      "woo": "2026-12-12T06:15:52+00:00"
     },
     "termijn_v1": true,
     "keywords": {
