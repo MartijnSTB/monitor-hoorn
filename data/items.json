@@ -290,7 +290,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T18:55+01:00",
@@ -310,7 +310,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T17:58+01:00",
@@ -330,7 +330,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T12:06+01:00",
@@ -350,7 +350,7 @@
       "kind": "media",
       "media_bron": "NH Nieuws",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T06:02+01:00",
@@ -1697,7 +1697,7 @@
       "kind": "media",
       "media_bron": "Gemeente.nu",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T14:19+01:00",
@@ -1717,7 +1717,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T10:53+01:00",
@@ -1737,7 +1737,7 @@
       "kind": "media",
       "media_bron": "Streekomroep West-Friesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T09:58+01:00",
@@ -1757,7 +1757,7 @@
       "kind": "media",
       "media_bron": "Streekomroep West-Friesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T10:13+01:00",
@@ -1777,7 +1777,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T12:19+01:00",
@@ -1797,7 +1797,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T09:48+01:00",
@@ -1817,7 +1817,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T14:02+01:00",
@@ -1837,7 +1837,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T11:35+01:00",
@@ -1857,7 +1857,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T12:18+01:00",
@@ -2351,7 +2351,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8dbe3005-9188-49f3-ab4f-7c3b6677cad0"
         }
       ],
-      "content_checked": "2026-12-11T18:16:24+00:00",
+      "content_checked": "2026-12-12T00:31:34+00:00",
       "kw_sig": "4f53cda18c2b|fb2847010a505930148b44615acd8fe905720868ba2161cc2fa04b5d350bf635|Artikel 36 vragen onafhankelijkheid locatieonderzoek huisvesting bijzondere doelgroepen|Artikel 36 vragen",
       "report_pass": "2026-12-12T00:01:13+00:00"
     },
@@ -2757,7 +2757,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T07:06+01:00",
@@ -2777,7 +2777,7 @@
       "kind": "media",
       "media_bron": "Ajax1",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T16:28+01:00",
@@ -2881,7 +2881,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T06:18+01:00",
@@ -2921,7 +2921,7 @@
       "kind": "media",
       "media_bron": "Wielerflits",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-11",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-11T17:52+01:00",
@@ -2941,7 +2941,7 @@
       "kind": "media",
       "media_bron": "Schaatspeloton.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T21:59+01:00",
@@ -2961,7 +2961,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T18:33+01:00",
@@ -3043,7 +3043,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T07:58+01:00",
@@ -3063,7 +3063,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T12:53+01:00",
@@ -3357,7 +3357,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T18:32+01:00",
@@ -3377,7 +3377,7 @@
       "kind": "media",
       "media_bron": "Streekomroep West-Friesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T18:04+01:00",
@@ -3941,7 +3941,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T16:13+01:00",
@@ -4004,7 +4004,7 @@
       "kind": "media",
       "media_bron": "Streekomroep West-Friesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T15:02+01:00",
@@ -4169,7 +4169,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T12:13+01:00",
@@ -4189,7 +4189,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T11:19+01:00",
@@ -4209,7 +4209,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T13:50+01:00",
@@ -4229,7 +4229,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T12:19+01:00",
@@ -4249,7 +4249,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T11:16+01:00",
@@ -4289,7 +4289,7 @@
       "kind": "media",
       "media_bron": "Friesch Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T20:52+01:00",
@@ -4329,7 +4329,7 @@
       "kind": "media",
       "media_bron": "Headliner.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T10:01+01:00",
@@ -4369,7 +4369,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T11:58+01:00",
@@ -4389,7 +4389,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T05:54+01:00",
@@ -4409,7 +4409,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T09:48+01:00",
@@ -4489,7 +4489,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T11:22+01:00",
@@ -4509,7 +4509,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T10:02+01:00",
@@ -5064,7 +5064,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-10",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-10T06:07+01:00",
@@ -5104,7 +5104,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T20:14+01:00",
@@ -5210,7 +5210,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T22:19+01:00",
@@ -5310,7 +5310,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T20:09+01:00",
@@ -5370,7 +5370,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T13:37+01:00",
@@ -5933,7 +5933,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T15:04+01:00",
@@ -5953,7 +5953,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T16:00+01:00",
@@ -5973,7 +5973,7 @@
       "kind": "media",
       "media_bron": "Westfriesland Praat",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T14:32+01:00",
@@ -5993,7 +5993,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T12:19+01:00",
@@ -6013,7 +6013,7 @@
       "kind": "media",
       "media_bron": "Hoornsdagblad.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T13:06+01:00",
@@ -6033,7 +6033,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T16:17+01:00",
@@ -6053,7 +6053,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T14:16+01:00",
@@ -6073,7 +6073,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T11:58+01:00",
@@ -6093,7 +6093,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T13:56+01:00",
@@ -6218,7 +6218,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T12:19+01:00",
@@ -6238,7 +6238,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T12:20+01:00",
@@ -6258,7 +6258,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T11:41+01:00",
@@ -6278,7 +6278,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T13:10+01:00",
@@ -6298,7 +6298,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T12:44+01:00",
@@ -6358,7 +6358,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T11:56+01:00",
@@ -6531,7 +6531,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T10:21+01:00",
@@ -6551,7 +6551,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T10:40+01:00",
@@ -6571,7 +6571,7 @@
       "kind": "media",
       "media_bron": "NOS",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T09:31+01:00",
@@ -6591,7 +6591,7 @@
       "kind": "media",
       "media_bron": "Nieuw Rechts",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T10:16+01:00",
@@ -6611,7 +6611,7 @@
       "kind": "media",
       "media_bron": "Streekomroep West-Friesland",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T10:32+01:00",
@@ -6631,7 +6631,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T11:01+01:00",
@@ -6833,7 +6833,7 @@
       "kind": "media",
       "media_bron": "Hoornsdagblad.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T07:45+01:00",
@@ -6853,7 +6853,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T08:06+01:00",
@@ -6873,7 +6873,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "doc_date": "2026-12-09",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-09T08:00+01:00",
@@ -8221,7 +8221,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "63a5140bb09410eb63a2b830e51656b0b9e1308d6c3a79d566ff74ac2e92e853",
-      "content_checked": "2026-12-11T18:16:28+00:00",
+      "content_checked": "2026-12-12T00:31:38+00:00",
       "kw_sig": "4f53cda18c2b|63a5140bb09410eb63a2b830e51656b0b9e1308d6c3a79d566ff74ac2e92e853|Inspraakbijdrage We Promise - Raadsvergadering 8 december|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "e6a14484cf931f654be1a1cf6240e5bc8343fb321f3eb2dff2d182dde70216ab": {
@@ -9852,7 +9852,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies",
       "missing_count": 0,
       "text_hash": "3e1d4810721735ceee58b9206dca44913208806c7223fec5bd487989b9c19517",
-      "content_checked": "2026-12-11T18:16:24+00:00",
+      "content_checked": "2026-12-12T00:31:34+00:00",
       "kw_sig": "4f53cda18c2b|3e1d4810721735ceee58b9206dca44913208806c7223fec5bd487989b9c19517|Technische vragen FvD herijking subsidies|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies",
       "content_error": "401 Client Error: Unauthorized for url: https://hoorn.bestuurlijkeinformatie.nl/Document/View/8f499ce1-6b7e-4e17-a7fb-e7"
     },
@@ -16771,7 +16771,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "cdac983a7e7b5bf4ab2666769e2efa31541a70906e926f5a2a60e736ece0ec02",
-      "content_checked": "2026-12-11T18:16:24+00:00",
+      "content_checked": "2026-12-12T00:31:34+00:00",
       "kw_sig": "4f53cda18c2b|cdac983a7e7b5bf4ab2666769e2efa31541a70906e926f5a2a60e736ece0ec02|Technische vragen HvH|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "0f9c30295551eb2d0f1f5ea09f9f05cf7dc18b1286d52eed3959eea3dab34b08": {
@@ -18346,7 +18346,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "8f17988e18f06aada03bf54fc5144a6be62a1ec3b119f57702a6d4a1046bbb35",
-      "content_checked": "2026-12-11T18:16:25+00:00",
+      "content_checked": "2026-12-12T00:31:35+00:00",
       "kw_sig": "4f53cda18c2b|8f17988e18f06aada03bf54fc5144a6be62a1ec3b119f57702a6d4a1046bbb35|Mail inwoner - Geen bezwaar tegen de komst van AZC's in ons Hoorn|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "7d476d52a9f97f8300d68a650dd616d78c57fdcf8ba6fd8e83d2d3f501af68e0": {
@@ -21727,7 +21727,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "d4a776e911ab2bdd485c559deebd3f9554408189dd9eb6870528a09dd24060fa",
-      "content_checked": "2026-12-11T18:16:25+00:00",
+      "content_checked": "2026-12-12T00:31:35+00:00",
       "kw_sig": "4f53cda18c2b|d4a776e911ab2bdd485c559deebd3f9554408189dd9eb6870528a09dd24060fa|Steun voor opvang vluchtelingen in Hoorngeen bezwaar tegen voorstel locaties|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "d7a8263ffc6613e4f6f2c16b5ed16cc8bb1721f4b0d784f056a38888f80095a0": {
@@ -22057,7 +22057,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "d2f389ba95442a142b0c444f9933d1fcd7c3437b643595eb5ad3ad4e7a114368",
-      "content_checked": "2026-12-11T18:16:26+00:00",
+      "content_checked": "2026-12-12T00:31:36+00:00",
       "kw_sig": "4f53cda18c2b|d2f389ba95442a142b0c444f9933d1fcd7c3437b643595eb5ad3ad4e7a114368|Brief inwoner - Bezwaar tegen AZC Middelweg/Venneweg|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "b344b15831efae6878dbb8c22db205d5f16950c9b40435b2c53f9ac1db27e142": {
@@ -22087,7 +22087,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "d4a776e911ab2bdd485c559deebd3f9554408189dd9eb6870528a09dd24060fa",
-      "content_checked": "2026-12-11T18:16:26+00:00",
+      "content_checked": "2026-12-12T00:31:37+00:00",
       "kw_sig": "4f53cda18c2b|d4a776e911ab2bdd485c559deebd3f9554408189dd9eb6870528a09dd24060fa|Steun voor opvang vluchtelingen in Hoorn - Geen bezwaar tegen voorstel locaties|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "6b5843fdbf0104dedfebbbb9279811122649b607e850ef1d8d5144f640c22041": {
@@ -22117,7 +22117,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "c5b898b1e067e36fc92dbce970c97d6c364c902de4debf650129bf54fe14012f",
-      "content_checked": "2026-12-11T18:16:28+00:00",
+      "content_checked": "2026-12-12T00:31:38+00:00",
       "kw_sig": "4f53cda18c2b|c5b898b1e067e36fc92dbce970c97d6c364c902de4debf650129bf54fe14012f|Brief inwoner - Geen bezwaar|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "17d3d64b0cefee4d271423a78f6fc0d92924d295ca96c5162ba4464438624877": {
@@ -24406,7 +24406,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "2529dc0989dac72aed0adda2458a4b191e17bd4203a8be801b75b5e76f3d6d81",
-      "content_checked": "2026-12-11T18:16:28+00:00",
+      "content_checked": "2026-12-12T00:31:41+00:00",
       "kw_sig": "4f53cda18c2b|2529dc0989dac72aed0adda2458a4b191e17bd4203a8be801b75b5e76f3d6d81|Handtekeningen petitie tegen AZC Blauweberg digitaal_Geanonimiseerd|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "1737ac90a21771656fedea8d4fc3b31f21110855e7eea7ba067d89186aa99a84": {
@@ -24436,7 +24436,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)",
       "missing_count": 0,
       "text_hash": "29c2f9d85f0f843502baff925efc0f404afbe4f2ca760bb9227e5ad9adc41144",
-      "content_checked": "2026-12-11T18:16:30+00:00",
+      "content_checked": "2026-12-12T00:31:42+00:00",
       "kw_sig": "4f53cda18c2b|29c2f9d85f0f843502baff925efc0f404afbe4f2ca760bb9227e5ad9adc41144|Handgeschreven handtekening _Geanonimiseerd|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne)"
     },
     "2ed2a6278199f934967cfe68d1969cf907ff7591a933831bd06f81a1b0a3a07a": {
@@ -66622,7 +66622,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-11T00:16:29+00:00",
+      "content_checked": "2026-12-12T00:31:29+00:00",
       "report_pass": "2026-12-12T00:01:13+00:00"
     },
     "ecc31120705659eb354e59657925b846f2cddf146294e161001443e920f3abf4": {
@@ -94495,7 +94495,7 @@
       "kw_sig": "4f53cda18c2b|decad715b1173df739e405925eb8932b421008bb09574bed086273d8298ee000|Beantwoording technische vragen HL|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.1 Herijking subsidies (portefeuillehouder Boutkan) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "decad715b1173df739e405925eb8932b421008bb09574bed086273d8298ee000",
-      "content_checked": "2026-12-11T00:16:15+00:00"
+      "content_checked": "2026-12-12T00:31:10+00:00"
     },
     "4d1f4bbefdff3023dada1d2fb873e1ae97603c2203fa614872c1ab93b55ac94d": {
       "title": "Raadsvoorstel Belastingverordeningen",
@@ -94530,7 +94530,7 @@
       "kw_sig": "4f53cda18c2b|fac3da8f228c2233be671be1ddc7826ffea09643fcbc8a25ac1c468ab7fcabb3|Raadsvoorstel Belastingverordeningen|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "fac3da8f228c2233be671be1ddc7826ffea09643fcbc8a25ac1c468ab7fcabb3",
-      "content_checked": "2026-12-11T00:16:17+00:00"
+      "content_checked": "2026-12-12T00:31:12+00:00"
     },
     "15f312dbfe9d3766d182f8ce9bb98ca30a53998384c676714cda196082d295ae": {
       "title": "Beantwoording technische vragen D66",
@@ -94565,7 +94565,7 @@
       "kw_sig": "4f53cda18c2b|aebeaed823b891fc5fd77f59b73edc5b56d7b1bcee16d6eb14e1d469621dda61|Beantwoording technische vragen D66|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "aebeaed823b891fc5fd77f59b73edc5b56d7b1bcee16d6eb14e1d469621dda61",
-      "content_checked": "2026-12-11T00:16:17+00:00"
+      "content_checked": "2026-12-12T00:31:13+00:00"
     },
     "f807aea13df72139865a3017742ddb05db10eb4d79ecc8889b385cb9483356bb": {
       "title": "Technische vragen HOOP!",
@@ -94600,7 +94600,7 @@
       "kw_sig": "4f53cda18c2b|efcb5fcdeefd312366997d46fa8e3799deb510257aaff78d0fdc942245e332a0|Technische vragen HOOP!|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "efcb5fcdeefd312366997d46fa8e3799deb510257aaff78d0fdc942245e332a0",
-      "content_checked": "2026-12-11T00:16:18+00:00",
+      "content_checked": "2026-12-12T00:31:13+00:00",
       "content_error": "401 Client Error: Unauthorized for url: https://hoorn.bestuurlijkeinformatie.nl/Document/View/600e8a82-1831-429c-ba97-8f"
     },
     "54021ccaf8dd7174685281c75db126877617d58d3b5490632d2563c9ce598913": {
@@ -94636,7 +94636,7 @@
       "kw_sig": "4f53cda18c2b|1e514d49368eb19d761f1d74d2dd198fb3de23eae2c50167dea36a02cb89ef93|Verordening Begraafrechten 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1e514d49368eb19d761f1d74d2dd198fb3de23eae2c50167dea36a02cb89ef93",
-      "content_checked": "2026-12-11T00:16:19+00:00"
+      "content_checked": "2026-12-12T00:31:13+00:00"
     },
     "7ac92683506bbe84e9c37893bbd5964caee84e803fdd04b1bd3c0a5980a8e8a2": {
       "title": "Verordening Havengeld 2027",
@@ -94671,7 +94671,7 @@
       "kw_sig": "4f53cda18c2b|30bff57c7a7c440d7e95be8f08062f036fb7ca225b4b3c113ea5041ef6826604|Verordening Havengeld 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "30bff57c7a7c440d7e95be8f08062f036fb7ca225b4b3c113ea5041ef6826604",
-      "content_checked": "2026-12-11T00:16:19+00:00"
+      "content_checked": "2026-12-12T00:31:14+00:00"
     },
     "dfea5cbb5367a1d6f2a9f2ff9f473451c26797d1025111096dd4b29c14ead5e6": {
       "title": "Verordening Leges 2027",
@@ -94706,7 +94706,7 @@
       "kw_sig": "4f53cda18c2b|9b746d0cc8b14fb62d6bd47cf69059af089d27543ad64abd72ef5e538615f9f2|Verordening Leges 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9b746d0cc8b14fb62d6bd47cf69059af089d27543ad64abd72ef5e538615f9f2",
-      "content_checked": "2026-12-11T00:16:20+00:00"
+      "content_checked": "2026-12-12T00:31:15+00:00"
     },
     "a23660c5c222278dc0578150ce8ad2dd201124c58611cdac79e67ad28a7b87db": {
       "title": "Verordening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027",
@@ -94741,7 +94741,7 @@
       "kw_sig": "4f53cda18c2b|8bbd82a1de5687f4f43f4bdca8cb5ab32f3c185ac912f4f9e67bd5fbd252c420|Verordening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8bbd82a1de5687f4f43f4bdca8cb5ab32f3c185ac912f4f9e67bd5fbd252c420",
-      "content_checked": "2026-12-11T00:16:21+00:00"
+      "content_checked": "2026-12-12T00:31:16+00:00"
     },
     "d2b9d0cf95377f242f9f7e043e48950b2b406c18b37fbe17803f4b25f58a4c72": {
       "title": "Verordening Parkeerbelastingen 2027",
@@ -94776,7 +94776,7 @@
       "kw_sig": "4f53cda18c2b|4d14b60d0ef1d9609a61f0f4a9a36e7d31f34262a792c69d5b762b11d2eaad3f|Verordening Parkeerbelastingen 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4d14b60d0ef1d9609a61f0f4a9a36e7d31f34262a792c69d5b762b11d2eaad3f",
-      "content_checked": "2026-12-11T00:16:22+00:00"
+      "content_checked": "2026-12-12T00:31:21+00:00"
     },
     "3a3c4a4677155f93e3183e07655cc5ed7ab816590c3d9c7d50ed0daa18239168": {
       "title": "Kostenbesluit naheffingsaanslag Parkeerbelasting 2027",
@@ -94811,7 +94811,7 @@
       "kw_sig": "4f53cda18c2b|a6cc95bccb41f3ee460ef46aaeda7d0e6f606b82322709efb0e87bcf999493ff|Kostenbesluit naheffingsaanslag Parkeerbelasting 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a6cc95bccb41f3ee460ef46aaeda7d0e6f606b82322709efb0e87bcf999493ff",
-      "content_checked": "2026-12-11T00:16:23+00:00"
+      "content_checked": "2026-12-12T00:31:22+00:00"
     },
     "8f976dc02905e888bbf3da8284745636f407f80da57a5b8c49c5ebecfd8c2966": {
       "title": "Verordening OZB 2027",
@@ -94846,7 +94846,7 @@
       "kw_sig": "4f53cda18c2b|74d7016dc3b32df0e1ffc7cca30b3b5a14a3090db203c700ec1c9add3b325e6e|Verordening OZB 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "74d7016dc3b32df0e1ffc7cca30b3b5a14a3090db203c700ec1c9add3b325e6e",
-      "content_checked": "2026-12-11T00:16:23+00:00"
+      "content_checked": "2026-12-12T00:31:25+00:00"
     },
     "e22336799886e836379a66cb8e20b916a6a9b909a46df5055793d009b454bdff": {
       "title": "Verordening Precariobelasting 2027 werkversie",
@@ -94881,7 +94881,7 @@
       "kw_sig": "4f53cda18c2b|3b8e48f76d02c3e62a55ac63e7cd99fd4773686cfaf6f930f84565a3c4231b16|Verordening Precariobelasting 2027 werkversie|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3b8e48f76d02c3e62a55ac63e7cd99fd4773686cfaf6f930f84565a3c4231b16",
-      "content_checked": "2026-12-11T00:16:24+00:00"
+      "content_checked": "2026-12-12T00:31:25+00:00"
     },
     "08278ad5f97e8f7a5acf72a4d5af4893083347ea03a5f68dfbd07d9baff51d54": {
       "title": "Verordening Reclamebelasting 2027 werkversie",
@@ -94916,7 +94916,7 @@
       "kw_sig": "4f53cda18c2b|ca39f780c5d0a2c28963af3ce053b2c9883d2708d83bfb65a83181c821662566|Verordening Reclamebelasting 2027 werkversie|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ca39f780c5d0a2c28963af3ce053b2c9883d2708d83bfb65a83181c821662566",
-      "content_checked": "2026-12-11T00:16:24+00:00"
+      "content_checked": "2026-12-12T00:31:26+00:00"
     },
     "7dca2ecdfb7e20cab75dbc2a1d1cbb0c549aea93cdfd5f8700d0b8a1d1a0f768": {
       "title": "Verordening Rioolheffing 2027",
@@ -94951,7 +94951,7 @@
       "kw_sig": "4f53cda18c2b|99cbb0e7d821b0aa0aad3387403148df908e8f2dee5eec2f48531bdb07dc26e6|Verordening Rioolheffing 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "99cbb0e7d821b0aa0aad3387403148df908e8f2dee5eec2f48531bdb07dc26e6",
-      "content_checked": "2026-12-11T00:16:25+00:00"
+      "content_checked": "2026-12-12T00:31:27+00:00"
     },
     "d4fee5e505d56fc7e77f4cf502d33bf0c0c03e267ceb767880836214e53733c0": {
       "title": "Verordening Toeristenbelasting 2027",
@@ -94986,7 +94986,7 @@
       "kw_sig": "4f53cda18c2b|0e714f8cc1652d19707ad1f64ffdd802ecceed18eca553eaea0e15e2757e11e0|Verordening Toeristenbelasting 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0e714f8cc1652d19707ad1f64ffdd802ecceed18eca553eaea0e15e2757e11e0",
-      "content_checked": "2026-12-11T00:16:26+00:00"
+      "content_checked": "2026-12-12T00:31:27+00:00"
     },
     "c8e9b0faadd15e0a371a227d10d889960c0f3f351cc3ca4904402c34d212a0af": {
       "title": "Bijlage Tariefberekening Begraafrechten 2027",
@@ -95021,7 +95021,7 @@
       "kw_sig": "4f53cda18c2b|bf55bf4d27f264014478b8c481c08dbfaf390fd1731af3ef522906a2c3bb2fa8|Bijlage Tariefberekening Begraafrechten 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "bf55bf4d27f264014478b8c481c08dbfaf390fd1731af3ef522906a2c3bb2fa8",
-      "content_checked": "2026-12-11T00:16:27+00:00"
+      "content_checked": "2026-12-12T00:31:28+00:00"
     },
     "a315a84d63798e280d471b5aa65f874fbb83579b4e06d15b3b9cf5dcd7c0c7bf": {
       "title": "Bijlage Tariefberekening Havengeld 2027",
@@ -95056,7 +95056,7 @@
       "kw_sig": "4f53cda18c2b|683513efc3757b0c33db6100d7d3ce88792a4aa6dd41d9086ffe18b3e476bafe|Bijlage Tariefberekening Havengeld 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "683513efc3757b0c33db6100d7d3ce88792a4aa6dd41d9086ffe18b3e476bafe",
-      "content_checked": "2026-12-11T00:16:29+00:00"
+      "content_checked": "2026-12-12T00:31:30+00:00"
     },
     "39e746f1d5cd06604a4d05ae91b8f4e1db6dce361790fdd813e4934bf4f0745a": {
       "title": "Bijlage Tariefberekening Leges 2027",
@@ -95091,7 +95091,7 @@
       "kw_sig": "4f53cda18c2b|23a6408d6bfed85e9ccc1e7db4317da7fc20ff80c9333b62fc1da8aac0d66a4a|Bijlage Tariefberekening Leges 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "23a6408d6bfed85e9ccc1e7db4317da7fc20ff80c9333b62fc1da8aac0d66a4a",
-      "content_checked": "2026-12-11T00:16:30+00:00"
+      "content_checked": "2026-12-12T00:31:30+00:00"
     },
     "170eeeaffaa0497927dd98d1e8d23bceee3d0b735ce0901a936ddc6fe69d9577": {
       "title": "Bijlage Tariefberekening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027",
@@ -95126,7 +95126,7 @@
       "kw_sig": "4f53cda18c2b|aa3a928ac9823d7aba4e52fc9731e1eb1e65b24cc677eb11398cb837eadbb24b|Bijlage Tariefberekening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "aa3a928ac9823d7aba4e52fc9731e1eb1e65b24cc677eb11398cb837eadbb24b",
-      "content_checked": "2026-12-11T00:16:31+00:00"
+      "content_checked": "2026-12-12T00:31:31+00:00"
     },
     "d3897d6fa453ab3a3196aede792a96747726cb3717f80885b7e0010de4533a88": {
       "title": "Bijlage toelichting tarief OZB 2027",
@@ -95161,7 +95161,7 @@
       "kw_sig": "4f53cda18c2b|d436c998602f606c0505e39a174ee7cf484841d4eabb9005951ed5ed7c33a1d1|Bijlage toelichting tarief OZB 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d436c998602f606c0505e39a174ee7cf484841d4eabb9005951ed5ed7c33a1d1",
-      "content_checked": "2026-12-11T00:16:32+00:00"
+      "content_checked": "2026-12-12T00:31:32+00:00"
     },
     "48ca64977e96d69ea0184560b98b7d9f88f1c1d80785efe86a89543ceea3b7b7": {
       "title": "Bijlage Tariefberekening Parkeerbelasting 2027",
@@ -112362,14 +112362,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "ok": true,
         "count": 172,
         "new": 0,
         "note": "Laatste 30 dagen: 172 van 172 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-12T00:15:46+00:00",
+        "checked": "2026-12-12T00:30:57+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -112377,7 +112377,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-13 t/m 2027-01-26 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:07+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -112385,16 +112385,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1054, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:07+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:10+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 66,
+        "new": 0,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -112407,25 +112409,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:10+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-12T00:15:54+00:00",
-        "ok": true,
-        "count": 0,
-        "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1232 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-12T00:31:42+00:00",
+        "ok": false,
+        "count": 30,
+        "errors": 2,
+        "note": "30 documenten gecontroleerd (28 pdf), 1232 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:42+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-12T00:15:54+00:00",
+        "checked": "2026-12-12T00:31:42+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -112442,7 +112444,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -112479,7 +112481,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -112496,7 +112498,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -112510,7 +112512,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -112526,7 +112528,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -112618,7 +112620,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -112639,7 +112641,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -112659,7 +112661,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-12T00:15:30+00:00",
+        "checked": "2026-12-12T00:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -112775,7 +112777,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-12T00:00:51+00:00"
+      "hoorn": "2026-12-12T00:30:41+00:00"
     },
     "reports": {
       "hoorn": {
