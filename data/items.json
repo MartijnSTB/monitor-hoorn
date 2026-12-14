@@ -3,6 +3,38 @@
     "hoorn"
   ],
   "items": {
+    "5160976259dfd3cfdc0128936308017fe2b74b1bbd4869c9af13213060e64d59": {
+      "title": "Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk set IV",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6e4b6e58-7a71-4789-81bd-dc429d734fe2",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-14T14:31:24+00:00",
+      "updated": "2026-12-14T14:31:24+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-14",
+      "doc_date": "2026-12-14",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "a1de53aab6c060b734d2e53a62e6d063004df338b7f4f7a3d46a21544fc9bd2c",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36 (vervolg) vragen HvH SHTT over de herinrichting van de Westerdijk set 4"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36 (vervolg) vragen HvH SHTT over de herinrichting van de Westerdijk set 4",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4dc979f0-f198-467c-a78b-08ed7060cddb"
+        }
+      ],
+      "content_checked": "2026-12-14T14:31:42+00:00",
+      "kw_sig": "4f53cda18c2b|a1de53aab6c060b734d2e53a62e6d063004df338b7f4f7a3d46a21544fc9bd2c|Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk set IV|Artikel 36 vragen"
+    },
     "b339ae33380fb3cdc10115537548fcdaf3a3228e4cc007df76baa2a3c4ea50ff": {
       "title": "Laatste raadsbesluiten 2026: verlichting stadsstrand, tarieven belastingen en totstandkoming sportbedrijf",
       "url": "https://www.hoorn.nl/nieuws/Laatste-raadsbesluiten-2026-verlichting-stadsstrand-tarieven-belastingen-en-totstandkoming-sportbedrijf.html?utm_campaign=RSSfeed",
@@ -5654,7 +5686,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fbf290dd-9127-4313-b54d-60835b3f46cf"
         }
       ],
-      "content_checked": "2026-12-13T14:31:24+00:00",
+      "content_checked": "2026-12-14T14:33:19+00:00",
       "kw_sig": "4f53cda18c2b|52bcc96f5a79c214e6ffc2f9283b48b38e70febadaccfb318c3bd187a5e0ddbd|Artikel 36 vragen FVD huisvesting statushouders verlengde Lageweg|Artikel 36 vragen",
       "report_pass": "2026-12-14T00:01:07+00:00"
     },
@@ -19962,7 +19994,7 @@
       "kw_sig": "4f53cda18c2b|b1f356a2d23cb864c470a410ab4fef29bbb4502174be99a2e2464f1a2406b33f|Vergadering 6 oktober over wonen, basisscholen en opknappen kindcentrum|<p>Op 6 oktober is er vanaf 19.30 uur een commissievergadering. De commissie wordt gevraagd een mening te geven over het woningenbeleid. Ook spreekt de commissie over panden voor basisscholen en geld voor het opknappen van Kindcentrum Wingerd in Zwaag.</p>",
       "missing_count": 0,
       "text_hash": "b1f356a2d23cb864c470a410ab4fef29bbb4502174be99a2e2464f1a2406b33f",
-      "content_checked": "2026-12-07T14:16:21+00:00",
+      "content_checked": "2026-12-14T14:31:42+00:00",
       "changes": [
         {
           "at": "2026-11-28T13:33:06+00:00",
@@ -75857,7 +75889,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/17b8c78d-9f1d-4d61-a7b3-eb1b3739ac13"
         }
       ],
-      "content_checked": "2026-12-07T14:16:28+00:00"
+      "content_checked": "2026-12-14T14:31:47+00:00"
     },
     "b3f1c5a9c9c40d15712248630c64d7751f60a07a6bf3f3199875409d6b87763a": {
       "title": "Rapport Hoorn participatie Gemeente Hoorn",
@@ -78933,7 +78965,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9365d255-7c6a-4640-a2a3-053517ad4abc"
         }
       ],
-      "content_checked": "2026-12-13T14:31:17+00:00"
+      "content_checked": "2026-12-14T14:33:10+00:00"
     },
     "7f185a6b4d0ca9cd9870c19709cce7e095112805802b21dd26d7ab6f85c8641f": {
       "title": "Volledig financieel inzicht bij de Kadernota 2027",
@@ -78969,7 +79001,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e7985b89-e59f-4074-95e1-5f8ad7cabd8a"
         }
       ],
-      "content_checked": "2026-12-13T14:31:22+00:00"
+      "content_checked": "2026-12-14T14:33:13+00:00"
     },
     "4c980101288b9faf94da3d280f917c1b891a73fff83882c37ddd0d4384121604": {
       "title": "Verbeteren aanpak huiselijk geweld, femicide, vrouwenhaat en straatintimidatie",
@@ -82103,7 +82135,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1b4e189f-e5cc-470a-8daa-172c4cf46c33"
         }
       ],
-      "content_checked": "2026-12-07T14:16:39+00:00"
+      "content_checked": "2026-12-14T14:31:50+00:00"
     },
     "e1e9959e9a04c62af60821b58fa88066b668ae42cb54767e8c53a39c9ecdb0d9": {
       "title": "Artikel 36 vragen explosie vuurwerk Julianapark",
@@ -82146,7 +82178,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7c69411d-d131-4500-993f-2765633d6cf2"
         }
       ],
-      "content_checked": "2026-12-07T14:16:49+00:00"
+      "content_checked": "2026-12-14T14:31:53+00:00"
     },
     "0337d207b42923e61328eb0e1ec8c0d620652cdbf5a91122836baf9e3afb3a01": {
       "title": "Artikel 36 vragen inzake parkeergelegenheid gebouwdeel C",
@@ -85165,7 +85197,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-07T14:16:54+00:00"
+      "content_checked": "2026-12-14T14:31:55+00:00"
     },
     "43c12c661a9d5f77b03f71b283ea7ea762d2e407f4bd7323e818ebcf05bcdf06": {
       "title": "Gemeentelijke vastgoed binnen het BIZ-gebied",
@@ -85192,7 +85224,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-07T14:16:55+00:00"
+      "content_checked": "2026-12-14T14:32:00+00:00"
     },
     "e131c21a395e5fd337f08a7d23d687573cfd79988debc078bfe26d8d6c84e28c": {
       "title": "B&B beleid",
@@ -85227,7 +85259,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ec086faa-aba1-4d99-9a48-ac254d6b228c"
         }
       ],
-      "content_checked": "2026-12-07T14:17:03+00:00"
+      "content_checked": "2026-12-14T14:32:03+00:00"
     },
     "cea303a658b08a2788b2e3e37dba04df51a7026b919baae6f1a7651340534428": {
       "title": "Kadernota 2027 of kadernota 2028",
@@ -85262,7 +85294,8 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b571a92b-398c-4f1e-abf1-ee83aa033bd5"
         }
       ],
-      "content_checked": "2026-12-07T14:17:07+00:00"
+      "content_checked": "2026-12-14T14:32:33+00:00",
+      "content_error": "HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', port=443): Read timed out. (read timeout=30)"
     },
     "51c715c75948d879adfc95e6b8514bdc717595a3daa049f2105c3aa9ed627a75": {
       "title": "Bij extra middelen een voorstel naar de raad",
@@ -85297,7 +85330,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9dd149e4-745b-4eaf-9210-6ea1b7595371"
         }
       ],
-      "content_checked": "2026-12-07T14:17:10+00:00"
+      "content_checked": "2026-12-14T14:32:37+00:00"
     },
     "96e86b611844f923d1f25688381d1f01b81f1761589d83242b0a75db0e7496bd": {
       "title": "Vragen raadsleden (Hoorn Lokaal) over speeltuin bij de Wever",
@@ -93567,7 +93600,7 @@
       "kw_sig": "4f53cda18c2b|26e76b9e6b84fba430282e176658f1bb3e983ba4e31991f0226480cd11f50563|Raadsvoorstel beleidsnota Toeristisch beleid Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "26e76b9e6b84fba430282e176658f1bb3e983ba4e31991f0226480cd11f50563",
-      "content_checked": "2026-12-07T14:17:12+00:00"
+      "content_checked": "2026-12-14T14:32:38+00:00"
     },
     "3f521799325676dbe818708ad2cafe0628ff7fa031de8e7de0b3c833ca3060a2": {
       "title": "Raadsbesluit beleidsnota Toeristisch beleid Hoorn",
@@ -93597,7 +93630,7 @@
       "kw_sig": "4f53cda18c2b|1bcd1a8685e2bd956b45e814af92053a2ef961f428b8f1e797c864db09bdef80|Raadsbesluit beleidsnota Toeristisch beleid Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "1bcd1a8685e2bd956b45e814af92053a2ef961f428b8f1e797c864db09bdef80",
-      "content_checked": "2026-12-07T14:17:12+00:00"
+      "content_checked": "2026-12-14T14:32:42+00:00"
     },
     "ab6b61dc34660c295df706f93b3dad759d9d1566a6cabd5b1bd3b0d32a7cbdc5": {
       "title": "Commissieadvies - Beleidsnota Toeristisch beleid Hoorn",
@@ -93627,7 +93660,7 @@
       "kw_sig": "4f53cda18c2b|00cc2111e2f4fdd13737ff54ba252e207bf3a621c2974cbf0d5962556261115b|Commissieadvies - Beleidsnota Toeristisch beleid Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "00cc2111e2f4fdd13737ff54ba252e207bf3a621c2974cbf0d5962556261115b",
-      "content_checked": "2026-12-07T14:31:20+00:00"
+      "content_checked": "2026-12-14T14:32:47+00:00"
     },
     "030aec858dd0d93cc6a1afdf867dd5961b0425920d858e836e070f83a8497787": {
       "title": "Commissieadvies - Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031",
@@ -93657,7 +93690,7 @@
       "kw_sig": "4f53cda18c2b|89269d6234cd546025c6edd0de3e3d5d2838f40601ba0ff3a510f8e6bbd4abf1|Commissieadvies - Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "89269d6234cd546025c6edd0de3e3d5d2838f40601ba0ff3a510f8e6bbd4abf1",
-      "content_checked": "2026-12-07T14:31:22+00:00"
+      "content_checked": "2026-12-14T14:32:48+00:00"
     },
     "774f4b7d6b685624e1e67ad788400822ba9d5c0b91ac78ef19107a6e1df8d030": {
       "title": "Raadsbesluit actualisatie VFL Hoorn 2026",
@@ -93687,7 +93720,7 @@
       "kw_sig": "4f53cda18c2b|603c10df54687ec391c6df8fa613ca7399a03d8127efa1bec1d8d6963631b53f|Raadsbesluit actualisatie VFL Hoorn 2026|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.2 Jaarlijkse actualisatie Verordening Fysieke Leefomgeving gemeente Hoorn (VFL Hoorn) 2026 (Portefeuillehouder Yousufi)",
       "missing_count": 0,
       "text_hash": "603c10df54687ec391c6df8fa613ca7399a03d8127efa1bec1d8d6963631b53f",
-      "content_checked": "2026-12-07T14:31:22+00:00"
+      "content_checked": "2026-12-14T14:32:48+00:00"
     },
     "356f7857310e544637db6bb73463ad41d66bfe031293baf3820fc9f0ef0d9dd2": {
       "title": "Commissieadvies - Jaarlijkse actualisatie Verordening Fysieke Leefomgeving gemeente Hoorn (VFL Hoorn) 2026",
@@ -93717,7 +93750,7 @@
       "kw_sig": "4f53cda18c2b|64e8f6509d64e100b5e8d877dc56d8227b1bf95c815543fc0c72e4643c5030dc|Commissieadvies - Jaarlijkse actualisatie Verordening Fysieke Leefomgeving gemeente Hoorn (VFL Hoorn) 2026|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.2 Jaarlijkse actualisatie Verordening Fysieke Leefomgeving gemeente Hoorn (VFL Hoorn) 2026 (Portefeuillehouder Yousufi)",
       "missing_count": 0,
       "text_hash": "64e8f6509d64e100b5e8d877dc56d8227b1bf95c815543fc0c72e4643c5030dc",
-      "content_checked": "2026-12-07T14:31:23+00:00"
+      "content_checked": "2026-12-14T14:32:49+00:00"
     },
     "716b7e9101e16e83823cbc3dd9e36de048c99a7c97829e1bd9f9a993f7b167e6": {
       "title": "Raadsbesluit onttrekkingsbesluit fietspad Nieuwe Steen 6",
@@ -93747,7 +93780,7 @@
       "kw_sig": "4f53cda18c2b|39a30370039c763d59cc361061742ec5de0754c47762a3f3596995b7b375cb4d|Raadsbesluit onttrekkingsbesluit fietspad Nieuwe Steen 6|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.3 Onttrekkingsbesluit fietspad Nieuwe Steen 6 (Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "39a30370039c763d59cc361061742ec5de0754c47762a3f3596995b7b375cb4d",
-      "content_checked": "2026-12-07T14:31:23+00:00"
+      "content_checked": "2026-12-14T14:32:49+00:00"
     },
     "a6594f874cc81afa114a877edf3baf7060b164a05848f992cc6c39bf09bbc60f": {
       "title": "Commissieadvies - Onttrekkingsbesluit fietspad Nieuwe Steen 6",
@@ -93777,7 +93810,7 @@
       "kw_sig": "4f53cda18c2b|8d48be2ab3443af16fb873d4b8976523fa2aea5e55b392da75d22c92a768abe1|Commissieadvies - Onttrekkingsbesluit fietspad Nieuwe Steen 6|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.3 Onttrekkingsbesluit fietspad Nieuwe Steen 6 (Portefeuillehouder Assendelft)",
       "missing_count": 0,
       "text_hash": "8d48be2ab3443af16fb873d4b8976523fa2aea5e55b392da75d22c92a768abe1",
-      "content_checked": "2026-12-07T14:31:24+00:00"
+      "content_checked": "2026-12-14T14:32:50+00:00"
     },
     "a9a950046dc3fce352bf5f9e173a23ace08589dee076c40a748433a479a578b6": {
       "title": "Algemene Raadscommissie dinsdag 6 oktober 2026",
@@ -97899,7 +97932,7 @@
       "kw_sig": "4f53cda18c2b|d868713bb07266c67968abe3eb1397931f2b4ff7505d9255f540b40683772eaf|Bijlage 1 - Beleidsnota Toeristisch beleid Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d868713bb07266c67968abe3eb1397931f2b4ff7505d9255f540b40683772eaf",
-      "content_checked": "2026-12-07T14:31:25+00:00"
+      "content_checked": "2026-12-14T14:32:51+00:00"
     },
     "791b0ae8f440dba31a70fe9a2042a996e122f39e36bff50c776365354a6a28b1": {
       "title": "Technische vragen Hart van Hoorn",
@@ -97934,7 +97967,7 @@
       "kw_sig": "4f53cda18c2b|112df39ac8f883268c9a5f3082abc44fa1c7e5d2fdcba976ac01da72691b15f5|Technische vragen Hart van Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "112df39ac8f883268c9a5f3082abc44fa1c7e5d2fdcba976ac01da72691b15f5",
-      "content_checked": "2026-12-07T14:31:26+00:00"
+      "content_checked": "2026-12-14T14:32:52+00:00"
     },
     "306f218999e01582384e876e26f6153f02ae59291b864f6b9652d29001b80220": {
       "title": "Technische vragen EenHoorn",
@@ -97969,7 +98002,7 @@
       "kw_sig": "4f53cda18c2b|f6ed709204fcc296e15f8b45eeda12071fabaea6cb6becf48590d82feca12f30|Technische vragen EenHoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f6ed709204fcc296e15f8b45eeda12071fabaea6cb6becf48590d82feca12f30",
-      "content_checked": "2026-12-07T14:31:26+00:00"
+      "content_checked": "2026-12-14T14:32:55+00:00"
     },
     "6ddef135f4f9c1bf10567a7d074113afbdf642c357af680ffb1832b3bd9bd8a1": {
       "title": "Technische vragen SP",
@@ -98004,7 +98037,7 @@
       "kw_sig": "4f53cda18c2b|0b5206d48f9f2d58204fa288a28f95bfce89118fd36bcf34abf2957bccb54a20|Technische vragen SP|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0b5206d48f9f2d58204fa288a28f95bfce89118fd36bcf34abf2957bccb54a20",
-      "content_checked": "2026-12-07T14:31:27+00:00"
+      "content_checked": "2026-12-14T14:32:56+00:00"
     },
     "54661d53ab5f818b484822d2ec61d6aa3ab8cd12f37e123e9731a00c2f47f623": {
       "title": "Technische vragen Partij voor de Dieren",
@@ -98039,7 +98072,7 @@
       "kw_sig": "4f53cda18c2b|b08fbb163daca933e22b5ab6c88aca495905e89f8adf2e704c97b0b14d75b63b|Technische vragen Partij voor de Dieren|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "b08fbb163daca933e22b5ab6c88aca495905e89f8adf2e704c97b0b14d75b63b",
-      "content_checked": "2026-12-07T14:31:27+00:00"
+      "content_checked": "2026-12-14T14:32:57+00:00"
     },
     "360125dba5ff15f4ab9f3dc6d6a404fc94b21798ae13bf197a41bf721dbf76e3": {
       "title": "Beantwoording technische vragen Partij voor de Dieren",
@@ -98074,7 +98107,7 @@
       "kw_sig": "4f53cda18c2b|26e8de735facf535d1101e8e68d2f7b97312ea9d1323ddbd19b7b0205abf64b1|Beantwoording technische vragen Partij voor de Dieren|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "26e8de735facf535d1101e8e68d2f7b97312ea9d1323ddbd19b7b0205abf64b1",
-      "content_checked": "2026-12-07T14:31:34+00:00"
+      "content_checked": "2026-12-14T14:32:58+00:00"
     },
     "e2b34b3f0fd8643c3e38099a1c55cca8e3b2d9364e0c17b7dee424bf7d1929f3": {
       "title": "Beantwoording technische vragen SP",
@@ -98109,7 +98142,7 @@
       "kw_sig": "4f53cda18c2b|3c177463f1cbba4d92af0eea9bcdb59568afaf9c064adcec98d73b86e8022b35|Beantwoording technische vragen SP|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3c177463f1cbba4d92af0eea9bcdb59568afaf9c064adcec98d73b86e8022b35",
-      "content_checked": "2026-12-07T14:31:34+00:00"
+      "content_checked": "2026-12-14T14:32:58+00:00"
     },
     "a75dce4d4a2ec4c0d92ba8a252dc1fd8d974812af259afb6a2bb691dabc090c9": {
       "title": "Beantwoording technische vragen EénHoorn",
@@ -98144,7 +98177,7 @@
       "kw_sig": "4f53cda18c2b|6f7b009bbecacfff8dde1ff0d31c7d9a02bfa494dde1f7d8c0dc824baab96031|Beantwoording technische vragen EénHoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6f7b009bbecacfff8dde1ff0d31c7d9a02bfa494dde1f7d8c0dc824baab96031",
-      "content_checked": "2026-12-07T14:31:35+00:00"
+      "content_checked": "2026-12-14T14:32:59+00:00"
     },
     "8833fece580c134f0b7506010b6f71b20ffe4d22533c0b70cdd163866823edf7": {
       "title": "Beantwoording technische vragen Hart van Hoorn",
@@ -98179,7 +98212,7 @@
       "kw_sig": "4f53cda18c2b|1e866ee63efb9e761f6159fcf3e63567ad437378373fbef66ff430292b7b791e|Beantwoording technische vragen Hart van Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "1e866ee63efb9e761f6159fcf3e63567ad437378373fbef66ff430292b7b791e",
-      "content_checked": "2026-12-07T14:31:36+00:00"
+      "content_checked": "2026-12-14T14:33:00+00:00"
     },
     "f0bd7ceda595eeb7a0e47c1c99642373dd559dfdc9bc8c53e495aa6ee0ae9b63": {
       "title": "Verslag reacties op conceptversie Toeristisch beleid Hoorn",
@@ -98214,7 +98247,7 @@
       "kw_sig": "4f53cda18c2b|624ca301b2a4b1b35ff87cb5b47387a156c8c79fd401b6e6b60cec28a855b955|Verslag reacties op conceptversie Toeristisch beleid Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 5.1 Beleidsnota Toeristisch beleid Hoorn (Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "624ca301b2a4b1b35ff87cb5b47387a156c8c79fd401b6e6b60cec28a855b955",
-      "content_checked": "2026-12-07T14:31:36+00:00"
+      "content_checked": "2026-12-14T14:33:01+00:00"
     },
     "0447a97e962db434b21c9672592872196908e77f741cec770f51618161a6d586": {
       "title": "Beantwoording toezegging 1464 1465 en 1466",
@@ -98549,7 +98582,7 @@
       "kw_sig": "4f53cda18c2b|d783218a02557abd4eab62dce33153f3b5d80081af8c106312d4c495b67bad49|Raadsvoorstel instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d783218a02557abd4eab62dce33153f3b5d80081af8c106312d4c495b67bad49",
-      "content_checked": "2026-12-07T14:31:37+00:00"
+      "content_checked": "2026-12-14T14:33:01+00:00"
     },
     "9be7377ad8912bf8990f9f7612f38a6d82c1f8ca77b90962b7681b7ae90d14d6": {
       "title": "Raadsbesluit instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031",
@@ -98584,7 +98617,7 @@
       "kw_sig": "4f53cda18c2b|96f17e0f977c3e53f6f38bc000a366c5cf734c436ba4e23d89735e4eafffa1b2|Raadsbesluit instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "96f17e0f977c3e53f6f38bc000a366c5cf734c436ba4e23d89735e4eafffa1b2",
-      "content_checked": "2026-12-07T14:31:37+00:00"
+      "content_checked": "2026-12-14T14:33:02+00:00"
     },
     "2c17bb68e3d124c4511272be6ed68f40394a746923d6123961b6cdd290381e18": {
       "title": "Commissieadvies - Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031",
@@ -98649,7 +98682,7 @@
       "kw_sig": "4f53cda18c2b|cc85d80a86a8f542677b8391983aa03838f60ce206df0151d4cbd22795d6a6a7|Bijlage 1 - Verordening BIZ Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cc85d80a86a8f542677b8391983aa03838f60ce206df0151d4cbd22795d6a6a7",
-      "content_checked": "2026-12-07T14:31:38+00:00"
+      "content_checked": "2026-12-14T14:33:02+00:00"
     },
     "7db25dea3daf27e0599d86bd5a3ecc0f641688eb4768d259cfb72d5de5660a08": {
       "title": "Bijlage 2 Concept verordening BIZ Hoorn aangepast versie 2",
@@ -98684,7 +98717,7 @@
       "kw_sig": "4f53cda18c2b|8867908903d7bd4505ec5859679b9cb08f0671ae713eb43d8a9e035bfd8aaf57|Bijlage 2 Concept verordening BIZ Hoorn aangepast versie 2|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "8867908903d7bd4505ec5859679b9cb08f0671ae713eb43d8a9e035bfd8aaf57",
-      "content_checked": "2026-12-07T14:31:38+00:00"
+      "content_checked": "2026-12-14T14:33:03+00:00"
     },
     "9b7f7b6006a5d3d2a5a33b63c0215256974a9004f425aa818f05548b379f46b9": {
       "title": "Vragen en beantwoording artikel 36 vragen Sociaal Hoorn/Team Tonnaer",
@@ -98719,7 +98752,7 @@
       "kw_sig": "4f53cda18c2b|6b039b04064e7d3e3f1f2e3b93a63d904e2b92507ee02747349341ad45cb8788|Vragen en beantwoording artikel 36 vragen Sociaal Hoorn/Team Tonnaer|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "6b039b04064e7d3e3f1f2e3b93a63d904e2b92507ee02747349341ad45cb8788",
-      "content_checked": "2026-12-07T14:31:40+00:00"
+      "content_checked": "2026-12-14T14:33:07+00:00"
     },
     "730435f2e8233b4dbc7425b9d33f52d6e391b77307cb582d9cedfcc44ef802dd": {
       "title": "Technische vragen Hart van Hoorn",
@@ -98754,7 +98787,7 @@
       "kw_sig": "4f53cda18c2b|40c98536e85c4ee9e3e14b69d42bbcb6ac059e188fba901ac286c05adf0cee82|Technische vragen Hart van Hoorn|Algemene Raadscommissie donderdag 1 oktober 2026 · agendapunt 6.1 Instellen Bedrijveninvesteringszone (BIZ) Vastgoed Binnenstad Hoorn 2027-2031(Portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "40c98536e85c4ee9e3e14b69d42bbcb6ac059e188fba901ac286c05adf0cee82",
-      "content_checked": "2026-12-07T14:31:40+00:00"
+      "content_checked": "2026-12-14T14:33:09+00:00"
     },
     "ab524bd77708de2d80ae0d495ea4bb5371cec750db4d5f13fdf96f528c5b1557": {
       "title": "Beantwoording technische vragen Hart van Hoorn",
@@ -113864,14 +113897,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "ok": true,
         "count": 164,
         "new": 0,
         "note": "Laatste 30 dagen: 164 van 164 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-14T14:15:47+00:00",
+        "checked": "2026-12-14T14:31:10+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -113879,29 +113912,29 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-15 t/m 2027-01-28 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-14T14:16:03+00:00",
+        "checked": "2026-12-14T14:31:35+00:00",
         "ok": true,
         "count": 491,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1055, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-14T14:16:04+00:00",
+        "checked": "2026-12-14T14:31:36+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-14T14:16:04+00:00",
-        "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "checked": "2026-12-14T14:31:36+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-14T13:31:36+00:00",
+        "checked": "2026-12-14T14:31:40+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -113909,25 +113942,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-14T14:16:04+00:00",
+        "checked": "2026-12-14T14:31:40+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-14T14:16:30+00:00",
+        "checked": "2026-12-14T14:33:19+00:00",
         "ok": false,
-        "count": 17,
+        "count": 36,
         "errors": 1,
-        "note": "17 documenten gecontroleerd (13 pdf), 1236 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "36 documenten gecontroleerd (24 pdf), 1237 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-14T14:16:30+00:00",
+        "checked": "2026-12-14T14:33:19+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-14T14:16:30+00:00",
+        "checked": "2026-12-14T14:33:19+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -113944,7 +113977,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -113981,7 +114014,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -113998,7 +114031,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -114012,7 +114045,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -114028,7 +114061,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -114120,7 +114153,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -114141,7 +114174,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -114161,7 +114194,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-14T14:15:29+00:00",
+        "checked": "2026-12-14T14:30:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -114277,7 +114310,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-14T14:01:05+00:00"
+      "hoorn": "2026-12-14T14:30:52+00:00"
     },
     "reports": {
       "hoorn": {
@@ -114541,10 +114574,10 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-14T14:31:22+00:00"
+      "pause_until": "2026-12-14T16:31:36+00:00"
     },
     "elders": {
-      "woo": "2026-12-14T13:31:33+00:00"
+      "woo": "2026-12-14T14:31:36+00:00"
     },
     "termijn_v1": true,
     "keywords": {
