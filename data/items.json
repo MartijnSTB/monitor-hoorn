@@ -4615,7 +4615,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0d3907d3-a962-482d-9487-99b7aa26323a"
         }
       ],
-      "content_checked": "2026-12-15T12:31:13+00:00",
+      "content_checked": "2026-12-15T18:45:55+00:00",
       "kw_sig": "4f53cda18c2b|57dc0dc1cb92666b50e4c235aa2ae9ef0acc122a5ffd89d812c99fe7652622da|Amendement C - HL, VVD, CDA, HOOP, PRO - Vervolgproces locatieonderzoek huisvesting bijzondere doelgroepen|Amendementen · Aangenomen",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -4649,7 +4649,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c3c853c2-e34c-4ae6-8961-0d90ac0438ba"
         }
       ],
-      "content_checked": "2026-12-15T12:31:16+00:00",
+      "content_checked": "2026-12-15T18:45:56+00:00",
       "kw_sig": "4f53cda18c2b|746600d5062b8f391d73b08e31ca299420dec278266747a635138edac83151be|Amendement B - HC, EH - Locatie onderzoek huisvesting bijzondere doelgroepen|Amendementen · Verworpen",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -4683,7 +4683,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f157bcc3-e371-448c-ac7c-4ddf69ba7976"
         }
       ],
-      "content_checked": "2026-12-15T12:31:18+00:00",
+      "content_checked": "2026-12-15T18:45:58+00:00",
       "kw_sig": "4f53cda18c2b|96a87942f49dc0b8722bf198b893f849b21fca2752d33e27efc0df33022f9af9|Amendement A - HVH - Regionale opvang en herverdeling taakstelling|Amendementen · Verworpen",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -97879,7 +97879,7 @@
       "kw_sig": "4f53cda18c2b|723cbf31909a736a0a70d0f1f489294b134b3d0a53f2bebfc16112120e46d3fc|Bijlage Tariefberekening Parkeerbelasting 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "723cbf31909a736a0a70d0f1f489294b134b3d0a53f2bebfc16112120e46d3fc",
-      "content_checked": "2026-12-14T18:33:46+00:00"
+      "content_checked": "2026-12-15T18:45:52+00:00"
     },
     "d6394262ea83c6d7fd77afcf72895e7dfed8ca6fc3cc0e315b27b95f57738830": {
       "title": "Bijlage Tariefberekening Precariobelasting 2027",
@@ -97914,7 +97914,7 @@
       "kw_sig": "4f53cda18c2b|cea4d8ca0efca74adea51e490c400585d4f8a32b6b319c88711bae339476e2cc|Bijlage Tariefberekening Precariobelasting 2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cea4d8ca0efca74adea51e490c400585d4f8a32b6b319c88711bae339476e2cc",
-      "content_checked": "2026-12-14T18:33:47+00:00"
+      "content_checked": "2026-12-15T18:45:53+00:00"
     },
     "7d4dac23d3455aa4b90e5155bc85de3ac8d57fcc498b1809cfe826e0279fd72b": {
       "title": "Bijlage Tariefberekening Reclamebelasting 2027",
@@ -115045,14 +115045,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "ok": true,
         "count": 171,
         "new": 0,
         "note": "Laatste 30 dagen: 171 van 171 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-15T18:31:00+00:00",
+        "checked": "2026-12-15T18:45:42+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -115060,7 +115060,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-16 t/m 2027-01-29 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-15T18:31:10+00:00",
+        "checked": "2026-12-15T18:45:51+00:00",
         "ok": true,
         "count": 441,
         "new": 0,
@@ -115068,14 +115068,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-15T18:31:11+00:00",
+        "checked": "2026-12-15T18:45:51+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-15T18:31:11+00:00",
+        "checked": "2026-12-15T18:45:51+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -115090,25 +115090,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-15T18:31:11+00:00",
+        "checked": "2026-12-15T18:45:51+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-15T18:31:26+00:00",
+        "checked": "2026-12-15T18:45:58+00:00",
         "ok": true,
-        "count": 18,
+        "count": 5,
         "errors": 0,
-        "note": "18 documenten gecontroleerd (18 pdf), 1229 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "5 documenten gecontroleerd (2 pdf), 1229 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-15T18:31:26+00:00",
+        "checked": "2026-12-15T18:45:58+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-15T18:31:26+00:00",
+        "checked": "2026-12-15T18:45:58+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -115125,7 +115125,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -115162,7 +115162,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -115179,7 +115179,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -115193,7 +115193,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -115209,7 +115209,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -115301,7 +115301,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -115322,7 +115322,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -115342,7 +115342,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-15T18:30:41+00:00",
+        "checked": "2026-12-15T18:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
