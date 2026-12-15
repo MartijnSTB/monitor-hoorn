@@ -3,6 +3,109 @@
     "hoorn"
   ],
   "items": {
+    "636fb2daf1910ffbd161e3071bffc09a8200249ce554a9d76c79ec1bd293d578": {
+      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6c25a41b-3d4f-4e39-8a59-9f045848a909",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T12:45:49+00:00",
+      "updated": "2026-12-15T22:32:26+00:00",
+      "last_change": "2026-12-15T22:32:26+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Aangenomen · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Aangenomen",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "7b8cd1d50f115ac94ba13c329232b94d44b23e5273fac6817674011542be5cbe",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
+      ],
+      "bijlagen": [
+        {
+          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
+        }
+      ],
+      "content_checked": "2026-12-15T22:32:26+00:00",
+      "kw_sig": "4f53cda18c2b|7b8cd1d50f115ac94ba13c329232b94d44b23e5273fac6817674011542be5cbe|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
+      "report_pass": "2026-12-15T00:01:53+00:00",
+      "changes": [
+        {
+          "at": "2026-12-15T22:32:26+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 51 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "ntraal",
+            "oorn EENHOORN Forum voor Ce Democratie",
+            "Motie — Geef sportverenigingen een stem"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "d3632dac42f6504ce251798fac04b5bafe5b5fcaa343d843459ef43a18aae0bb": {
+      "title": "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/676f35e9-2b91-400a-b3d7-b0781d3137ed",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-11T12:45:49+00:00",
+      "updated": "2026-12-15T22:32:18+00:00",
+      "last_change": "2026-12-15T22:32:18+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Ingetrokken · afgedaan",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-15",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "motie_status": "Ingetrokken",
+      "afgedaan": true,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "06bc7a66dd0327304c4021d652e5e2eddc3e8d33b2b4c2b8d76381981c34e834",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd"
+      ],
+      "bijlagen": [
+        {
+          "t": "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e5791d42-4819-44d4-89c9-4a9dbe4e55e2"
+        }
+      ],
+      "content_checked": "2026-12-15T22:32:18+00:00",
+      "kw_sig": "4f53cda18c2b|06bc7a66dd0327304c4021d652e5e2eddc3e8d33b2b4c2b8d76381981c34e834|INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd|Moties · Ingetrokken · afgedaan",
+      "report_pass": "2026-12-15T00:01:53+00:00",
+      "changes": [
+        {
+          "at": "2026-12-15T22:32:18+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 43 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "O Forum voor",
+            "Democratie",
+            "Motie Woonlastengarantie warmtenet Kersenboogerd"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "8f37e33e74882aef154a970a3fcd80d6ae55fe1475348614214f8e2bd11f40b2": {
       "title": "Artikel 36 vragen verkeersveiligheid en bereikbaarheid Patio, Prieel, Pergola, Geulweg en Amstelweg",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/4656d865-d121-4a89-9a7d-3197aa790684",
@@ -2220,7 +2323,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/53d7788c-9750-41f2-9bf5-f8680f62ca2a"
         }
       ],
-      "content_checked": "2026-12-15T16:31:15+00:00",
+      "content_checked": "2026-12-15T22:32:13+00:00",
       "kw_sig": "4f53cda18c2b|8b5b415c5b2f7ecb2c3bd7ffe90ae725855df6a198458a002a5b21c3e4a27f6b|8.2.B - Amendement HL, D66, HvH, VVD, CDA, HOOP!, HC, EH - Marktgelden 2027|Amendementen · Aangenomen",
       "report_pass": "2026-12-15T00:01:53+00:00",
       "changes": [
@@ -5681,43 +5784,8 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1c9b0992-804f-421b-a09e-4beb1f2641bc"
         }
       ],
-      "content_checked": "2026-12-15T16:31:17+00:00",
+      "content_checked": "2026-12-15T22:32:16+00:00",
       "kw_sig": "4f53cda18c2b|6ae287a376cff2cbdb59a2b05b7968641c21ba7d8008c7d70e0f79a85fa4fdb0|Motie PvdD, SP, PRO - Gezond doen gezond eten|Moties · Aangenomen · nog open",
-      "report_pass": "2026-12-15T00:01:53+00:00"
-    },
-    "d3632dac42f6504ce251798fac04b5bafe5b5fcaa343d843459ef43a18aae0bb": {
-      "title": "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/676f35e9-2b91-400a-b3d7-b0781d3137ed",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-11T12:45:49+00:00",
-      "updated": "2026-12-11T12:45:49+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Ingetrokken · afgedaan",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-15",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "motie_status": "Ingetrokken",
-      "afgedaan": true,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "959e315c3723099c57dfea50b3d6ad3d916d0bb615813923541fc90e72d2c325",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd"
-      ],
-      "bijlagen": [
-        {
-          "t": "INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e5791d42-4819-44d4-89c9-4a9dbe4e55e2"
-        }
-      ],
-      "content_checked": "2026-12-15T16:31:19+00:00",
-      "kw_sig": "4f53cda18c2b|959e315c3723099c57dfea50b3d6ad3d916d0bb615813923541fc90e72d2c325|INGETROKKEN - Wilde motie FvD - Woonlastengarantie Warmtenet Kersenboogerd|Moties · Ingetrokken · afgedaan",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
     "95968bdaa8f52f097c6e09a1d814a00eb6285206d9fbc2588a84b4443832630d": {
@@ -5752,7 +5820,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7a9756dd-1c83-4efb-b1fd-883db1d58f2e"
         }
       ],
-      "content_checked": "2026-12-15T16:31:21+00:00",
+      "content_checked": "2026-12-15T22:32:20+00:00",
       "kw_sig": "4f53cda18c2b|19ef2ff8e14b87d8be0db6d7580e4e6b96bfec4e89dd5a4b891a0a37eca0da6a|INGETROKKEN - Wilde motie PRO, EH, HC, SP - Warmtetarieven|Moties · Ingetrokken · afgedaan",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -5788,7 +5856,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4e0226c0-9fe8-4cd9-b159-048821b0b1e8"
         }
       ],
-      "content_checked": "2026-12-15T16:31:25+00:00",
+      "content_checked": "2026-12-15T22:32:22+00:00",
       "kw_sig": "4f53cda18c2b|0d56909db87a55a5027787fd183bd5e1da9dc593d8452288bb4a0905de224450|Wilde motie HvH, HC - Plusbewoners|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -5824,44 +5892,8 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/78566c0b-ec2b-4eb3-9337-da99db35bdcd"
         }
       ],
-      "content_checked": "2026-12-15T16:31:36+00:00",
+      "content_checked": "2026-12-15T22:32:24+00:00",
       "kw_sig": "4f53cda18c2b|7c606f971ad1e033f63c8c4e64d1102c1cf7fd9187406f5095676b451aab29a7|8.4.4 - INGETROKKEN - Motie D66, Hoorn Centraal, EH - Kansrijke innovatieclusters|Moties · Ingetrokken · afgedaan",
-      "report_pass": "2026-12-15T00:01:53+00:00"
-    },
-    "636fb2daf1910ffbd161e3071bffc09a8200249ce554a9d76c79ec1bd293d578": {
-      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6c25a41b-3d4f-4e39-8a59-9f045848a909",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-11T12:45:49+00:00",
-      "updated": "2026-12-11T12:45:49+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Aangenomen · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-15",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Aangenomen",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "393949cd4be5d9637a99a1b380f4f6377caa47e3484fac17b12b33be67955aad",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
-      ],
-      "bijlagen": [
-        {
-          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
-        }
-      ],
-      "content_checked": "2026-12-15T16:31:37+00:00",
-      "kw_sig": "4f53cda18c2b|393949cd4be5d9637a99a1b380f4f6377caa47e3484fac17b12b33be67955aad|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
     "ce0a210ee44be66c82e5a35ff4649de446eb00267cd3e6dbe605fdec3e5d660c": {
@@ -5896,7 +5928,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/82cb854e-65a6-4b03-aacf-2584f7a3fadb"
         }
       ],
-      "content_checked": "2026-12-15T16:31:43+00:00",
+      "content_checked": "2026-12-15T22:32:38+00:00",
       "kw_sig": "4f53cda18c2b|9c7a605b79bc7241cf36f9e6c5e208eaeb6b0085012611becd7f2dfec0ee079c|8.2.2 - INGETROKKEN - Motie EH, HC - Toeristenbelasting|Moties · Ingetrokken · afgedaan",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -5966,7 +5998,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7756b92a-d0ed-4b85-bc88-baae3485a9f1"
         }
       ],
-      "content_checked": "2026-12-15T16:16:21+00:00",
+      "content_checked": "2026-12-15T22:32:10+00:00",
       "kw_sig": "4f53cda18c2b|a28a5519d533d0b70f21ab32c873a2b8aa76e76ce8524d4683ec0ad555e20e61|8.4.D - Amendement PvdD - Ontwikkelperspectief voor natuur en milieu|Amendementen · Verworpen",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -25132,7 +25164,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "c5b898b1e067e36fc92dbce970c97d6c364c902de4debf650129bf54fe14012f",
-      "content_checked": "2026-12-15T16:16:08+00:00",
+      "content_checked": "2026-12-15T22:31:47+00:00",
       "kw_sig": "4f53cda18c2b|c5b898b1e067e36fc92dbce970c97d6c364c902de4debf650129bf54fe14012f|Brief inwoner - Geen bezwaar inwoner|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "29637302be3ec8a52bfbd100444a6e7654a07c0c0f875de8aab4a8796cd08b08": {
@@ -30880,7 +30912,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/787d3d0c-5676-4597-b417-fdce6ca14442"
         }
       ],
-      "content_checked": "2026-12-14T22:31:35+00:00",
+      "content_checked": "2026-12-15T22:31:47+00:00",
       "kw_sig": "4f53cda18c2b|1d3c697a8bbc6213445c2253f3b41b056939db3998fca55f0281bbdf3fdac48f|Raadsbrief resultaten onderzoek naar mogelijk niet-ontplofte bom uit de Tweede Wereldoorlog aan de Drieboomlaan|Brieven College",
       "report_pass": "2026-12-15T00:01:53+00:00"
     },
@@ -103682,7 +103714,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "565aa7ff43da08b1d86dcf8f921883eecc77631fc06b65da7dd0e7d80cbf7cf6",
-      "content_checked": "2026-12-15T16:16:16+00:00",
+      "content_checked": "2026-12-15T22:31:53+00:00",
       "kw_sig": "4f53cda18c2b|565aa7ff43da08b1d86dcf8f921883eecc77631fc06b65da7dd0e7d80cbf7cf6|Bijlage 1 - Onderzoek ruimte voor bijzondere doelgroepen|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "6516d3d7154e748c7c09c8897a568de7d784e10637cbbf55a9001a854a2ac86c": {
@@ -103717,7 +103749,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7a2cfbc7d9afb5c227d0b63140f45531effa08f45bab004d37c59b737e9ad9da",
-      "content_checked": "2026-12-15T16:16:17+00:00",
+      "content_checked": "2026-12-15T22:31:54+00:00",
       "kw_sig": "4f53cda18c2b|7a2cfbc7d9afb5c227d0b63140f45531effa08f45bab004d37c59b737e9ad9da|Bijlage 2 - Begrotingswijziging uitkomsten locatieonderzoek huisvesting bijzondere doelgroepen|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "3a0111f21b5cbab2d8b21a44f0fa99c29920809c01ca8fed57b66926b0a45527": {
@@ -103752,8 +103784,9 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "51c5f87e281ace481a4675b6cc20b78d689ac2a4d75c9cd045e89bf5dcda9bc4",
-      "content_checked": "2026-12-15T16:16:17+00:00",
-      "kw_sig": "4f53cda18c2b|51c5f87e281ace481a4675b6cc20b78d689ac2a4d75c9cd045e89bf5dcda9bc4|Technische vragen FvD|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
+      "content_checked": "2026-12-15T22:31:55+00:00",
+      "kw_sig": "4f53cda18c2b|51c5f87e281ace481a4675b6cc20b78d689ac2a4d75c9cd045e89bf5dcda9bc4|Technische vragen FvD|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
+      "content_error": "429 Client Error: Too Many Requests for url: https://hoorn.bestuurlijkeinformatie.nl/Document/View/00d3c4e9-c7be-413d-88"
     },
     "e36bcdb8faa509c9469fc67551acc67b35de78fdfd7a4b9e98f09dd99c398195": {
       "title": "Technische vragen 2e set FvD",
@@ -103787,7 +103820,7 @@
       "excerpt": "Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "5bd4ce247ff9b6ca2c28f3b917bb0d92b622cdd637e24784475525ef277ceee8",
-      "content_checked": "2026-12-15T16:16:18+00:00",
+      "content_checked": "2026-12-15T22:32:03+00:00",
       "kw_sig": "4f53cda18c2b|5bd4ce247ff9b6ca2c28f3b917bb0d92b622cdd637e24784475525ef277ceee8|Technische vragen 2e set FvD|Algemene Raadscommissie dinsdag 1 december 2026 · agendapunt 5.1 Locatieonderzoek huisvesting bijzondere doelgroepen (portefeuillehoude Heijne) · ook in 1 andere vergadering(en)"
     },
     "4220245d5c7faf77d59a7db2af416d573262a3130f79ae73fe4484f626b5d165": {
@@ -115135,14 +115168,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "ok": true,
         "count": 171,
         "new": 0,
         "note": "Laatste 30 dagen: 171 van 171 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-15T22:15:36+00:00",
+        "checked": "2026-12-15T22:31:18+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -115150,7 +115183,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-16 t/m 2027-01-29 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-15T22:16:07+00:00",
+        "checked": "2026-12-15T22:31:43+00:00",
         "ok": true,
         "count": 441,
         "new": 0,
@@ -115158,14 +115191,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3028, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-15T22:16:07+00:00",
+        "checked": "2026-12-15T22:31:44+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-15T22:16:07+00:00",
+        "checked": "2026-12-15T22:31:44+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -115180,25 +115213,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-15T22:16:07+00:00",
+        "checked": "2026-12-15T22:31:44+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-15T22:16:13+00:00",
-        "ok": true,
-        "count": 4,
-        "errors": 0,
-        "note": "4 documenten gecontroleerd (1 pdf), 1229 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-15T22:32:38+00:00",
+        "ok": false,
+        "count": 14,
+        "errors": 1,
+        "note": "14 documenten gecontroleerd (4 pdf), 1229 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-15T22:16:13+00:00",
+        "checked": "2026-12-15T22:32:38+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-15T22:16:13+00:00",
+        "checked": "2026-12-15T22:32:38+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -115215,7 +115248,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -115252,7 +115285,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -115269,7 +115302,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -115283,7 +115316,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -115299,7 +115332,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -115391,7 +115424,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -115412,7 +115445,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -115432,7 +115465,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-15T22:15:22+00:00",
+        "checked": "2026-12-15T22:30:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -115548,7 +115581,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-15T22:00:39+00:00"
+      "hoorn": "2026-12-15T22:30:42+00:00"
     },
     "reports": {
       "hoorn": {
