@@ -3,6 +3,86 @@
     "hoorn"
   ],
   "items": {
+    "47504055aece45dfd4200da269d40fc3395ae4a4d7b05b654e5ab1c4db66fe67": {
+      "title": "Pop-up jongerenhubs",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c911b35e-ab28-4e56-9ffd-6feb3485c79d",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:17+00:00",
+      "updated": "2026-12-16T16:02:01+00:00",
+      "last_change": "2026-12-16T16:02:01+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Aangenomen · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-16",
+      "report_pass": "2026-12-16T00:00:57+00:00",
+      "doc_date": "2026-11-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "Niek Heijne",
+      "motie_status": "Aangenomen",
+      "afgedaan": false,
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|cc942eb7f27e9fc1248526962b5fdcf1ede398c245f50fe12a4cc9ac39dd9cd5|Pop-up jongerenhubs|Moties · Aangenomen · nog open",
+      "missing_count": 0,
+      "text_hash": "cc942eb7f27e9fc1248526962b5fdcf1ede398c245f50fe12a4cc9ac39dd9cd5",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie 20 - HL, D66, HC, EH - Pop-up jongerenhubs"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie 20 - HL, D66, HC, EH - Pop-up jongerenhubs",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/468ed51a-f660-46d6-ba9a-1bb1a20045de"
+        }
+      ],
+      "content_checked": "2026-12-16T16:02:01+00:00",
+      "changes": [
+        {
+          "at": "2026-12-16T16:02:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Maatschappelijke ontwikkeling"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "4f96aac783e35db6d475fc9fb29d5cb1bf3ccb32bee9a9870fb658081c07a1f6": {
+      "title": "Raadsbrief Stand van zaken vervangende huisvesting Jeugdgezondheidszorg Kersenboogerd",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/cba14aec-7dbe-410d-ab55-d8699f333069",
+      "source": "Collegebesluiten",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-16T16:01:29+00:00",
+      "updated": "2026-12-16T16:01:29+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Brieven College",
+      "kind": "raadsbrief",
+      "rapport": "Brieven College",
+      "last_seen": "2026-12-16",
+      "doc_date": "2026-12-16",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "af00b3ed296e457a1414b72a4af408b91ceba6f3ee1110b5129576796afbd695",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief Stand van zaken vervangende huisvesting JGZ Kersenboogerd"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief Stand van zaken vervangende huisvesting JGZ Kersenboogerd",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/97053d15-9374-482d-a538-55f9fdd3de61"
+        }
+      ],
+      "content_checked": "2026-12-16T16:01:43+00:00",
+      "kw_sig": "4f53cda18c2b|af00b3ed296e457a1414b72a4af408b91ceba6f3ee1110b5129576796afbd695|Raadsbrief Stand van zaken vervangende huisvesting Jeugdgezondheidszorg Kersenboogerd|Brieven College"
+    },
     "27853edaacbfada3ca5c6af9c8e6b15f153ba9ac4d095d6ba777cbdde6c7d3f6": {
       "title": "'Bello' stoomt de kerst tegemoet in Hoorn",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE41bE4zdkxJOTBFNG1SV0JfUDhhWHBkNE05TlRNTmZBOTlLM0p3NVhwWnB5WUktR1RBUXJ0T1ZqekJBbUVQTlVFYnRpdHYzLW42ZGQ4WFl3ZEkybjFKRHpBRlp4eVU0LUxjaFRKbURjMVlwX09ZeUh0aU15NWZuZFk?oc=5",
@@ -4742,10 +4822,9 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4dc979f0-f198-467c-a78b-08ed7060cddb"
         }
       ],
-      "content_checked": "2026-12-16T09:47:41+00:00",
+      "content_checked": "2026-12-16T16:02:32+00:00",
       "kw_sig": "4f53cda18c2b|a1de53aab6c060b734d2e53a62e6d063004df338b7f4f7a3d46a21544fc9bd2c|Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk set IV|Artikel 36 vragen",
-      "report_pass": "2026-12-16T00:00:57+00:00",
-      "content_error": "HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', port=443): Read timed out. (read timeout=30)"
+      "report_pass": "2026-12-16T00:00:57+00:00"
     },
     "c2b4c0313578a8ca58203958d65486cf3167911e150cc226ea31127fc6958a3b": {
       "title": "Verkeersveiligheid en ontsluiting Missieterrein",
@@ -11273,7 +11352,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/3bc4efb1-3e47-4bd0-a3aa-58a7fa5cb68f"
         }
       ],
-      "content_checked": "2026-12-15T15:46:15+00:00",
+      "content_checked": "2026-12-16T16:01:51+00:00",
       "kw_sig": "4f53cda18c2b|e1753c6b06c8832fc5af4698d086131795ea1f6ba46472e0f3773a24f72a4088|Overige vragen halfjaarrapportage jeugdzorg|Overige vragen raad",
       "report_pass": "2026-12-16T00:00:57+00:00"
     },
@@ -82256,7 +82335,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/038bfebd-aeb6-4f5a-a4cb-05259b172712"
         }
       ],
-      "content_checked": "2026-12-15T15:46:17+00:00"
+      "content_checked": "2026-12-16T16:01:53+00:00"
     },
     "66aaadb9abba61c253210ac9fbfdd7e6cab397654f2432192bd7a70c4aea4e84": {
       "title": "Denk vooruit stop met fossiel",
@@ -82292,7 +82371,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/15560987-4b45-47b9-8369-605709b62c68"
         }
       ],
-      "content_checked": "2026-12-15T15:46:18+00:00"
+      "content_checked": "2026-12-16T16:01:56+00:00"
     },
     "d26a9c3746ff5303a241d82d3993848b01f3e8b675be61d3043f1d57ba853513": {
       "title": "Sluiting volière en hertenkamp",
@@ -82328,43 +82407,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9813f91f-5d7d-40d3-a1d0-10002980cee5"
         }
       ],
-      "content_checked": "2026-12-15T15:46:20+00:00"
-    },
-    "47504055aece45dfd4200da269d40fc3395ae4a4d7b05b654e5ab1c4db66fe67": {
-      "title": "Pop-up jongerenhubs",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/c911b35e-ab28-4e56-9ffd-6feb3485c79d",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:17+00:00",
-      "updated": "2026-11-25T10:36:17+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Aangenomen · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-16",
-      "report_pass": "2026-12-16T00:00:57+00:00",
-      "doc_date": "2026-11-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "Niek Heijne",
-      "motie_status": "Aangenomen",
-      "afgedaan": false,
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|652f6b5ce43cf46405fcd650451881dfe5ae6e853cee0bc7c25c005cc297e949|Pop-up jongerenhubs|Moties · Aangenomen · nog open",
-      "missing_count": 0,
-      "text_hash": "652f6b5ce43cf46405fcd650451881dfe5ae6e853cee0bc7c25c005cc297e949",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie 20 - HL, D66, HC, EH - Pop-up jongerenhubs"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie 20 - HL, D66, HC, EH - Pop-up jongerenhubs",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/468ed51a-f660-46d6-ba9a-1bb1a20045de"
-        }
-      ],
-      "content_checked": "2026-12-15T15:46:29+00:00"
+      "content_checked": "2026-12-16T16:01:59+00:00"
     },
     "d7a0348f9d4242003d40921fce1bf2c1ab5f1e2382731f9ac4f23e09cd89c115": {
       "title": "Tegels eruit, groen erin - het stadhuis geeft het goede voorbeeld",
@@ -82399,7 +82442,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8c292eaa-0d7f-499c-9fde-0d112f8b0f97"
         }
       ],
-      "content_checked": "2026-12-15T15:46:31+00:00"
+      "content_checked": "2026-12-16T16:02:03+00:00"
     },
     "dfbc6743755a9d2a8aaef80f021fd218c7fe06a4eb2709278003b8d5dbb98ea0": {
       "title": "Veilige speelplekken behouden",
@@ -82435,7 +82478,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/73aa5c0b-3744-4a72-803e-cf771a2eb425"
         }
       ],
-      "content_checked": "2026-12-15T15:46:33+00:00"
+      "content_checked": "2026-12-16T16:02:06+00:00"
     },
     "15280f2f278e72021d9be9f97003aa6bdde3ba571d7d9bbeb0cc30e40ddaebca": {
       "title": "Behoud jeugdgezondheidszorg in de Kersenboogerd",
@@ -82471,7 +82514,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cdaf070c-c01e-4f35-84d6-e13becacd7f6"
         }
       ],
-      "content_checked": "2026-12-15T15:46:35+00:00"
+      "content_checked": "2026-12-16T16:02:16+00:00"
     },
     "fd9c7434ed9a66c18a3fdcfc38cecdcf89f3fa9beedac52e276866079bff0df1": {
       "title": "Eerst het gesprek, ruimte voor herstel",
@@ -82507,7 +82550,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/21de0f8a-62df-4bdd-b76c-ae1e9cebb516"
         }
       ],
-      "content_checked": "2026-12-15T15:46:36+00:00"
+      "content_checked": "2026-12-16T16:02:20+00:00"
     },
     "cc4bbb3939193e0fea25780ce2134d364fb55c956301254814d7f919866daf08": {
       "title": "Eerst parkeerplaatsen beschikbaar, dan bestaande opheffen",
@@ -82543,7 +82586,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7a5b6bee-d491-44aa-9eea-fdd9af5eba70"
         }
       ],
-      "content_checked": "2026-12-15T15:46:38+00:00"
+      "content_checked": "2026-12-16T16:02:22+00:00"
     },
     "34f228335023f78f36bf933ef91499b7850b3f2b4c1e8eb62b931005c15d3790": {
       "title": "Ontvlechten WFM",
@@ -82579,7 +82622,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/442ecc48-fbfe-4786-adbf-0dc9772c7c03"
         }
       ],
-      "content_checked": "2026-12-15T16:01:28+00:00"
+      "content_checked": "2026-12-16T16:02:24+00:00"
     },
     "36f63f7ce3f1bdc776dcf55087039f98019cfe25eefcd814526881fd4596e6cf": {
       "title": "Woningbouw uitvoeringskracht",
@@ -82615,7 +82658,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c5d45b8b-7219-4c25-a96f-ccf84ba5c91b"
         }
       ],
-      "content_checked": "2026-12-15T16:01:31+00:00"
+      "content_checked": "2026-12-16T16:02:27+00:00"
     },
     "12a263470ca2a45b9ce57e7d6353173725dbb738e6bb9aee25f812853806e310": {
       "title": "Evenredige en transparante sportfinanciering in Hoorn",
@@ -82651,7 +82694,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e891bd5e-8716-4c01-8284-b0d19943426e"
         }
       ],
-      "content_checked": "2026-12-15T16:01:34+00:00"
+      "content_checked": "2026-12-16T16:02:29+00:00"
     },
     "6ec8e8cfb4d2134388bffc0dfd45fcfe101dd5f803418521900e489547bc92ff": {
       "title": "Een begrijpelijke begroting voor inwoners",
@@ -82687,7 +82730,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9517b22c-fb52-46d1-b5f4-532b7c7525d4"
         }
       ],
-      "content_checked": "2026-12-15T16:01:39+00:00"
+      "content_checked": "2026-12-16T16:02:31+00:00"
     },
     "722ce38cb7867899ff5e25a01641b316cfb961a7b4c30a21d184f4c2ad3bf6e7": {
       "title": "Doelgerichte groei",
@@ -116834,14 +116877,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "ok": true,
         "count": 173,
         "new": 0,
         "note": "Laatste 30 dagen: 173 van 173 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-16T15:45:44+00:00",
+        "checked": "2026-12-16T16:01:26+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -116849,26 +116892,24 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-17 t/m 2027-01-30 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-16T15:45:56+00:00",
+        "checked": "2026-12-16T16:01:40+00:00",
         "ok": true,
         "count": 491,
-        "new": 0,
+        "new": 1,
         "error": null,
-        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3036, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3037, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-16T15:45:57+00:00",
+        "checked": "2026-12-16T16:01:40+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-16T15:46:00+00:00",
-        "ok": true,
-        "count": 72,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2026-12-16T16:01:41+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       }
     },
     "algemeen": {
@@ -116881,25 +116922,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-16T15:46:00+00:00",
+        "checked": "2026-12-16T16:01:41+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-16T15:46:00+00:00",
+        "checked": "2026-12-16T16:02:32+00:00",
         "ok": true,
-        "count": 0,
+        "count": 16,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1255 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "16 documenten gecontroleerd (0 pdf), 1256 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-16T15:46:00+00:00",
+        "checked": "2026-12-16T16:02:32+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-16T15:46:00+00:00",
+        "checked": "2026-12-16T16:02:32+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -116916,7 +116957,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -116953,7 +116994,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -116970,7 +117011,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -116984,7 +117025,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -117000,7 +117041,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -117092,7 +117133,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -117113,7 +117154,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -117133,7 +117174,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-16T15:45:29+00:00",
+        "checked": "2026-12-16T16:00:49+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -117249,7 +117290,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-16T15:30:42+00:00"
+      "hoorn": "2026-12-16T16:00:54+00:00"
     },
     "reports": {
       "hoorn": {
@@ -117513,7 +117554,7 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-16T14:31:15+00:00"
+      "pause_until": "2026-12-16T18:01:40+00:00"
     },
     "elders": {
       "woo": "2026-12-16T15:31:41+00:00"
