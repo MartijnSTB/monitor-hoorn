@@ -3,6 +3,98 @@
     "hoorn"
   ],
   "items": {
+    "1239d3b3d190303b37590b760f08a543649cdcf8fef082a29cd23ab9259ff2d6": {
+      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1099f22f-1d5f-4bc9-8a53-5113a9b9786b",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-16T13:15:54+00:00",
+      "updated": "2026-12-17T07:32:31+00:00",
+      "last_change": "2026-12-17T07:32:31+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Moties · Aangenomen · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Aangenomen",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "17d474afc363a75f782f7ac7c11d5aa458541f6b0ea96884a1a5fc8a448e49c3",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
+      ],
+      "bijlagen": [
+        {
+          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
+        }
+      ],
+      "content_checked": "2026-12-17T07:32:31+00:00",
+      "kw_sig": "4f53cda18c2b|17d474afc363a75f782f7ac7c11d5aa458541f6b0ea96884a1a5fc8a448e49c3|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
+      "report_pass": "2026-12-17T00:01:01+00:00",
+      "changes": [
+        {
+          "at": "2026-12-17T07:32:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 51 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "ntraal",
+            "oorn EENHOORN Forum voor Ce Democratie",
+            "Motie — Geef sportverenigingen een stem"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "5826042654fd4951285cf22b09c774daaf775ba11d3c034c651c6598a60b84cc": {
+      "title": "‘Ik weet nooit wat de dag gaat brengen’ - Jelmer Kloostra (39) is frontofficemedewerker bij de gemeente Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmVfbmtZV3VadjFIWm51LVEyTXliY1hzQWlQdnJsVzZFRWtobEc2MlFlX2JFZE9sSi1OdklQdEhFQTJGMzlMMXl0dnR1WVQwa3dkZmJRSVFROXc0SGFsRUNlMWdXY3FRN2VTYWtPTWJLVjdNSVVRcG1VbG5NbTNOWWFiOFZRYXZfYi13SXRoTDQ0Y1RQZVl3RGlRdWZVMHROTVd5OWRrQ3RwR2ppcXR6NElYUi0xdldKTVMySVQ4T0QwSjZsNjVTZHV0Y1ZUMEl6RW5ELWpRMmtKUUU?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T07:32:25+00:00",
+      "updated": "2026-12-17T07:32:25+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T08:17+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||‘Ik weet nooit wat de dag gaat brengen’ - Jelmer Kloostra (39) is frontofficemedewerker bij de gemeente Hoorn|"
+    },
+    "dbb2190d9eb71898ca0bfe0866d3d216aa122f6eea603ab9544a5883d06d5dd4": {
+      "title": "De krant van deze week staat online",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYklILU5NRWxxbllGNlVEZ2xJT1hqRjM2ZWJPUm8tSHV1eXVsWUpjY0lsb3lwS0pMcXd6ZUU5cGFFckhrd1RYTjdPTTdCbE1YenVaM3BKQlFwdVh6dHpmTjVUbWp5eFBlYUlBNS1hM1M4YldFT3o2YkxJNGZCeDdIb1l4YnNQV25CaUE?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T07:32:25+00:00",
+      "updated": "2026-12-17T07:32:25+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "tekst",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T08:21+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||De krant van deze week staat online|"
+    },
     "50e574ab1b6b31a48c56c4c8ea39649eef7b3abae0345d1a77bd543683244cb0": {
       "title": "Artikel 36 vragen inzake huisvesting slachtoffers huiselijk geweld",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/d8ed2e30-60da-4e93-8814-c48215e03e6e",
@@ -2018,42 +2110,6 @@
       "kw_sig": "4f53cda18c2b|1e753f218093513700b301aaaa03da6a29834944c28db467f26046f231ae9be0|Overige vragen voormalige bloemenkiosk Pakhuisstraat|Overige vragen raad",
       "report_pass": "2026-12-17T00:01:01+00:00"
     },
-    "1239d3b3d190303b37590b760f08a543649cdcf8fef082a29cd23ab9259ff2d6": {
-      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1099f22f-1d5f-4bc9-8a53-5113a9b9786b",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-16T13:15:54+00:00",
-      "updated": "2026-12-16T13:15:54+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Moties · Aangenomen · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-17",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Aangenomen",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "96512b540247bb4bc230007397d63a3377df81d4fc55530f9a9bfb82bece4ca4",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
-      ],
-      "bijlagen": [
-        {
-          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
-        }
-      ],
-      "content_checked": "2026-12-17T01:31:17+00:00",
-      "kw_sig": "4f53cda18c2b|96512b540247bb4bc230007397d63a3377df81d4fc55530f9a9bfb82bece4ca4|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
-      "report_pass": "2026-12-17T00:01:01+00:00"
-    },
     "5f585909d2638b28808a16543326571aade2a569c35e1a7d52e28195035a5111": {
       "title": "Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/457549a8-f0b6-4fe7-bcd1-c427a3c6c32e",
@@ -2086,7 +2142,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6bc65a9d-dca4-4d0b-9f2f-f03b55d677c6"
         }
       ],
-      "content_checked": "2026-12-17T01:31:18+00:00",
+      "content_checked": "2026-12-17T07:32:33+00:00",
       "kw_sig": "4f53cda18c2b|a52f653a185ae70fb2522f02fc29fe32d11b18798cc1f4d96b8690019e420e85|Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-17T00:01:01+00:00"
     },
@@ -116610,40 +116666,40 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "ok": true,
         "count": 159,
         "new": 0,
         "note": "Laatste 30 dagen: 159 van 159 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T07:17:30+00:00",
+        "checked": "2026-12-17T07:31:45+00:00",
         "ok": false,
-        "count": 5,
+        "count": 8,
         "new": 0,
-        "error": "Gemeenteraad 2026-11-10: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', ; Gemeenteraad 2026-11-03: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', ; Gemeenteraad 2026-10-20: 429 Client Error: Too Many Requests for url: https:",
-        "note": "5 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-18 t/m 2027-01-31 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
+        "error": "Algemene Raadscommissie 2026: 429 Client Error: Too Many Requests for url: https://hoorn.b",
+        "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-18 t/m 2027-01-31 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-17T07:18:59+00:00",
-        "ok": false,
-        "count": 441,
+        "checked": "2026-12-17T07:32:24+00:00",
+        "ok": true,
+        "count": 491,
         "new": 0,
-        "error": "Besluitenlijst B&W: 429 Client Error: Too Many Requests for url: https://hoorn.b",
-        "note": "Overzichten van het raadsportaal (totaal in het portaal: Brieven College 3037, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "error": null,
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 621, Brieven College 3037, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-17T07:19:00+00:00",
+        "checked": "2026-12-17T07:32:24+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-17T07:19:02+00:00",
+        "checked": "2026-12-17T07:32:27+00:00",
         "ok": true,
-        "count": 69,
-        "new": 0,
+        "count": 71,
+        "new": 2,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
@@ -116657,25 +116713,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-17T07:19:02+00:00",
+        "checked": "2026-12-17T07:32:27+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-17T07:19:17+00:00",
+        "checked": "2026-12-17T07:32:33+00:00",
         "ok": true,
-        "count": 4,
+        "count": 2,
         "errors": 0,
-        "note": "4 documenten gecontroleerd (3 pdf), 1243 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (0 pdf), 1243 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-17T07:19:17+00:00",
+        "checked": "2026-12-17T07:32:33+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-17T07:19:18+00:00",
+        "checked": "2026-12-17T07:32:33+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -116692,7 +116748,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -116729,7 +116785,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -116746,7 +116802,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -116760,7 +116816,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -116776,7 +116832,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -116868,7 +116924,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -116889,7 +116945,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -116909,7 +116965,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-17T07:15:20+00:00",
+        "checked": "2026-12-17T07:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -117025,7 +117081,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-17T07:00:40+00:00"
+      "hoorn": "2026-12-17T07:30:34+00:00"
     },
     "reports": {
       "hoorn": {
