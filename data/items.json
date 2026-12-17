@@ -3,6 +3,279 @@
     "hoorn"
   ],
   "items": {
+    "1239d3b3d190303b37590b760f08a543649cdcf8fef082a29cd23ab9259ff2d6": {
+      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1099f22f-1d5f-4bc9-8a53-5113a9b9786b",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-16T13:15:54+00:00",
+      "updated": "2026-12-17T13:33:15+00:00",
+      "last_change": "2026-12-17T13:33:15+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Moties · Aangenomen · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "motie_status": "Aangenomen",
+      "afgedaan": false,
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "96512b540247bb4bc230007397d63a3377df81d4fc55530f9a9bfb82bece4ca4",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
+      ],
+      "bijlagen": [
+        {
+          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
+        }
+      ],
+      "content_checked": "2026-12-17T13:33:15+00:00",
+      "kw_sig": "4f53cda18c2b|96512b540247bb4bc230007397d63a3377df81d4fc55530f9a9bfb82bece4ca4|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
+      "report_pass": "2026-12-17T00:01:01+00:00",
+      "changes": [
+        {
+          "at": "2026-12-17T07:32:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 51 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "ntraal",
+            "oorn EENHOORN Forum voor Ce Democratie",
+            "Motie — Geef sportverenigingen een stem"
+          ]
+        },
+        {
+          "at": "2026-12-17T13:33:15+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "51 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "ntraal",
+            "oorn EENHOORN Forum voor Ce Democratie",
+            "Motie — Geef sportverenigingen een stem"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "8e47a7c62be1a762a36cebd14f82cca4b501b7cad6429e4c311ec4cd4b1d23c3": {
+      "title": "Brandweer onderzoekt mogelijke gaslekkage in woningen aan Glazenwagen in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMmtFNUVuWnJndDJQb0VZLWw2VUFlcW43R3JmMmRiVDRfQkFUOXhCZTBtQ3VOTEhFaEJobURKTjAzdU13VTc3MWtScThVQmVQbEtCOERVNndyczQ1NC15NVk4Q29sdTYzcVVSRVp2N1c2M055aVdGa2hUcEt1MjRxdURXdlNSVWdZWENlTENFTThTSUlxeUx4enlqNndveEk0dHUtYVlYcGZaQUQxOEl0am9QRF9LUG5iZkhtZTRJOE9uVGVKdnc?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T13:12+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brandweer onderzoekt mogelijke gaslekkage in woningen aan Glazenwagen in Hoorn|"
+    },
+    "e444b883e27673815651d7c71f7a17a0507763e4826e64df5e64e559e7558437": {
+      "title": "Mogelijke gaslekkage bij appartementencomplex in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQThhMWM0aWlBUTRYRDJDeXlYTkx3NnJvNkt2Q3g2aFN3S1o0djZ5TERya3VsSlA3elBKcnFUeUFBNjB3QVY5aTFLdGo0bjJxeGFQcWdsWnVoT3N5OXBjQkF1YjVBQmtGeHo1cVVkZFQ3elFZa2gwQzJyNmpGWWdEaWxKZ2JWMXMtdzlDU19iZkZOX1J4VHJMRTVScEduWGdsQXlNWHVuOFhvQTVHdzZGaXVIMG9UaFFIdXVVNlAyZEJEUUlF?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T13:02+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Mogelijke gaslekkage bij appartementencomplex in Hoorn|"
+    },
+    "044e6f21e986c5b92e283f96e047d96c63ad12c3e887690bd211d5c582832dcf": {
+      "title": "Gemeente Hoorn en Koninklijke Visio werken samen aan toegankelijke openbare ruimte",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkxiNWJGNVhzVlZjcHRsWGRIS1RhakFWdDhqYnhfbkptQ3hTdWpRSGJjM2FMb0RLRDk0bGROZG9PZjN6bWoxT2pJcWFOanhqYUVzaG9Kb0xHS1c5SjFlV3J2WERKWEM3aXlLcVd1eGptR1JQdTRaRFZrRWN3X0JDS002Zi1OY2o5WnJ0dUU0QVF6WXh5c1EtZFRLNmllNUU5RVhhY3RxQ3hJTWlJbEpuUkhhN3JSLUlfVXBMeEN6WExYR3hBLWc2dk1n?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "www.rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T14:08+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeente Hoorn en Koninklijke Visio werken samen aan toegankelijke openbare ruimte|"
+    },
+    "986261188ccbfaa8e78c6bef43d23f0e6a5f46dab0e6ac410638d2980cf4b13c": {
+      "title": "Gaslekkage op Glazenwagen in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUm52T0k5N2VnQzJGMjIyN0xnWlJwVGl5b0FzTW9RV05xT1oxMF9qdlpEd254azNlMC1qbEtNdnFVLU9uQWNwUkZrUjhLSThwakdxQzUyc2w1LW8tMUduWTgxLWRQX1ZFNW5DUkJxblN4WnlBSlhMSDFYYzFKdnBtajlvcDB2bE82NzY1ekFVVG4wVE14YlNfYlJjbFl2SDVKWXBoRkFac0dfSDNNS1YxTUU4cmZEeUU?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Alarmeringen.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T11:58+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gaslekkage op Glazenwagen in Hoorn|"
+    },
+    "8b777f63602af4696b74754404cf3d66f657292069361142d4c1103ff852649f": {
+      "title": "Gaslekkage op Glazenwagen in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRmotYmlUaTdtVmtyQUZMZFQ0Y1lRMlFzWkhVNnBUS1dzbmFOTU1MUTBLbUVWdDNoSFJEM1ctczlFQm9taGg3VGlqSXFZNXh1Ym14YXplV3hUd2hQekdxY2lDLVN5OUFaeUlYNkxYMnhiWlp4c2dpWGlQaVY5SEZWU21mZVFYQQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "AD.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T11:58+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gaslekkage op Glazenwagen in Hoorn|"
+    },
+    "902f6737ca7b348cb2cfe5679f2f49e15af091bb881b7590218412a3762ff816": {
+      "title": "UITagenda: Musea op 21 december 2026 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JaFlUSzlIQ05feFdZa0xOeE8temgyWUZlTG1zajFIc0tjT3lEaE1IaW1aLWVCWHY4Q2JhMVJZMzZrQmsxcWZNeGpaYW9LZldtT29fbUE0UkdXYmJ6a29xQ3UzTkFadkwtMGE0dzZR?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T06:31+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Musea op 21 december 2026 in Hoorn|"
+    },
+    "6b0053f44e8248d19dbaafd8fc1c5743908a3857feaee81b2b883acd69e72f07": {
+      "title": "Brand op Container Sporthal Vredehof in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1JFa29BX21IZGhMdW1qSmFsUzVJdmVTeTB2bnFKdC1pSHhwOWt2UElFY3Q0NXRRTTdhM0VXVWR5emZkdGpNcl9iS3RLMEVKQUtHdnU5STBka1dlUHUwc3JyTW1yXzlFUWg3bnRzdEhjUkpKQkpIdVBvS2M2ODdkck9VbGYzS216c25ZTWhPc0Q?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T07:27+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand op Container Sporthal Vredehof in Hoorn|"
+    },
+    "271767b8351f345d4560f299cc324bc0b55a91f0a299a0d09ab09acc7571b401": {
+      "title": "Brand in bouwcontainer naast sporthal, Vredehofstraat in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkRENGF2bml1MTZwTHRqTVprTEFVV3JrR2NJOFcwN01NZi1XY3pCVlJCTC1DSGQwU2ZUSmVmTWRnUGpzcEQ1ZnZMOTdoSS1oNGlZZXAweEZUWVg1N1hTT2dFLXo2cmpvYWtreHF0aG15T2hQNU5wVTRVdmFoTlVYdWJxaXp0ODZKWHlUV0h1aWI4SGdUTmRBSnRMcF9WMWNmbWJRMko3MldnaEJkX3VRbTJObGpsdw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:32:57+00:00",
+      "updated": "2026-12-17T13:32:57+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Hardnieuws",
+      "media_match": "kop",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-12-17",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-17T07:25+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Brand in bouwcontainer naast sporthal, Vredehofstraat in Hoorn|"
+    },
+    "5f0f61477618d82b7452aa556ac7c1c6558fca6a5e711a692e240a28bd9b875b": {
+      "title": "Artikel 37 inlichtingen over de BIZ",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/86566706-3f33-4570-8ada-ea434be823d5",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T13:31:35+00:00",
+      "updated": "2026-12-17T13:31:35+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Toezeggingen",
+      "kind": "overzichtsitem",
+      "rapport": "Toezeggingen",
+      "last_seen": "2026-12-17",
+      "doc_date": "2026-10-20",
+      "doc_date_label": "datum",
+      "portefeuillehouder": "René Assendelft",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "9984bfc53978768cc10ef19c08c5049e3d4a519c7a4c7a957354238a487391b6",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Beantwoording technische vragen BIZ",
+        "Beantwoording technische vragen BIZ",
+        "Def Meerjarenplan BIZ Vastgoed",
+        "Procesverloop BIZ Vastgoed Binnenstad Hoorn"
+      ],
+      "bijlagen": [
+        {
+          "t": "Beantwoording technische vragen BIZ",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f230e46e-3fcf-432f-afb4-16849a9ff9d6"
+        },
+        {
+          "t": "Beantwoording technische vragen BIZ",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6f069cf0-d30c-4e77-bd5d-6689a3b7054e"
+        },
+        {
+          "t": "Def Meerjarenplan BIZ Vastgoed",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/81bf09aa-61d5-4c7b-a0a5-cfb6c4b9df89"
+        },
+        {
+          "t": "Procesverloop BIZ Vastgoed Binnenstad Hoorn",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d09dde5f-8644-4a15-b1e1-7bb79e3fb2c4"
+        }
+      ],
+      "content_checked": "2026-12-17T13:33:07+00:00",
+      "kw_sig": "4f53cda18c2b|9984bfc53978768cc10ef19c08c5049e3d4a519c7a4c7a957354238a487391b6|Artikel 37 inlichtingen over de BIZ|Toezeggingen"
+    },
     "da1c4ac5207e9a843e950bde6a99a08351b96d6323640fae2653282c05226b3c": {
       "title": "Artikel 36 vragen - Gemiste zienswijze bij Guldenhof",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/4022e544-501f-4997-bab2-3794913f800d",
@@ -1941,58 +2214,6 @@
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Intermaris overweegt sloop 32 arbeiderswoningen. Bewoners klagen over bouwkundige gebreken en vocht- en schimmelproblemen|"
     },
-    "1239d3b3d190303b37590b760f08a543649cdcf8fef082a29cd23ab9259ff2d6": {
-      "title": "8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1099f22f-1d5f-4bc9-8a53-5113a9b9786b",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-16T13:15:54+00:00",
-      "updated": "2026-12-17T07:32:31+00:00",
-      "last_change": "2026-12-17T07:32:31+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Moties · Aangenomen · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-17",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "datum",
-      "portefeuillehouder": "René Assendelft",
-      "motie_status": "Aangenomen",
-      "afgedaan": false,
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "17d474afc363a75f782f7ac7c11d5aa458541f6b0ea96884a1a5fc8a448e49c3",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen"
-      ],
-      "bijlagen": [
-        {
-          "t": "8.3.3 - Motie HC, EH, FvD, VVD, SHTT - Sportverenigingen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/36902616-2e2e-4b2e-9280-a79718d916c5"
-        }
-      ],
-      "content_checked": "2026-12-17T07:32:31+00:00",
-      "kw_sig": "4f53cda18c2b|17d474afc363a75f782f7ac7c11d5aa458541f6b0ea96884a1a5fc8a448e49c3|8.3.3 - Motie HC, EH, FvD, VVD, SH/TT - Sportverenigingen|Moties · Aangenomen · nog open",
-      "report_pass": "2026-12-17T00:01:01+00:00",
-      "changes": [
-        {
-          "at": "2026-12-17T07:32:31+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 51 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "ntraal",
-            "oorn EENHOORN Forum voor Ce Democratie",
-            "Motie — Geef sportverenigingen een stem"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "5826042654fd4951285cf22b09c774daaf775ba11d3c034c651c6598a60b84cc": {
       "title": "‘Ik weet nooit wat de dag gaat brengen’ - Jelmer Kloostra (39) is frontofficemedewerker bij de gemeente Hoorn",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUmVfbmtZV3VadjFIWm51LVEyTXliY1hzQWlQdnJsVzZFRWtobEc2MlFlX2JFZE9sSi1OdklQdEhFQTJGMzlMMXl0dnR1WVQwa3dkZmJRSVFROXc0SGFsRUNlMWdXY3FRN2VTYWtPTWJLVjdNSVVRcG1VbG5NbTNOWWFiOFZRYXZfYi13SXRoTDQ0Y1RQZVl3RGlRdWZVMHROTVd5OWRrQ3RwR2ppcXR6NElYUi0xdldKTVMySVQ4T0QwSjZsNjVTZHV0Y1ZUMEl6RW5ELWpRMmtKUUU?oc=5",
@@ -2004,7 +2225,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "kop",
       "last_seen": "2026-12-17",
       "doc_date": "2026-12-17",
@@ -2024,7 +2245,7 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "tekst",
       "last_seen": "2026-12-17",
       "doc_date": "2026-12-17",
@@ -3061,9 +3282,9 @@
       "media_bron": "Rodi.nl",
       "media_match": "kop",
       "last_seen": "2026-12-17",
-      "doc_date": "2026-12-16",
+      "doc_date": "2026-12-17",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-16T14:07+01:00",
+      "published_at": "2026-12-17T08:26+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Boksen als middel, een betere toekomst als doel: jongeren sluiten Hoorn Connect af met certificaat|"
     },
@@ -3708,7 +3929,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6bc65a9d-dca4-4d0b-9f2f-f03b55d677c6"
         }
       ],
-      "content_checked": "2026-12-17T07:32:33+00:00",
+      "content_checked": "2026-12-17T13:33:16+00:00",
       "kw_sig": "4f53cda18c2b|a52f653a185ae70fb2522f02fc29fe32d11b18798cc1f4d96b8690019e420e85|Motie SP, HL, D66, PRO - Sociale verbinding en zeggenschap in vervolgproces na aanwijzing locaties|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-17T00:01:01+00:00"
     },
@@ -8520,7 +8741,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "e87b620997e532fe0c207d828862ec45ae4f0d820e41aae262c58b9336349ad5",
-      "content_checked": "2026-12-17T07:19:13+00:00",
+      "content_checked": "2026-12-17T13:33:09+00:00",
       "kw_sig": "4f53cda18c2b|e87b620997e532fe0c207d828862ec45ae4f0d820e41aae262c58b9336349ad5|Verordening Leges 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "123e1cd41e885bd76c2c492b2058c905d0c06768321c1841391ea5eaec4ceedd": {
@@ -8550,7 +8771,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Verordening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027.pdf\"; filename*=UTF-8''Verordening%20Leges%20Fysieke%20Leefomgeving%20en%20Omgevingsvergunning%202027.pdf|f54b0c545f914b836c87268804962a412839c19ebfd5c1c6c2457d23e70ae2d3",
-      "content_checked": "2026-12-17T07:19:15+00:00",
+      "content_checked": "2026-12-17T13:33:10+00:00",
       "kw_sig": "4f53cda18c2b||Verordening Leges Fysieke Leefomgeving en Omgevingsvergunning 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "2202a001a6482e9385db27845c46e1bbec7a77d5dadbe48bd37d586ae976c795": {
@@ -8580,7 +8801,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "39d0b36194f6b88991e217fbb6c42b65d6e6c81740cfa8cc453efb79ec890785",
-      "content_checked": "2026-12-17T07:19:16+00:00",
+      "content_checked": "2026-12-17T13:33:11+00:00",
       "kw_sig": "4f53cda18c2b|39d0b36194f6b88991e217fbb6c42b65d6e6c81740cfa8cc453efb79ec890785|Verordening Parkeerbelastingen 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "bac889c962e3c16bcd0a8f5943b3249173423ceae8a5124a9fbc4477f8fea521": {
@@ -8610,7 +8831,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "598f6354a5fb582f66d9f040e0f1ac0c29d3092f02fe833397774f53246a13f1",
-      "content_checked": "2026-12-17T07:19:17+00:00",
+      "content_checked": "2026-12-17T13:33:13+00:00",
       "kw_sig": "4f53cda18c2b|598f6354a5fb582f66d9f040e0f1ac0c29d3092f02fe833397774f53246a13f1|Kostenbesluit naheffingsaanslag Parkeerbelasting 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "cd3152da9dfe4b34ddc1c443185a1b8e5a2a31c241c597ef05db51a162aefd31": {
@@ -118060,14 +118281,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "ok": true,
         "count": 183,
         "new": 0,
         "note": "Laatste 30 dagen: 183 van 183 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-17T13:15:50+00:00",
+        "checked": "2026-12-17T13:31:32+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -118075,29 +118296,31 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-18 t/m 2027-01-31 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-17T13:16:31+00:00",
-        "ok": true,
-        "count": 491,
-        "new": 0,
-        "error": null,
-        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3037, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "checked": "2026-12-17T13:32:56+00:00",
+        "ok": false,
+        "count": 441,
+        "new": 1,
+        "error": "Overige vragen raad: 503 Server Error: Service Unavailable for url: https://hoorn",
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3037, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-17T13:16:32+00:00",
+        "checked": "2026-12-17T13:32:56+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-17T13:16:32+00:00",
+        "checked": "2026-12-17T13:32:59+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 78,
+        "new": 8,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-17T12:31:56+00:00",
+        "checked": "2026-12-17T13:33:02+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -118105,25 +118328,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-17T13:16:32+00:00",
+        "checked": "2026-12-17T13:33:02+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-17T13:17:02+00:00",
+        "checked": "2026-12-17T13:33:16+00:00",
         "ok": true,
         "count": 7,
         "errors": 0,
-        "note": "7 documenten gecontroleerd (0 pdf), 1250 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "7 documenten gecontroleerd (3 pdf), 1251 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-17T13:17:02+00:00",
+        "checked": "2026-12-17T13:33:16+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-17T13:17:02+00:00",
+        "checked": "2026-12-17T13:33:16+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -118140,7 +118363,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -118177,7 +118400,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -118194,7 +118417,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -118208,7 +118431,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -118224,7 +118447,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -118316,7 +118539,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -118337,7 +118560,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -118357,7 +118580,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-17T13:15:29+00:00",
+        "checked": "2026-12-17T13:30:42+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -118473,7 +118696,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-17T13:01:11+00:00"
+      "hoorn": "2026-12-17T13:30:45+00:00"
     },
     "reports": {
       "hoorn": {
@@ -118740,7 +118963,7 @@
       "pause_until": "2026-12-17T13:31:32+00:00"
     },
     "elders": {
-      "woo": "2026-12-17T12:31:52+00:00"
+      "woo": "2026-12-17T13:32:59+00:00"
     },
     "termijn_v1": true,
     "keywords": {
