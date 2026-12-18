@@ -3,6 +3,58 @@
     "hoorn"
   ],
   "items": {
+    "1e4f165b5fefcb55b1da796e16e72a4fa20f02819c1704ad5ad3cb2ed3b1d155": {
+      "title": "Warmteplan Streektuinen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5520f2f2-30ec-49ad-b04c-3841a3b5ce22",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-17T11:46:29+00:00",
+      "updated": "2026-12-18T11:47:49+00:00",
+      "last_change": "2026-12-18T11:47:49+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Belangrijke documenten",
+      "kind": "overzichtsitem",
+      "rapport": "Belangrijke documenten",
+      "last_seen": "2026-12-18",
+      "doc_date": "2026-11-19",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "acdc9b963817b29481e8b1e349dc303aba3dbeb9170855be197acb6e8bcd4723",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Definitief Warmteplan Streektuinen",
+        "Definitief Warmteplan Streektuinen_update"
+      ],
+      "bijlagen": [
+        {
+          "t": "Definitief Warmteplan Streektuinen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2ee9e76d-6c42-4c60-acd7-7f215fa7860a"
+        },
+        {
+          "t": "Definitief Warmteplan Streektuinen_update",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f861df60-95b3-4e8c-9af8-8231102b3d49"
+        }
+      ],
+      "content_checked": "2026-12-18T11:47:49+00:00",
+      "kw_sig": "4f53cda18c2b|acdc9b963817b29481e8b1e349dc303aba3dbeb9170855be197acb6e8bcd4723|Warmteplan Streektuinen|Belangrijke documenten",
+      "report_pass": "2026-12-18T00:02:01+00:00",
+      "changes": [
+        {
+          "at": "2026-12-18T11:47:49+00:00",
+          "type": "Bijlage toegevoegd",
+          "summary": "nieuwe bijlage: Definitief Warmteplan Streektuinen_update; 2 zin(nen) toegevoegd of aangepast, 2 verwijderd of vervangen",
+          "added": [
+            "Warmteplan De Streektuinen (Hoorn-Noord)",
+            "Begrippenlijst beknopt .....................................................................................................................................5",
+            "Inleiding ...........................................................................................................................................................6"
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Bijlage toegevoegd"
+    },
     "5160976259dfd3cfdc0128936308017fe2b74b1bbd4869c9af13213060e64d59": {
       "title": "Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk set IV",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6e4b6e58-7a71-4789-81bd-dc429d734fe2",
@@ -2654,44 +2706,6 @@
       "kw_sig": "4f53cda18c2b|afeb6693e07663ccd59785d9b5ea69ff52b444b111264f6c77b671a2de35b779|Artikel 36 vragen drugsdealen en gevoelens van onveiligheid parkeerplaats Pelmolenpad|Artikel 36 vragen",
       "report_pass": "2026-12-18T00:02:01+00:00"
     },
-    "1e4f165b5fefcb55b1da796e16e72a4fa20f02819c1704ad5ad3cb2ed3b1d155": {
-      "title": "Warmteplan Streektuinen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/5520f2f2-30ec-49ad-b04c-3841a3b5ce22",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-17T11:46:29+00:00",
-      "updated": "2026-12-17T11:46:29+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Belangrijke documenten",
-      "kind": "overzichtsitem",
-      "rapport": "Belangrijke documenten",
-      "last_seen": "2026-12-18",
-      "doc_date": "2026-11-19",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "938bcb6deae8d9cdcc490a0c6b63ea19ff4318833c7505caf2d8b639990523a2",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Definitief Warmteplan Streektuinen",
-        "261124_Definitief Warmteplan Streektuinen_update261217"
-      ],
-      "bijlagen": [
-        {
-          "t": "Definitief Warmteplan Streektuinen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2ee9e76d-6c42-4c60-acd7-7f215fa7860a"
-        },
-        {
-          "t": "261124_Definitief Warmteplan Streektuinen_update261217",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0b461810-1574-4163-9eab-ed9dd19164f1"
-        }
-      ],
-      "content_checked": "2026-12-17T11:46:45+00:00",
-      "kw_sig": "4f53cda18c2b|938bcb6deae8d9cdcc490a0c6b63ea19ff4318833c7505caf2d8b639990523a2|Warmteplan Streektuinen|Belangrijke documenten",
-      "report_pass": "2026-12-18T00:02:01+00:00"
-    },
     "7eee58adb848ada629a2dad2a66031124f51f7a76d8952592137f6673ff8fa4e": {
       "title": "Stroomstoring op Wever in Hoorn aan de gang",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTS1BTlhST1FkOHExN1pmMGFLekVIMi1kbGNuazhKa1FzZENYejNJLWwyS0Uxb2VqUGE5MHczeDNfZjRzRGtwZjFiQnI5ZGpXN1YwTjBmYlNaRUpCeE1fbkZaRVgzNmJOMllrek9BX21ldmVrNjd6dUdRaFRHSi1hWmRSSmQ?oc=5",
@@ -2861,7 +2875,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/41f592c2-07be-41b2-a9ca-f03567f26e94"
         }
       ],
-      "content_checked": "2026-12-18T05:32:29+00:00",
+      "content_checked": "2026-12-18T11:47:52+00:00",
       "kw_sig": "4f53cda18c2b|eb084df8eb329bae54ac26ce864e41f2b4feb3d9373ec6b3fd953d9b9aa4a75e|Besluitenlijst 8 december 2026|Besluitenlijst B&W",
       "report_pass": "2026-12-18T00:02:01+00:00"
     },
@@ -119379,14 +119393,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "ok": true,
         "count": 189,
         "new": 0,
         "note": "Laatste 30 dagen: 189 van 189 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-18T11:31:15+00:00",
+        "checked": "2026-12-18T11:46:49+00:00",
         "ok": true,
         "count": 8,
         "new": 0,
@@ -119394,7 +119408,7 @@
         "note": "8 van 8 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-19 t/m 2027-02-01 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-18T11:31:46+00:00",
+        "checked": "2026-12-18T11:47:27+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -119402,14 +119416,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3040, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1056, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-18T11:31:47+00:00",
+        "checked": "2026-12-18T11:47:28+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-18T11:31:47+00:00",
+        "checked": "2026-12-18T11:47:28+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -119424,25 +119438,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-18T11:31:47+00:00",
+        "checked": "2026-12-18T11:47:28+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-18T11:32:11+00:00",
+        "checked": "2026-12-18T11:47:52+00:00",
         "ok": true,
-        "count": 11,
+        "count": 2,
         "errors": 0,
-        "note": "11 documenten gecontroleerd (11 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-18T11:32:11+00:00",
+        "checked": "2026-12-18T11:47:52+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-18T11:32:11+00:00",
+        "checked": "2026-12-18T11:47:52+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -119459,7 +119473,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -119496,7 +119510,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -119513,7 +119527,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -119527,7 +119541,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -119543,7 +119557,7 @@
         ]
       },
       "2e674e07-8100-4b2e-89de-13928875c84c": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-10-20",
@@ -119635,7 +119649,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -119656,7 +119670,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -119676,7 +119690,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-18T11:30:35+00:00",
+        "checked": "2026-12-18T11:45:43+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
