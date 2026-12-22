@@ -3,6 +3,26 @@
     "hoorn"
   ],
   "items": {
+    "a6d4c56236721aedc619a2effae59a5c82c1930f141e89df25e7e5af985771f7": {
+      "title": "UITagenda: Rondvaarten op 26 december 2026 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVRkttMnFmSTZsRklDNk1YUy1RaUYtdnhzMmluX3hZSHZ2N0o3NkVFT1A2YktBaXlhQ2p2aUZ3TFJWcVozbGVoRHBiWVdaQXdfMzVHNEtwTHNLVW9MWUpkMXlLTjBMaE5UbjF2MTd2V2FNZ3h6dHc?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-22T02:45:50+00:00",
+      "updated": "2026-12-22T02:45:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-22",
+      "doc_date": "2026-12-22",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-22T01:36+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Rondvaarten op 26 december 2026 in Hoorn|"
+    },
     "56fc56504f3fc16f386e7c01fc12eaa215c7aa526044bbdbd960085a1b3230cf": {
       "title": "UITagenda: Buitenactiviteit outdoor op 21 december 2026 in Hoorn",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82a0txT2QtOTRCZzVwSVNlTndGVThPSk90NDVoLVB6STc0OVVhVkY1WG1ITWFEVVIxRTJJOFVlTTZQeWEwcHh6am95Tm5iRFJqZTNrQ18ydUg0WVZCS0c2NklheUNJZGFqV08xYUFfRmc?oc=5",
@@ -121907,14 +121927,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "ok": true,
         "count": 175,
         "new": 0,
         "note": "Laatste 30 dagen: 175 van 175 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-22T02:30:46+00:00",
+        "checked": "2026-12-22T02:45:39+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -121922,7 +121942,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-23 t/m 2027-02-05 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-22T02:30:55+00:00",
+        "checked": "2026-12-22T02:45:49+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -121930,17 +121950,17 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3040, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-22T02:30:55+00:00",
+        "checked": "2026-12-22T02:45:50+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-22T02:30:58+00:00",
+        "checked": "2026-12-22T02:45:52+00:00",
         "ok": true,
-        "count": 62,
-        "new": 0,
+        "count": 63,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
@@ -121954,25 +121974,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-22T02:30:58+00:00",
+        "checked": "2026-12-22T02:45:52+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-22T02:31:23+00:00",
-        "ok": false,
-        "count": 21,
-        "errors": 1,
-        "note": "21 documenten gecontroleerd (19 pdf), 1251 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-22T02:45:52+00:00",
+        "ok": true,
+        "count": 0,
+        "errors": 0,
+        "note": "0 documenten gecontroleerd (0 pdf), 1251 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-22T02:31:23+00:00",
+        "checked": "2026-12-22T02:45:52+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-22T02:31:23+00:00",
+        "checked": "2026-12-22T02:45:52+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -121989,7 +122009,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -122026,7 +122046,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -122043,7 +122063,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -122057,7 +122077,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -122165,7 +122185,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -122186,7 +122206,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -122206,7 +122226,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-22T02:30:33+00:00",
+        "checked": "2026-12-22T02:45:24+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -122322,7 +122342,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-22T02:15:29+00:00"
+      "hoorn": "2026-12-22T02:45:26+00:00"
     },
     "reports": {
       "hoorn": {
