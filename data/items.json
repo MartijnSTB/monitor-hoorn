@@ -628,7 +628,7 @@
       "excerpt": "<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
       "missing_count": 0,
       "text_hash": "de6e7f960e8cebaf9bda383d6c8dcd7dbfe37bfe7c039b2673826107caadc4f1",
-      "content_checked": "2026-12-22T20:01:50+00:00",
+      "content_checked": "2026-12-23T02:16:10+00:00",
       "kw_sig": "4f53cda18c2b|de6e7f960e8cebaf9bda383d6c8dcd7dbfe37bfe7c039b2673826107caadc4f1|Sportbedrijf Hoorn B.V. officieel opgericht|<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
       "changes": [
         {
@@ -17139,7 +17139,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies",
       "missing_count": 0,
       "text_hash": "9427a3a2d534b17c61e7a9ed540714b98ebf8443ad7f8478161b68b8fb0987c6",
-      "content_checked": "2026-12-22T20:01:49+00:00",
+      "content_checked": "2026-12-23T02:16:10+00:00",
       "kw_sig": "4f53cda18c2b|9427a3a2d534b17c61e7a9ed540714b98ebf8443ad7f8478161b68b8fb0987c6|Analyse Themasessies herijking subsidies najaar 2025_def|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies"
     },
     "890a4b87331c62a4addc4bf5a5d3e9c31738804f1b23441540639003c077db6c": {
@@ -17169,7 +17169,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies",
       "missing_count": 0,
       "text_hash": "27deddf6fd10a1db0678ebc1ef1fe25354eb3937e8d16131f726fe240cbe6684",
-      "content_checked": "2026-12-22T20:01:53+00:00",
+      "content_checked": "2026-12-23T02:16:11+00:00",
       "kw_sig": "4f53cda18c2b|27deddf6fd10a1db0678ebc1ef1fe25354eb3937e8d16131f726fe240cbe6684|Beleidsmemo- Analyse enquête bij uitnodiging themasessies - subsdiepartners|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.1 Herijking subsidies"
     },
     "6bcb3b7d432ea0628d162516b89f4b2d0f9e50e2e3a729025f030da5f9c7977d": {
@@ -30618,7 +30618,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
       "missing_count": 0,
       "text_hash": "8bc7271f1625ae276f0172dbdfa4f0bad556c66945493418d4d8e11241dbed24",
-      "content_checked": "2026-12-22T20:01:47+00:00",
+      "content_checked": "2026-12-23T02:16:09+00:00",
       "kw_sig": "4f53cda18c2b|8bc7271f1625ae276f0172dbdfa4f0bad556c66945493418d4d8e11241dbed24|Raadsbrief schriftelijke beantwoording naar aanleiding van de raadscommissie 17 november|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V."
     },
     "aafbb86889b4a9aa612ee679b93d82a5e22940ae9a7fa50b23de9390836c2f1a": {
@@ -123127,14 +123127,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "ok": true,
         "count": 184,
         "new": 0,
         "note": "Laatste 30 dagen: 184 van 184 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T02:00:51+00:00",
+        "checked": "2026-12-23T02:15:57+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -123142,7 +123142,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-24 t/m 2027-02-06 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-23T02:01:08+00:00",
+        "checked": "2026-12-23T02:16:07+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -123150,14 +123150,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-23T02:01:09+00:00",
+        "checked": "2026-12-23T02:16:08+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-23T02:01:09+00:00",
+        "checked": "2026-12-23T02:16:08+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -123172,25 +123172,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T02:01:12+00:00",
+        "checked": "2026-12-23T02:16:08+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T02:01:12+00:00",
+        "checked": "2026-12-23T02:16:11+00:00",
         "ok": true,
-        "count": 0,
+        "count": 4,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1253 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "4 documenten gecontroleerd (3 pdf), 1253 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T02:01:12+00:00",
+        "checked": "2026-12-23T02:16:11+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T02:01:13+00:00",
+        "checked": "2026-12-23T02:16:11+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -123207,7 +123207,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -123244,7 +123244,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -123261,7 +123261,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -123275,7 +123275,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -123383,7 +123383,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -123404,7 +123404,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -123424,7 +123424,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-23T02:00:38+00:00",
+        "checked": "2026-12-23T02:15:39+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -123540,7 +123540,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-23T01:45:27+00:00"
+      "hoorn": "2026-12-23T02:15:41+00:00"
     },
     "reports": {
       "hoorn": {
