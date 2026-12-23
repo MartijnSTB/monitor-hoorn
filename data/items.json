@@ -3,6 +3,62 @@
     "hoorn"
   ],
   "items": {
+    "1b7e2fb6f9195d87f8933715db2ac05915a44ab9b0325beea34c31d5f5106335": {
+      "title": "Zouthelden aan de slag",
+      "url": "https://www.hoorn.nl/nieuws/Zouthelden-aan-de-slag.html?utm_campaign=RSSfeed",
+      "source": "Nieuws",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-23T09:30:58+00:00",
+      "updated": "2026-12-23T21:46:01+00:00",
+      "last_change": "2026-12-23T21:46:01+00:00",
+      "hash": "",
+      "revisions": 2,
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "published_at": "2026-12-23T11:09+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
+      "missing_count": 0,
+      "text_hash": "35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876",
+      "content_checked": "2026-12-23T21:46:01+00:00",
+      "kw_sig": "4f53cda18c2b|35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
+      "changes": [
+        {
+          "at": "2026-12-23T21:46:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "c1d6180c8fefe12e727207c791cc91d5a5946e31e6faa0d5381ee1696a102f8b": {
+      "title": "UITagenda: Outdoor activiteiten voor groepen op 24 december 2026 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTXBDU0dSSEdpU1hIS2pjY0o0TlloVGFmMG0wd0NwMDNxcVdNQU5LS2FVSnBXMEljZ2FYb0lzUEUxcER0eEd1T0oyVTJkaFpsVmhMSkYzTlc5N2d1cmlFLVZUamYyMTB6aXd1QVFNTFhSajZhbVNsYXMxeHVxc0w1dg?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-23T21:45:58+00:00",
+      "updated": "2026-12-23T21:45:58+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-23",
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-23T18:08+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Outdoor activiteiten voor groepen op 24 december 2026 in Hoorn|"
+    },
     "89606dd329629e032fe57dd3475f8d933fe2daed6f0a0e7a4d55963aa91cafaf": {
       "title": "Gemiddeld 194.000 euro overwaarde op een huis in Hoorn, minder dan in de buurgemeenten",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcmRSdWFsNjF3Q3BCYk9qcVNKbzBmajNQd1QtbE1jQnNydnNHVG9xbUMyeHBLMC13Y2Jlekh6RzdwRllmek5tNUFaR2RjMmVBRk5mTXlyMTZBdUtKWFBMUEtOQ1FUQktFQzQ3OVNWVmRjNklkYVlab0VSWE1Ld3RiZlRITXBxMEM4dG9FclpPVE1TR1VUNmV4MnhZLVRuQ3VTdDYwZnJ3UzFrdUNwSEhqR2N0Q2hrLWlqN3hN?oc=5",
@@ -1897,28 +1953,6 @@
         }
       ],
       "change_type": "Tekst gewijzigd"
-    },
-    "1b7e2fb6f9195d87f8933715db2ac05915a44ab9b0325beea34c31d5f5106335": {
-      "title": "Zouthelden aan de slag",
-      "url": "https://www.hoorn.nl/nieuws/Zouthelden-aan-de-slag.html?utm_campaign=RSSfeed",
-      "source": "Nieuws",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-23T09:30:58+00:00",
-      "updated": "2026-12-23T09:30:58+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "doc_date": "2026-12-23",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-23",
-      "last_seen": "2026-12-23",
-      "published_at": "2026-12-23T11:09+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
-      "missing_count": 0,
-      "text_hash": "69b1d7b63d57635f2becd61aa0228b580a2913b05d7b68323216f0811bf8e8f9",
-      "content_checked": "2026-12-23T15:31:10+00:00",
-      "kw_sig": "4f53cda18c2b|69b1d7b63d57635f2becd61aa0228b580a2913b05d7b68323216f0811bf8e8f9|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>"
     },
     "056e17833683c3fb0e501d270d7a5fee1c39ea19307aae6e5a878d6ed36efce6": {
       "title": "Zuiderstraat 31 INGEDIENDE AANVRAAG OMGEVINGSVERGUNNING",
@@ -124510,14 +124544,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "ok": true,
         "count": 196,
         "new": 0,
         "note": "Laatste 30 dagen: 196 van 196 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T21:30:47+00:00",
+        "checked": "2026-12-23T21:45:48+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -124525,7 +124559,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-24 t/m 2027-02-06 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-23T21:30:55+00:00",
+        "checked": "2026-12-23T21:45:57+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -124533,17 +124567,17 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-23T21:30:56+00:00",
+        "checked": "2026-12-23T21:45:58+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-23T21:30:59+00:00",
+        "checked": "2026-12-23T21:46:00+00:00",
         "ok": true,
-        "count": 84,
-        "new": 0,
+        "count": 86,
+        "new": 1,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
@@ -124557,25 +124591,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T21:30:59+00:00",
+        "checked": "2026-12-23T21:46:00+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T21:30:59+00:00",
+        "checked": "2026-12-23T21:46:01+00:00",
         "ok": true,
-        "count": 0,
+        "count": 1,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T21:30:59+00:00",
+        "checked": "2026-12-23T21:46:01+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T21:30:59+00:00",
+        "checked": "2026-12-23T21:46:01+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -124592,7 +124626,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -124629,7 +124663,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -124646,7 +124680,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -124660,7 +124694,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -124768,7 +124802,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -124789,7 +124823,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -124809,7 +124843,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-23T21:30:34+00:00",
+        "checked": "2026-12-23T21:45:29+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -124925,7 +124959,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-23T21:15:25+00:00"
+      "hoorn": "2026-12-23T21:45:31+00:00"
     },
     "reports": {
       "hoorn": {
