@@ -3,6 +3,70 @@
     "hoorn"
   ],
   "items": {
+    "9c8c305e7b2120a6f47a94a8641653c9c036d55695662eaa390ab3451602acef": {
+      "title": "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6fb1b22c-3478-4eb0-a278-fa0f8e082569",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:17+00:00",
+      "updated": "2026-12-23T17:31:11+00:00",
+      "last_change": "2026-12-23T17:31:11+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Moties · Aangenomen · nog open",
+      "kind": "overzichtsitem",
+      "rapport": "Moties",
+      "last_seen": "2026-12-23",
+      "report_pass": "2026-12-23T00:01:04+00:00",
+      "doc_date": "2026-11-10",
+      "doc_date_label": "datum",
+      "motie_status": "Aangenomen",
+      "afgedaan": false,
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|239c05dc164e727b2dc1b3d622c9468861e2873ef7392c0c910ff1b8a30a3096|Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen|Moties · Aangenomen · nog open",
+      "missing_count": 0,
+      "text_hash": "239c05dc164e727b2dc1b3d622c9468861e2873ef7392c0c910ff1b8a30a3096",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen"
+      ],
+      "bijlagen": [
+        {
+          "t": "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/75e5b8c8-6e66-47d7-a498-f626edab4609"
+        }
+      ],
+      "content_checked": "2026-12-23T17:31:11+00:00",
+      "changes": [
+        {
+          "at": "2026-12-22T17:19:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 45 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ],
+          "removed": [
+            "HOOP'",
+            "O Partij voor",
+            "HOORNLOKAAL de Dieren"
+          ]
+        },
+        {
+          "at": "2026-12-23T17:31:11+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "45 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "HOOP'",
+            "O Partij voor",
+            "HOORNLOKAAL de Dieren"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "05803392a3e5f93bbf99609afa2f3f9a96f001015ad4aae53e308e9d4c16b7c1": {
       "title": "Ongeval in Zwaag",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hUjV0Z0hPdk9wc3VOLXRuUDFKZjFZSTFhSEJzc0JKZTVSYmIweUJsSHl4TG5tcGdzZG9tVjlPTlZ3SWVIRm0yREtLdHpiYjJKdnR4cWcxS3FrOTdqUVUzaVluMnBrbURraHYySk1n?oc=5",
@@ -2307,57 +2371,6 @@
       "published_at": "2026-12-21T00:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Ingediende aanvraag omgevingsvergunning voor plaatsen dakkapel op voordakvlak aan Kamille 51 in Hoorn|"
-    },
-    "9c8c305e7b2120a6f47a94a8641653c9c036d55695662eaa390ab3451602acef": {
-      "title": "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6fb1b22c-3478-4eb0-a278-fa0f8e082569",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:17+00:00",
-      "updated": "2026-12-22T17:19:01+00:00",
-      "last_change": "2026-12-22T17:19:01+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Moties · Aangenomen · nog open",
-      "kind": "overzichtsitem",
-      "rapport": "Moties",
-      "last_seen": "2026-12-23",
-      "report_pass": "2026-12-23T00:01:04+00:00",
-      "doc_date": "2026-11-10",
-      "doc_date_label": "datum",
-      "motie_status": "Aangenomen",
-      "afgedaan": false,
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|ef337913ef4f2997b9d25a99836e090e81c21f16eaafeff8b7e04e66a1746992|Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen|Moties · Aangenomen · nog open",
-      "missing_count": 0,
-      "text_hash": "ef337913ef4f2997b9d25a99836e090e81c21f16eaafeff8b7e04e66a1746992",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen"
-      ],
-      "bijlagen": [
-        {
-          "t": "Motie 3 - HL, PvdD, HOOP!, PRO - Promoten geveltuinen",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/75e5b8c8-6e66-47d7-a498-f626edab4609"
-        }
-      ],
-      "content_checked": "2026-12-22T17:19:01+00:00",
-      "changes": [
-        {
-          "at": "2026-12-22T17:19:01+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 45 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 429 Client Error: Too Many Requests for url: https://hoorn.b]"
-          ],
-          "removed": [
-            "HOOP'",
-            "O Partij voor",
-            "HOORNLOKAAL de Dieren"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "c283ac128f8bc9e492a29f61fb7c4363376583283e953ac476cc41a13b4530ff": {
       "title": "Botsing met vier voertuigen op de Hoorn: politie regelt het verkeer",
@@ -21760,7 +21773,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d127468d-beb5-4b4c-b1a6-25f9e941c178"
         }
       ],
-      "content_checked": "2026-12-22T17:19:03+00:00",
+      "content_checked": "2026-12-23T17:31:13+00:00",
       "changes": [
         {
           "at": "2026-12-07T14:19:06+00:00",
@@ -90111,7 +90124,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/2979871c-1c33-4077-8e32-bdf70fe9b099"
         }
       ],
-      "content_checked": "2026-12-22T17:17:51+00:00"
+      "content_checked": "2026-12-23T17:31:01+00:00"
     },
     "3ad5733b1283f741662b46edcea9647ff417d3d5262475edb6b4f84936b8ac4d": {
       "title": "Externe inhuur en advieskosten",
@@ -90146,7 +90159,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0f362e77-265e-49cd-b678-7099abd2a207"
         }
       ],
-      "content_checked": "2026-12-22T17:17:56+00:00"
+      "content_checked": "2026-12-23T17:31:03+00:00"
     },
     "055e6be7beaf9e17108e31f38663b2f3405aaab36e185f30fba34c67066a508f": {
       "title": "Koop geen gif",
@@ -90182,7 +90195,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d81d552f-b718-4878-a1a2-f81ffac8a832"
         }
       ],
-      "content_checked": "2026-12-22T17:18:24+00:00"
+      "content_checked": "2026-12-23T17:31:04+00:00"
     },
     "0c0b81cd8883df97bf5639ba3a90f0630b2afb68ac728aa03002d9dd443e2df4": {
       "title": "Kunst aan het werk",
@@ -90218,7 +90231,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/51bc4f71-700b-4b97-9af9-507c2cd32e8a"
         }
       ],
-      "content_checked": "2026-12-22T17:18:55+00:00"
+      "content_checked": "2026-12-23T17:31:06+00:00"
     },
     "31eb22253339b9f7871def15859d90cbb94f69455be2b1e9a0f227866317528e": {
       "title": "Motie 4 - PRO, SP, PvdD - Inclusie als kracht voor aantrekkelijk werkgeverschap en een weerbare organisatie",
@@ -90253,7 +90266,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1f87a91d-26ad-4227-8e4a-ae3e5a12dc13"
         }
       ],
-      "content_checked": "2026-12-22T17:18:57+00:00"
+      "content_checked": "2026-12-23T17:31:08+00:00"
     },
     "e180c8936abf6ec63355c391c8eb4920823344dfe81e8dda6c170e7e180368d3": {
       "title": "Geen militaire werving en Defensie-propaganda in Hoorn",
@@ -95279,7 +95292,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-22T17:19:04+00:00"
+      "content_checked": "2026-12-23T17:31:13+00:00"
     },
     "ec651f65222d6351265c81d0333d3adef7121a603c76abde42e9b85bc355e9ab": {
       "title": "Parkeergarage Noorderveemarkt",
@@ -95306,7 +95319,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-22T17:19:18+00:00"
+      "content_checked": "2026-12-23T17:31:14+00:00"
     },
     "ea7e6a37e8c097926bbc1026bc025d5853c0a8ff809d934235abd7444a1b5963": {
       "title": "Begrotingssubsidies",
@@ -95333,7 +95346,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-22T17:19:19+00:00"
+      "content_checked": "2026-12-23T17:31:16+00:00"
     },
     "54f50bfc13b52e126b5be719b6f252bd77051a88669ac316ef816839d8efd0de": {
       "title": "Gemeentelijke kunstcollectie",
@@ -123997,37 +124010,37 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "ok": true,
         "count": 196,
         "new": 0,
         "note": "Laatste 30 dagen: 196 van 196 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T17:16:45+00:00",
-        "ok": false,
-        "count": 5,
+        "checked": "2026-12-23T17:30:48+00:00",
+        "ok": true,
+        "count": 7,
         "new": 0,
-        "error": "Gemeenteraad 2026: 429 Client Error: Too Many Requests for url: https://hoorn.b; Gemeenteraad 2026-12-08: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl', ; Gemeenteraad 2026-11-10: HTTPSConnectionPool(host='hoorn.bestuurlijkeinformatie.nl",
-        "note": "5 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-24 t/m 2027-02-06 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
+        "error": null,
+        "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-24 t/m 2027-02-06 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-23T17:17:42+00:00",
-        "ok": false,
-        "count": 291,
+        "checked": "2026-12-23T17:30:57+00:00",
+        "ok": true,
+        "count": 491,
         "new": 0,
-        "error": "Besluitenlijst B&W: 429 Client Error: Too Many Requests for url: https://hoorn.b; Brieven College: 429 Client Error: Too Many Requests for url: https://hoorn.b; Artikel 36 vragen: 429 Client Error: Too Many Requests for url: https://hoorn.b; Moties: ",
-        "note": "Overzichten van het raadsportaal (totaal in het portaal: Toezeggingen 1469, Amendementen 569, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "error": null,
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-23T17:17:42+00:00",
+        "checked": "2026-12-23T17:30:58+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-23T17:17:42+00:00",
+        "checked": "2026-12-23T17:30:58+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -124042,25 +124055,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T17:17:42+00:00",
+        "checked": "2026-12-23T17:30:58+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T17:21:09+00:00",
-        "ok": false,
-        "count": 28,
-        "errors": 8,
-        "note": "28 documenten gecontroleerd (17 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-23T17:31:16+00:00",
+        "ok": true,
+        "count": 10,
+        "errors": 0,
+        "note": "10 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T17:21:09+00:00",
+        "checked": "2026-12-23T17:31:16+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T17:21:09+00:00",
+        "checked": "2026-12-23T17:31:16+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -124077,7 +124090,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -124114,7 +124127,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -124131,7 +124144,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -124145,7 +124158,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -124253,7 +124266,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -124274,7 +124287,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -124294,7 +124307,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-23T17:15:28+00:00",
+        "checked": "2026-12-23T17:30:33+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
