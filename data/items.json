@@ -3,6 +3,192 @@
     "hoorn"
   ],
   "items": {
+    "c2b4c0313578a8ca58203958d65486cf3167911e150cc226ea31127fc6958a3b": {
+      "title": "Verkeersveiligheid en ontsluiting Missieterrein",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/0e60c906-763c-400a-b3a7-ee18c703beb1",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-14T13:46:06+00:00",
+      "updated": "2026-12-23T01:16:13+00:00",
+      "last_change": "2026-12-23T01:16:13+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Overige vragen raad",
+      "kind": "overzichtsitem",
+      "rapport": "Overige vragen raad",
+      "last_seen": "2026-12-23",
+      "doc_date": "2026-12-11",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "60a173be6f2ed275370a9b2e744206b8941c9ffd0cd6d8e64553ba573dae5ca6",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Overige vragen Verkeersveiligheid en ontsluiting Missieterrein"
+      ],
+      "bijlagen": [
+        {
+          "t": "Overige vragen Verkeersveiligheid en ontsluiting Missieterrein",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/de3e96c6-8235-432e-982b-e59992de2c6b"
+        }
+      ],
+      "content_checked": "2026-12-23T01:16:13+00:00",
+      "kw_sig": "4f53cda18c2b|60a173be6f2ed275370a9b2e744206b8941c9ffd0cd6d8e64553ba573dae5ca6|Verkeersveiligheid en ontsluiting Missieterrein|Overige vragen raad",
+      "report_pass": "2026-12-23T00:01:04+00:00",
+      "changes": [
+        {
+          "at": "2026-12-22T19:02:38+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 55 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ],
+          "removed": [
+            "Overige vragen – Verkeersveiligheid en ontsluiting Missieterrein",
+            "11 december 2026",
+            "Aan het college van burgemeester en wethouders van Hoorn"
+          ]
+        },
+        {
+          "at": "2026-12-23T01:16:13+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "55 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Overige vragen – Verkeersveiligheid en ontsluiting Missieterrein",
+            "11 december 2026",
+            "Aan het college van burgemeester en wethouders van Hoorn"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "1f337f959e10c68e41ab9de5956ab1688e20a1a2c1d7d09bcddf01a9db4fc120": {
+      "title": "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6d52f6e3-9aec-4fc6-852e-b74cd68d3789",
+      "source": "Collegebesluiten",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T16:01:41+00:00",
+      "updated": "2026-12-23T01:16:11+00:00",
+      "last_change": "2026-12-23T01:16:11+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Brieven College",
+      "kind": "raadsbrief",
+      "rapport": "Brieven College",
+      "last_seen": "2026-12-23",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "6e8f138a1780634092caf7a128bddb5b5e1522a2615c354a4bfdf7ff74db2725",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cfacf48b-bba8-4458-bf7a-6b0cc5f12735"
+        }
+      ],
+      "content_checked": "2026-12-23T01:16:11+00:00",
+      "kw_sig": "4f53cda18c2b|6e8f138a1780634092caf7a128bddb5b5e1522a2615c354a4bfdf7ff74db2725|Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas|Brieven College",
+      "report_pass": "2026-12-23T00:01:04+00:00",
+      "changes": [
+        {
+          "at": "2026-12-22T19:02:36+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 69 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ],
+          "removed": [
+            "Gemeente Hoorn",
+            "Nieuwe Steen 1",
+            "Postbus 603"
+          ]
+        },
+        {
+          "at": "2026-12-23T01:16:11+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "69 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "Nieuwe Steen 1",
+            "Postbus 603"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "e733f7e1c630c70ea1d40c4113737efff05c0de09d05612a22ee9cbe1a991da3": {
+      "title": "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/bb2e3555-2c70-46f9-9bb3-b8a8c397d75b",
+      "source": "Collegebesluiten",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-10T16:01:41+00:00",
+      "updated": "2026-12-23T01:16:10+00:00",
+      "last_change": "2026-12-23T01:16:10+00:00",
+      "hash": "",
+      "revisions": 3,
+      "excerpt": "Brieven College",
+      "kind": "raadsbrief",
+      "rapport": "Brieven College",
+      "last_seen": "2026-12-23",
+      "doc_date": "2026-12-10",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "1a4a390746d9690a6a33c306dd682dfe569926b9da4e018dd27a7417bc5c6dce",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f56c92a5-e85c-4819-9288-870950ed0dbb"
+        }
+      ],
+      "content_checked": "2026-12-23T01:16:10+00:00",
+      "kw_sig": "4f53cda18c2b|1a4a390746d9690a6a33c306dd682dfe569926b9da4e018dd27a7417bc5c6dce|Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof|Brieven College",
+      "report_pass": "2026-12-23T00:01:04+00:00",
+      "changes": [
+        {
+          "at": "2026-12-22T19:02:35+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 45 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ],
+          "removed": [
+            "GEMEENTE",
+            "2HOORN",
+            "Aan de leden van de raad Gemeente Hoorn"
+          ]
+        },
+        {
+          "at": "2026-12-23T01:16:10+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "45 zin(nen) toegevoegd of aangepast, 1 verwijderd of vervangen",
+          "added": [
+            "GEMEENTE",
+            "2HOORN",
+            "Aan de leden van de raad Gemeente Hoorn"
+          ],
+          "removed": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "6c8cd1de24c4e3a53aa71348613d7d31e885e226cec7acd8de0a6f94fa579fa0": {
       "title": "UITagenda: Activiteiten voor families op 23 december 2026 in Hoorn - Pagina 2",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE03b3Q5U29KTzI1cThXMVlQUlJnNlhzamhKWl90c2xhX05UcUZEZzdMQTZ0THZ5cUl6ajMzQTN4MmJKbGpGT2Y3NkJ6NThTbjVpR0ZrREtudDFiVVF5RU00R014NElGdnlnamtoSFU0ajk4TF9uLUp0VE8xSFRXQQ?oc=5",
@@ -503,153 +689,6 @@
       ],
       "change_type": "Tekst gewijzigd"
     },
-    "c2b4c0313578a8ca58203958d65486cf3167911e150cc226ea31127fc6958a3b": {
-      "title": "Verkeersveiligheid en ontsluiting Missieterrein",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/0e60c906-763c-400a-b3a7-ee18c703beb1",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-14T13:46:06+00:00",
-      "updated": "2026-12-22T19:02:38+00:00",
-      "last_change": "2026-12-22T19:02:38+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Overige vragen raad",
-      "kind": "overzichtsitem",
-      "rapport": "Overige vragen raad",
-      "last_seen": "2026-12-23",
-      "doc_date": "2026-12-11",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "f2492917fcc93781a595d81df4cc86238d544dec4a96b4489ec47df3f5f3f46d",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Overige vragen Verkeersveiligheid en ontsluiting Missieterrein"
-      ],
-      "bijlagen": [
-        {
-          "t": "Overige vragen Verkeersveiligheid en ontsluiting Missieterrein",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/de3e96c6-8235-432e-982b-e59992de2c6b"
-        }
-      ],
-      "content_checked": "2026-12-22T19:02:38+00:00",
-      "kw_sig": "4f53cda18c2b|f2492917fcc93781a595d81df4cc86238d544dec4a96b4489ec47df3f5f3f46d|Verkeersveiligheid en ontsluiting Missieterrein|Overige vragen raad",
-      "report_pass": "2026-12-23T00:01:04+00:00",
-      "changes": [
-        {
-          "at": "2026-12-22T19:02:38+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 55 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
-          ],
-          "removed": [
-            "Overige vragen – Verkeersveiligheid en ontsluiting Missieterrein",
-            "11 december 2026",
-            "Aan het college van burgemeester en wethouders van Hoorn"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "1f337f959e10c68e41ab9de5956ab1688e20a1a2c1d7d09bcddf01a9db4fc120": {
-      "title": "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/6d52f6e3-9aec-4fc6-852e-b74cd68d3789",
-      "source": "Collegebesluiten",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-10T16:01:41+00:00",
-      "updated": "2026-12-22T19:02:36+00:00",
-      "last_change": "2026-12-22T19:02:36+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Brieven College",
-      "kind": "raadsbrief",
-      "rapport": "Brieven College",
-      "last_seen": "2026-12-23",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "e147909a33dadbbfaa5c5d8c6aab100e0948cb6dcb69e499f026bb8d8bdf379c",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas"
-      ],
-      "bijlagen": [
-        {
-          "t": "Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cfacf48b-bba8-4458-bf7a-6b0cc5f12735"
-        }
-      ],
-      "content_checked": "2026-12-22T19:02:36+00:00",
-      "kw_sig": "4f53cda18c2b|e147909a33dadbbfaa5c5d8c6aab100e0948cb6dcb69e499f026bb8d8bdf379c|Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas|Brieven College",
-      "report_pass": "2026-12-23T00:01:04+00:00",
-      "changes": [
-        {
-          "at": "2026-12-22T19:02:36+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 69 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
-          ],
-          "removed": [
-            "Gemeente Hoorn",
-            "Nieuwe Steen 1",
-            "Postbus 603"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
-    "e733f7e1c630c70ea1d40c4113737efff05c0de09d05612a22ee9cbe1a991da3": {
-      "title": "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/bb2e3555-2c70-46f9-9bb3-b8a8c397d75b",
-      "source": "Collegebesluiten",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-10T16:01:41+00:00",
-      "updated": "2026-12-22T19:02:35+00:00",
-      "last_change": "2026-12-22T19:02:35+00:00",
-      "hash": "",
-      "revisions": 2,
-      "excerpt": "Brieven College",
-      "kind": "raadsbrief",
-      "rapport": "Brieven College",
-      "last_seen": "2026-12-23",
-      "doc_date": "2026-12-10",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "missing_count": 0,
-      "text_hash": "f8275abfe79a7d75463d4144882d5b986a06e001e5a4818d690d6172f04fb661",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof"
-      ],
-      "bijlagen": [
-        {
-          "t": "Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f56c92a5-e85c-4819-9288-870950ed0dbb"
-        }
-      ],
-      "content_checked": "2026-12-22T19:02:35+00:00",
-      "kw_sig": "4f53cda18c2b|f8275abfe79a7d75463d4144882d5b986a06e001e5a4818d690d6172f04fb661|Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof|Brieven College",
-      "report_pass": "2026-12-23T00:01:04+00:00",
-      "changes": [
-        {
-          "at": "2026-12-22T19:02:35+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "1 zin(nen) toegevoegd of aangepast, 45 verwijderd of vervangen",
-          "added": [
-            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
-          ],
-          "removed": [
-            "GEMEENTE",
-            "2HOORN",
-            "Aan de leden van de raad Gemeente Hoorn"
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
-    },
     "b339ae33380fb3cdc10115537548fcdaf3a3228e4cc007df76baa2a3c4ea50ff": {
       "title": "Laatste raadsbesluiten 2026: verlichting stadsstrand, tarieven belastingen en totstandkoming sportbedrijf",
       "url": "https://www.hoorn.nl/nieuws/Laatste-raadsbesluiten-2026-verlichting-stadsstrand-tarieven-belastingen-en-totstandkoming-sportbedrijf.html?utm_campaign=RSSfeed",
@@ -669,7 +708,7 @@
       "excerpt": "<p>Donderdag 10 december was de laatste raadsvergadering van 2026. Er zijn onder meer besluiten genomen over het beste raadsvoorstel van het jaar, de verlichting van het stadsstrand, belastingverordeningen, de oprichting van het sportbedrijf.</p>",
       "missing_count": 0,
       "text_hash": "bf1088ac4360d403e307e7c14c542a90a008cec13d6508075b592dbe0c4beaa7",
-      "content_checked": "2026-12-22T19:02:25+00:00",
+      "content_checked": "2026-12-23T01:16:08+00:00",
       "kw_sig": "4f53cda18c2b|bf1088ac4360d403e307e7c14c542a90a008cec13d6508075b592dbe0c4beaa7|Laatste raadsbesluiten 2026: verlichting stadsstrand, tarieven belastingen en totstandkoming sportbedrijf|<p>Donderdag 10 december was de laatste raadsvergadering van 2026. Er zijn onder meer besluiten genomen over het beste raadsvoorstel van het jaar, de verlichting van het stadsstrand, belastingverordeningen, de oprichting van het sportbedrijf.</p>",
       "changes": [
         {
@@ -804,7 +843,7 @@
       "excerpt": "<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>",
       "missing_count": 0,
       "text_hash": "f62ccaa91baa604164e68ca0d1489a9e96e53033ee746ce29899f2cb42c9b613",
-      "content_checked": "2026-12-22T19:02:12+00:00",
+      "content_checked": "2026-12-23T01:16:05+00:00",
       "kw_sig": "4f53cda18c2b|f62ccaa91baa604164e68ca0d1489a9e96e53033ee746ce29899f2cb42c9b613|Tijdelijk cameratoezicht bij fietstunnel onder de Westfrisiaweg|<p>De gemeenten Medemblik en Hoorn zetten gezamenlijk tijdelijk cameratoezicht in bij de fietstunnel onder de Westfrisiaweg. Dit gebeurt ter hoogte van het Rijsdampad. Aanleiding zijn aanhoudende zorgen over overlast en veiligheid op deze locatie.</p>",
       "changes": [
         {
@@ -939,7 +978,7 @@
       "excerpt": "<p>De gemeenteraad vindt dat er meer onderzoek nodig is, voordat een keuze kan worden gemaakt voor de locaties waar verschillende groepen tijdelijk kunnen wonen. Dat is de uitkomst van de gemeenteraad van 8 december. </p>",
       "missing_count": 0,
       "text_hash": "3b1d5fed2b91e6f701d72c7c7f3508560aec25587f69c4091a011d58ee15a048",
-      "content_checked": "2026-12-22T19:02:10+00:00",
+      "content_checked": "2026-12-23T01:16:02+00:00",
       "kw_sig": "4f53cda18c2b|3b1d5fed2b91e6f701d72c7c7f3508560aec25587f69c4091a011d58ee15a048|Meer onderzoek voor aanwijzen voorkeurslocaties|<p>De gemeenteraad vindt dat er meer onderzoek nodig is, voordat een keuze kan worden gemaakt voor de locaties waar verschillende groepen tijdelijk kunnen wonen. Dat is de uitkomst van de gemeenteraad van 8 december. </p>",
       "changes": [
         {
@@ -5299,7 +5338,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8d1a1086-dc76-4dad-bbec-f3ca8629b59c"
         }
       ],
-      "content_checked": "2026-12-22T19:02:09+00:00",
+      "content_checked": "2026-12-23T01:16:02+00:00",
       "kw_sig": "4f53cda18c2b|9aa5c0eabf93703042a0e4ee04217f448a0f24b30117e9a13c63fb38cfe66a8d|Artikel 36 (vervolg) vragen over de herinrichting van de Westerdijk set IV|Artikel 36 vragen",
       "report_pass": "2026-12-23T00:01:04+00:00"
     },
@@ -22204,7 +22243,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "267da8fd4f6ed5448130dab364326f9f62775030d35f3e2698d0375b31fd7d15",
-      "content_checked": "2026-12-22T19:02:15+00:00",
+      "content_checked": "2026-12-23T01:16:06+00:00",
       "kw_sig": "4f53cda18c2b|267da8fd4f6ed5448130dab364326f9f62775030d35f3e2698d0375b31fd7d15|Bezwaar inwoner - Verlichting op het stadstrand|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "64a1a3f3ed56fbd9e577d72af4a9ffe0b2fe0e8d8cb287b5a0c69f5842cee42b": {
@@ -22234,7 +22273,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "8e3320ce6d25759559a00be3ce996c7d83df198305eae47db4ab3e4707d4e54f",
-      "content_checked": "2026-12-22T19:02:10+00:00",
+      "content_checked": "2026-12-23T01:16:03+00:00",
       "kw_sig": "4f53cda18c2b|8e3320ce6d25759559a00be3ce996c7d83df198305eae47db4ab3e4707d4e54f|Beantwoording technische vragen HvH en SP verlichting RAAD|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "7b72eb6890490d70b597e186d5becb0ac085f8fe92c8b3774339eeb9643b039d": {
@@ -22264,7 +22303,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "60740198a26b2d848af8dea0663caec8cf5ee25659f8f7ae7ab7fc4e252263bf",
-      "content_checked": "2026-12-22T19:02:12+00:00",
+      "content_checked": "2026-12-23T01:16:05+00:00",
       "kw_sig": "4f53cda18c2b|60740198a26b2d848af8dea0663caec8cf5ee25659f8f7ae7ab7fc4e252263bf|Beantwoording technische vragen HvH en SP verlichting RAAD BIJLAGE|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "79af7a3c49ff07699e54515f23426b2771380ffdc5721a0619f01ad8fd3a25c8": {
@@ -30426,7 +30465,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "5cca593d0ed9287d5bbaf33479ec36279ddaff18566012e9c0e187978d862af7",
-      "content_checked": "2026-12-22T19:02:16+00:00",
+      "content_checked": "2026-12-23T01:16:06+00:00",
       "kw_sig": "4f53cda18c2b|5cca593d0ed9287d5bbaf33479ec36279ddaff18566012e9c0e187978d862af7|Beantwoording technische vragen HC|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "a89360a82561ab85eb0e4088f1871fb60fb6f88488e7849a4c633acee02bb1d3": {
@@ -30519,7 +30558,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef",
-      "content_checked": "2026-12-22T19:02:17+00:00",
+      "content_checked": "2026-12-23T01:16:07+00:00",
       "kw_sig": "4f53cda18c2b|ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef|Technische vragen HOOP! belastingverordeningen|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "ad7082160f9bed366129548b9e0c0850598f83f3036931e77a4e95b2ee0f23c8": {
@@ -30549,9 +30588,8 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
       "missing_count": 0,
       "text_hash": "2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9",
-      "content_checked": "2026-12-22T19:02:39+00:00",
-      "kw_sig": "4f53cda18c2b|2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9|Bijlage 1 Maatschappelijke opdracht Sportbedrijf|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
-      "content_error": "403 Client Error: Forbidden for url: https://hoorn.bestuurlijkeinformatie.nl/Document/View/1f38e692-fe79-4255-a228-ecd7f"
+      "content_checked": "2026-12-23T01:16:14+00:00",
+      "kw_sig": "4f53cda18c2b|2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9|Bijlage 1 Maatschappelijke opdracht Sportbedrijf|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V."
     },
     "948ffb02244c0bd0a6a9a9246e3ed14a2d22db828b37bf25b8016579790f1426": {
       "title": "Raadsbrief schriftelijke beantwoording naar aanleiding van de raadscommissie 17 november",
@@ -85621,7 +85659,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d2fa201a-533b-4aaf-ad12-c0c11ffb60c4"
         }
       ],
-      "content_checked": "2026-12-22T01:01:24+00:00"
+      "content_checked": "2026-12-23T01:15:55+00:00"
     },
     "6b459fe877bb7f341d0e1e81cac442af8a99b402b098c45b09b8be6e5c4f7562": {
       "title": "Reglement van orde Algemene Raadscommissie 2023",
@@ -85652,7 +85690,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d89de483-c2a9-4fd2-9aef-0f50d7e3fdc2"
         }
       ],
-      "content_checked": "2026-12-22T01:01:28+00:00"
+      "content_checked": "2026-12-23T01:15:59+00:00"
     },
     "b00fe0021f45c30b4439cec365b7ff121aab1ea842afc22f16deb31eea6dbe56": {
       "title": "Referendumverordening Hoorn",
@@ -123089,14 +123127,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "ok": true,
         "count": 184,
         "new": 0,
         "note": "Laatste 30 dagen: 184 van 184 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-23T01:00:50+00:00",
+        "checked": "2026-12-23T01:15:40+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -123104,7 +123142,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-24 t/m 2027-02-06 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-23T01:01:06+00:00",
+        "checked": "2026-12-23T01:15:51+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -123112,16 +123150,16 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-23T01:01:07+00:00",
+        "checked": "2026-12-23T01:15:52+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-23T01:01:08+00:00",
-        "ok": false,
-        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
+        "checked": "2026-12-23T01:15:52+00:00",
+        "ok": true,
+        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
@@ -123134,25 +123172,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-23T01:01:08+00:00",
+        "checked": "2026-12-23T01:15:52+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-23T01:01:37+00:00",
+        "checked": "2026-12-23T01:16:14+00:00",
         "ok": true,
-        "count": 18,
+        "count": 15,
         "errors": 0,
-        "note": "18 documenten gecontroleerd (15 pdf), 1253 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "15 documenten gecontroleerd (6 pdf), 1253 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-23T01:01:37+00:00",
+        "checked": "2026-12-23T01:16:14+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-23T01:01:37+00:00",
+        "checked": "2026-12-23T01:16:14+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -123169,7 +123207,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -123206,7 +123244,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -123223,7 +123261,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -123237,7 +123275,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -123345,7 +123383,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -123366,7 +123404,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -123386,7 +123424,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-23T01:00:37+00:00",
+        "checked": "2026-12-23T01:15:27+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -123502,7 +123540,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-23T00:45:47+00:00"
+      "hoorn": "2026-12-23T01:15:29+00:00"
     },
     "reports": {
       "hoorn": {
