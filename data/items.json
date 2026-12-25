@@ -3,6 +3,75 @@
     "hoorn"
   ],
   "items": {
+    "695ec2945b9eb84c3f6ca6e20acbce4494fddcf3bff6e6add6b15e51f2727f03": {
+      "title": "Artikel 36 vragen uitbreiding Plukon",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/f048ea58-38ab-4daf-8132-533aee8f0e96",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2026-11-25T10:36:11+00:00",
+      "updated": "2026-12-25T15:01:59+00:00",
+      "last_change": "2026-12-25T15:01:59+00:00",
+      "hash": "",
+      "revisions": 2,
+      "excerpt": "Artikel 36 vragen",
+      "kind": "overzichtsitem",
+      "rapport": "Artikel 36 vragen",
+      "last_seen": "2026-12-25",
+      "report_pass": "2026-12-25T00:01:07+00:00",
+      "doc_date": "2026-02-24",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "kw_sig": "4f53cda18c2b|eb5599f2efff274366624ff7b066f23742a741b141dc8db3f7a1e95ba950ba6e|Artikel 36 vragen uitbreiding Plukon|Artikel 36 vragen",
+      "missing_count": 0,
+      "text_hash": "eb5599f2efff274366624ff7b066f23742a741b141dc8db3f7a1e95ba950ba6e",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Artikel 36 vragen uitbreiding Plukon",
+        "Beantwoording artikel 36 vragen Plukon",
+        "Bijlage 1 Toekomstscenario's Gildenweg - Rapportage Ecorys oktober 2020",
+        "Bijlage 2 Raadsbrief ontwikkelingen bedrijventerrein Gildenweg",
+        "Bijlage 3 Participatieverslag BOPA Plukon"
+      ],
+      "bijlagen": [
+        {
+          "t": "Artikel 36 vragen uitbreiding Plukon",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fdd6be47-3075-485e-acfb-f6f5e50552dc"
+        },
+        {
+          "t": "Beantwoording artikel 36 vragen Plukon",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ea55e4e4-67a4-474d-a86d-454a10d4af17"
+        },
+        {
+          "t": "Bijlage 1 Toekomstscenario's Gildenweg - Rapportage Ecorys oktober 2020",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b07a58ee-d0e3-4fcf-9b1a-f4b9fb01176a"
+        },
+        {
+          "t": "Bijlage 2 Raadsbrief ontwikkelingen bedrijventerrein Gildenweg",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/16737c88-9c12-43f1-b06a-5fada9fcad4d"
+        },
+        {
+          "t": "Bijlage 3 Participatieverslag BOPA Plukon",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e0bbdb3f-f2b5-4548-9464-87c5f5f37502"
+        }
+      ],
+      "content_checked": "2026-12-25T15:01:59+00:00",
+      "changes": [
+        {
+          "at": "2026-12-25T15:01:59+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "1 zin(nen) toegevoegd of aangepast, 404 verwijderd of vervangen",
+          "added": [
+            "[Bijlage niet te lezen: 403 Client Error: Forbidden for url: https://hoorn.bestuurli]"
+          ],
+          "removed": [
+            "1",
+            "Onderwerp:",
+            "Verslag participatieproces"
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "e2e38327340dbe9c0735cfb6cde9fef527d5611f25bcd6865957c2c37a9a2790": {
       "title": "Update informateur week 19 en advies over formatie",
       "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/56ccb237-ed4b-4110-8325-dc0ec8446d9a",
@@ -12224,7 +12293,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/7cd75178-6f95-4d35-a905-7ba6e09e5d6e"
         }
       ],
-      "content_checked": "2026-12-24T14:47:01+00:00",
+      "content_checked": "2026-12-25T15:02:38+00:00",
       "kw_sig": "4f53cda18c2b|365d5e6c57587ea6b108e96e8e8a91972fb1979fc133ec2115426ae6873aa28b|Overige vragen Kruising van Aalstweg|Overige vragen raad",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -12262,7 +12331,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/18286494-9f32-4560-8db6-0c50561e870b"
         }
       ],
-      "content_checked": "2026-12-24T14:47:08+00:00",
+      "content_checked": "2026-12-25T15:02:42+00:00",
       "kw_sig": "4f53cda18c2b|1e753f218093513700b301aaaa03da6a29834944c28db467f26046f231ae9be0|Overige vragen voormalige bloemenkiosk Pakhuisstraat|Overige vragen raad",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -12334,7 +12403,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/45b05ef3-7300-4c5e-a0f5-c14503317459"
         }
       ],
-      "content_checked": "2026-12-24T14:47:04+00:00",
+      "content_checked": "2026-12-25T15:02:39+00:00",
       "kw_sig": "4f53cda18c2b|6cfad44dc681d040fa68fceb53f30eeea56f95ee46cafed36e3a38a47b063402|Verbeteren aanpak huiselijk geweld, femicide, vrouwenhaat en straatintimidatie|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -12370,7 +12439,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/468ed51a-f660-46d6-ba9a-1bb1a20045de"
         }
       ],
-      "content_checked": "2026-12-24T14:47:06+00:00",
+      "content_checked": "2026-12-25T15:02:40+00:00",
       "kw_sig": "4f53cda18c2b|cc942eb7f27e9fc1248526962b5fdcf1ede398c245f50fe12a4cc9ac39dd9cd5|Pop-up jongerenhubs|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -21462,7 +21531,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-12-24T14:47:09+00:00",
+      "content_checked": "2026-12-25T15:02:44+00:00",
       "kw_sig": "4f53cda18c2b|6f59a574603297f5357621a0974251d0ad02d7986458c15037cdf28d6f12534c|Onderhoud vastgoed|Toezeggingen",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -21534,7 +21603,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/86c92ac1-d54b-45c6-8a4c-9d266df7bf08"
         }
       ],
-      "content_checked": "2026-12-24T14:47:13+00:00",
+      "content_checked": "2026-12-25T15:02:45+00:00",
       "kw_sig": "4f53cda18c2b|b82ca8db89b799bd37911f3d42c35c0929617aa14d25d864e7a076214d5e5b7e|Geef wonen en werken de ruimte|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-25T00:01:07+00:00"
     },
@@ -90165,7 +90234,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/85a5cc7b-ecfe-42dd-a685-bd57deff472e"
         }
       ],
-      "content_checked": "2026-11-25T14:46:18+00:00"
+      "content_checked": "2026-12-25T15:00:59+00:00"
     },
     "dbf0cd4687d9b1dea848135886f4afe72d8e2e40628bd441b405da609e336f8b": {
       "title": "Overige vragen toewijzen invalideparkeerplaats",
@@ -90203,7 +90272,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bdff1a8f-7c11-4497-ae0a-46a227c72803"
         }
       ],
-      "content_checked": "2026-11-25T14:46:26+00:00"
+      "content_checked": "2026-12-25T15:01:03+00:00"
     },
     "62b6dfece2776aeeb368c0f0dfaeff15276d48c87a2487fe4c2a164ce4972e3d": {
       "title": "Overige vragen Ontwikkeling Vredehof en borging van groen en sporthallen",
@@ -90241,7 +90310,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/54063f5e-3d31-4f8c-97a5-021a83664a1d"
         }
       ],
-      "content_checked": "2026-11-25T14:46:35+00:00"
+      "content_checked": "2026-12-25T15:01:10+00:00"
     },
     "6a52240dc5f1d930f7e3255734daf1d82bca0295906219eba7c6b97e718c8592": {
       "title": "Overige vragen betreffende voortzetting herdenking van het einde van de oorlog op 15 augustus 1945 Nederlands-Indie",
@@ -90284,7 +90353,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/50355748-7621-422b-8516-4d34b51a886d"
         }
       ],
-      "content_checked": "2026-11-25T14:47:09+00:00"
+      "content_checked": "2026-12-25T15:01:47+00:00"
     },
     "625133b4bd22479e812cd07c1d6f4c23c43fd2ffbe1806dc838ccc651c33de2d": {
       "title": "Overige vragen parkeerboetes scanauto",
@@ -91024,7 +91093,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/60a7378d-2750-4e98-99c7-7295af2d2df6"
         }
       ],
-      "content_checked": "2026-11-25T14:46:42+00:00"
+      "content_checked": "2026-12-25T15:01:12+00:00"
     },
     "6f9953f10fd357e694dac90c6fe17ff5cdbd729dc5dfbc664d4e3cffa3e4b4eb": {
       "title": "Brief inzake ontwikkelingen bedrijventerrein Gildenweg en uitbreiding Plukon",
@@ -91077,7 +91146,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/5295ee06-5f2c-4a2f-bed1-c2882303501a"
         }
       ],
-      "content_checked": "2026-11-25T14:47:19+00:00"
+      "content_checked": "2026-12-25T15:01:53+00:00"
     },
     "b6f3b9ccc3d7c9472c26d46e2688309fdd459d81f6d29c17032fd70eb2e4da03": {
       "title": "Brief verzoek verruiming openingstijden horeca tijdens WK-wedstrijden Nederlands elftal",
@@ -91110,7 +91179,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cc48bb49-7381-4431-8cba-a8994f4c88c4"
         }
       ],
-      "content_checked": "2026-11-25T14:47:42+00:00"
+      "content_checked": "2026-12-25T15:02:08+00:00"
     },
     "d0b51e269912afccb98ade04c088801f4788dedb072882d732040a78c1ebf4f8": {
       "title": "Brief behoud en ondersteuning van evenementen",
@@ -91143,7 +91212,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cc0c010e-0774-4fc0-af90-b1b8d4e707d3"
         }
       ],
-      "content_checked": "2026-11-25T14:47:43+00:00"
+      "content_checked": "2026-12-25T15:02:10+00:00"
     },
     "9c29287aae6fb4014c7cf09f3d9d750275c50e9e6c9b746028624f46d85357c8": {
       "title": "Brief aan Intermaris inzake schimmel-, vocht- en gezondheidsrisico’s woningen Venenlaan",
@@ -93137,7 +93206,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/801113ba-49c5-4fc9-bd7c-66ea81e8527c"
         }
       ],
-      "content_checked": "2026-11-25T14:48:06+00:00"
+      "content_checked": "2026-12-25T15:02:24+00:00"
     },
     "7015cf5e07c08bb94813056d868da7667393a4e02081e9aef7aa6524f1716bd3": {
       "title": "Sanitaire voorzieningen in de stad",
@@ -93178,7 +93247,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e078eaa4-9a5a-46c5-b357-a2469dc25952"
         }
       ],
-      "content_checked": "2026-11-25T14:48:09+00:00"
+      "content_checked": "2026-12-25T15:02:26+00:00"
     },
     "a0c9770a8355c0c345a70164d3860dd48a98e274b40e2468adefb64fd07dc800": {
       "title": "Kat uit de gracht 2026",
@@ -93214,7 +93283,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6b862aae-c5a4-4422-83f8-c07d8c85c719"
         }
       ],
-      "content_checked": "2026-11-25T14:48:11+00:00"
+      "content_checked": "2026-12-25T15:02:28+00:00"
     },
     "941599eeb5769905a29e04ee4573651499895730febadf08ad6083a7750c0cbe": {
       "title": "Borging continuïteit Stichting Netwerk tot herijking subsidies",
@@ -93396,7 +93465,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f6bb80a3-1178-42d1-98c4-0b86ac174357"
         }
       ],
-      "content_checked": "2026-11-25T14:48:04+00:00"
+      "content_checked": "2026-12-25T15:02:23+00:00"
     },
     "5556158ed0f1bcc6afc84d1d130e63dea9aa04c42a91b47eb4a81d2354e8772b": {
       "title": "Artikel 36 vragen elektriciteitshuis De Strip",
@@ -96721,7 +96790,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/278ff7c8-f958-4fdc-b49a-5eda461edba7"
         }
       ],
-      "content_checked": "2026-11-25T14:46:31+00:00"
+      "content_checked": "2026-12-25T15:01:08+00:00"
     },
     "01da3c2aba2a975e74787ac3d6a90a6e2a54e1093e95f7bec66eecfca0356978": {
       "title": "Artikel 36 vragen herbouw watertoren Hoorn",
@@ -96759,7 +96828,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/530c712b-bfa7-45a6-a242-29386c14031f"
         }
       ],
-      "content_checked": "2026-11-25T14:46:47+00:00"
+      "content_checked": "2026-12-25T15:01:15+00:00"
     },
     "23fdb8f40110269724bb0123f3822c458e63700adc462b6c7fbf3394b7b06b11": {
       "title": "Artikel 36 vragen cliëntondersteuners",
@@ -96797,7 +96866,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/86a8526d-68d0-4f99-b8d1-26dd46e77f0d"
         }
       ],
-      "content_checked": "2026-11-25T14:46:54+00:00"
+      "content_checked": "2026-12-25T15:01:20+00:00"
     },
     "99d52e439ad98136a3fb62d1d1b11345ef6ac9f843f747b7fbf9ef25b7fc5270": {
       "title": "Artikel 36 vragen ondergrondse afvalcontainer West",
@@ -96835,7 +96904,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e96212dd-445c-4ac2-a8a3-3996a2b0fb00"
         }
       ],
-      "content_checked": "2026-11-25T14:46:56+00:00"
+      "content_checked": "2026-12-25T15:01:22+00:00"
     },
     "7a70afb0f98b331fb9df057d457a08d64cfe69547606890eceac7a9d1ceeb2a0": {
       "title": "Artikel 36 vragen over gebruik UF-isolatieschuim en gezondheidsrisico’s",
@@ -96873,60 +96942,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/0ac8e24c-b73b-4a1a-869c-b2c47913e24c"
         }
       ],
-      "content_checked": "2026-11-25T14:46:59+00:00"
-    },
-    "695ec2945b9eb84c3f6ca6e20acbce4494fddcf3bff6e6add6b15e51f2727f03": {
-      "title": "Artikel 36 vragen uitbreiding Plukon",
-      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/f048ea58-38ab-4daf-8132-533aee8f0e96",
-      "source": "Raadsportaal",
-      "gemeente": "hoorn",
-      "first_seen": "2026-11-25T10:36:11+00:00",
-      "updated": "2026-11-25T10:36:11+00:00",
-      "last_change": null,
-      "hash": "",
-      "revisions": 1,
-      "excerpt": "Artikel 36 vragen",
-      "kind": "overzichtsitem",
-      "rapport": "Artikel 36 vragen",
-      "last_seen": "2026-12-25",
-      "report_pass": "2026-12-25T00:01:07+00:00",
-      "doc_date": "2026-02-24",
-      "doc_date_label": "registratiedatum",
-      "report_seen": true,
-      "kw_sig": "4f53cda18c2b|9b42bc1f80d4f1714e988b072cc4b5927a8b72ab2e17589d2937cc5c28da9828|Artikel 36 vragen uitbreiding Plukon|Artikel 36 vragen",
-      "missing_count": 0,
-      "text_hash": "9b42bc1f80d4f1714e988b072cc4b5927a8b72ab2e17589d2937cc5c28da9828",
-      "text_v": 2,
-      "bijlagen_titels": [
-        "Artikel 36 vragen uitbreiding Plukon",
-        "Beantwoording artikel 36 vragen Plukon",
-        "Bijlage 1 Toekomstscenario's Gildenweg - Rapportage Ecorys oktober 2020",
-        "Bijlage 2 Raadsbrief ontwikkelingen bedrijventerrein Gildenweg",
-        "Bijlage 3 Participatieverslag BOPA Plukon"
-      ],
-      "bijlagen": [
-        {
-          "t": "Artikel 36 vragen uitbreiding Plukon",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fdd6be47-3075-485e-acfb-f6f5e50552dc"
-        },
-        {
-          "t": "Beantwoording artikel 36 vragen Plukon",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ea55e4e4-67a4-474d-a86d-454a10d4af17"
-        },
-        {
-          "t": "Bijlage 1 Toekomstscenario's Gildenweg - Rapportage Ecorys oktober 2020",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b07a58ee-d0e3-4fcf-9b1a-f4b9fb01176a"
-        },
-        {
-          "t": "Bijlage 2 Raadsbrief ontwikkelingen bedrijventerrein Gildenweg",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/16737c88-9c12-43f1-b06a-5fada9fcad4d"
-        },
-        {
-          "t": "Bijlage 3 Participatieverslag BOPA Plukon",
-          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e0bbdb3f-f2b5-4548-9464-87c5f5f37502"
-        }
-      ],
-      "content_checked": "2026-11-25T14:47:29+00:00"
+      "content_checked": "2026-12-25T15:01:24+00:00"
     },
     "322507b3ac3c1cee15bd0cbc48904ed06c05cea4b3b0e2a1c3eaf9a3372f7144": {
       "title": "Artikel 36 (vervolg)vragen bestuurlijke werkwijze bij aanwijzing en uitvoering containerlocaties binnenstad",
@@ -96974,7 +96990,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d5d07e1d-8b36-4f9d-b153-eec381fb7558"
         }
       ],
-      "content_checked": "2026-11-25T14:47:35+00:00"
+      "content_checked": "2026-12-25T15:02:04+00:00"
     },
     "490dadd363f95c1088c586aaf2b8c6ee1fef761ed11e750e6e03500f4376f95a": {
       "title": "Artikel 36 vragen over kunstaankoop verbouwde en nieuw deel stadhuis",
@@ -97012,7 +97028,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/24bca3a1-7fb1-4ddc-9a50-ef290bc0b82f"
         }
       ],
-      "content_checked": "2026-11-25T14:47:40+00:00"
+      "content_checked": "2026-12-25T15:02:07+00:00"
     },
     "d7fd0a66019c0bc1ce6d97bff3bffc55a637bd28062ee21f563e909b774d2103": {
       "title": "Artikel 36 vragen verkeersknip Rijnweg en herinrichting Aagje Dekenplein en Betje Wolffplein (winkelcentrum Kersenboogerd)",
@@ -97055,7 +97071,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/278be8b0-d6b0-4502-a180-f6da1bd24218"
         }
       ],
-      "content_checked": "2026-11-25T14:47:47+00:00"
+      "content_checked": "2026-12-25T15:02:12+00:00"
     },
     "9031e8124ca4e83bc81413060afea196b3d3041ea977c4c531b5fb71448c3cfd": {
       "title": "Artikel 36 vragen speeddaten voor ouderen",
@@ -97093,7 +97109,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a184eecb-f15d-4a39-9cc2-9883f846a893"
         }
       ],
-      "content_checked": "2026-11-25T14:48:01+00:00"
+      "content_checked": "2026-12-25T15:02:21+00:00"
     },
     "a5a44df4a99e0551fd4511c6a0010853274866e377ff522d58eb1636814849f7": {
       "title": "Afvalstoffenheffing",
@@ -98257,7 +98273,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:19+00:00"
+      "content_checked": "2026-12-25T15:02:29+00:00"
     },
     "f56a850943561ecb8f836449fffbd1498679d0e98a165171c3fc6cb511c2e6b0": {
       "title": "Strategische aankoop Koopvaarder 1",
@@ -98285,7 +98301,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:21+00:00"
+      "content_checked": "2026-12-25T15:02:30+00:00"
     },
     "c9a783ddd6355f95d5cd70f8ba3f1259119fe702a8c4aa07716f5f091ee472ef": {
       "title": "Mondelinge vragen over werkzaamheden in Hoorn Noord",
@@ -98313,7 +98329,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:22+00:00"
+      "content_checked": "2026-12-25T15:02:30+00:00"
     },
     "61191bfb8c41f16ebb0de301acd98ad7478bd2a961ff0d29920c311e7a17b615": {
       "title": "Wilde motie Participatie deelgebieden Hoorn-Noord Intermaris",
@@ -98341,7 +98357,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:23+00:00"
+      "content_checked": "2026-12-25T15:02:31+00:00"
     },
     "39510f060a5cfd09ac505895c4e9d67c865fc49c48af51f4237f7477a8a120c1": {
       "title": "Mondelinge vragen over safe points",
@@ -98368,7 +98384,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:24+00:00"
+      "content_checked": "2026-12-25T15:02:33+00:00"
     },
     "53c540ee692fd839a13f54184adc6b1c9b8e2a7aac6ca3d84e068746d04c9626": {
       "title": "Zienswijze Veiligheidsregio",
@@ -98396,7 +98412,7 @@
       "text_v": 2,
       "bijlagen_titels": [],
       "bijlagen": [],
-      "content_checked": "2026-11-25T14:48:25+00:00"
+      "content_checked": "2026-12-25T15:02:33+00:00"
     },
     "060922afe8705842496a7e45aaea83cdee3ef82d08e83f031da33804702ab46a": {
       "title": "Wijkpark Bangert en Oosterpolder",
@@ -99953,7 +99969,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/80504783-29fb-4f47-b69f-7ba795e47fea"
         }
       ],
-      "content_checked": "2026-11-25T14:46:17+00:00"
+      "content_checked": "2026-12-25T15:00:57+00:00"
     },
     "fdc4f35c1e0d72b0bda096db7961b837c1e1948f47cde9ceb1af272ed313d667": {
       "title": "Raadsbrief tweede cyclus Spreidingswet",
@@ -99991,7 +100007,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b34aac92-1a8c-4ea1-9495-6f7fdf25329b"
         }
       ],
-      "content_checked": "2026-11-25T14:46:22+00:00"
+      "content_checked": "2026-12-25T15:01:01+00:00"
     },
     "97b7210f9b0e600af80e98e88b38a96d35cfe9685efdb5947de56ff0a80f4309": {
       "title": "Raadbrief start uitvoering plaatsen ondergrondse containers en GFE cocons in de binnenstad",
@@ -100024,7 +100040,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bc24e032-1efc-440d-a42d-7ddb4f4b5f5c"
         }
       ],
-      "content_checked": "2026-11-25T14:46:29+00:00"
+      "content_checked": "2026-12-25T15:01:06+00:00"
     },
     "5798d6d7ee58c6c011d49d60b4703667c654194fa1ccd6a5ce7e6ecf85e758be": {
       "title": "Raadsbrief bomenkap bij herinrichting Patio, Prieel en Pergola",
@@ -100057,7 +100073,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f251ffe6-3008-4a48-8376-e588436a0897"
         }
       ],
-      "content_checked": "2026-11-25T14:46:44+00:00"
+      "content_checked": "2026-12-25T15:01:13+00:00"
     },
     "7013d138d5bd8d7ebc0e531a4f6c3b9cc2b03d7f41552a41e596e9dae5874183": {
       "title": "Raadsbrief realisatiestimulans betaalbare woningbouw",
@@ -100090,7 +100106,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/79e3340b-8e74-447a-9673-904e3f763eec"
         }
       ],
-      "content_checked": "2026-11-25T14:46:49+00:00"
+      "content_checked": "2026-12-25T15:01:17+00:00"
     },
     "60c399515f7f304809700b271e0125eb596b11faf4b0bc40142c58a6f9120c02": {
       "title": "Raadsbrief project Buitenstad",
@@ -100128,7 +100144,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/21635a6f-8104-4055-98af-1623feb6102a"
         }
       ],
-      "content_checked": "2026-11-25T14:47:02+00:00"
+      "content_checked": "2026-12-25T15:01:42+00:00"
     },
     "fe403110af961c9007dc752833352539756eff7d410511c1fe4b929fa1c37aa3": {
       "title": "Raadsbrief oplegger visie Hoornse Hoogte",
@@ -100166,7 +100182,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/307c8f0e-ef8c-4af2-92fe-03ccac8b5ad4"
         }
       ],
-      "content_checked": "2026-11-25T14:47:05+00:00"
+      "content_checked": "2026-12-25T15:01:43+00:00"
     },
     "ffec891f2fd3383ea2633f74de1b591ab6057f95dc67f8966bcaad6b2f4878b9": {
       "title": "Raadsbrief voortgang fietsbrug Holenkwartier - Provincialeweg",
@@ -100199,7 +100215,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8b597aeb-46e4-4d23-b725-fb5dcf6998a2"
         }
       ],
-      "content_checked": "2026-11-25T14:47:06+00:00"
+      "content_checked": "2026-12-25T15:01:45+00:00"
     },
     "4d87622dfae04c5ae779b1aecedb26165cc0688beeb80fafdb7275731ade0e4a": {
       "title": "Raadsbrief compensatie overbruggingsmiddelen stichting Netwerk",
@@ -100232,7 +100248,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/bdc00a38-c290-42e9-9096-a7fe9d8c911c"
         }
       ],
-      "content_checked": "2026-11-25T14:47:49+00:00"
+      "content_checked": "2026-12-25T15:02:14+00:00"
     },
     "1c3ac598e9858efb76b0ee9a43049e896b29bb3e62c59cc880934ce41b3caa8b": {
       "title": "Raadsbrief uitvoerings- en handhavingsplannen omgevingsrecht 2026",
@@ -100285,7 +100301,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/51a4faab-1f37-4889-a93d-c9d1eee9ac44"
         }
       ],
-      "content_checked": "2026-11-25T14:47:55+00:00"
+      "content_checked": "2026-12-25T15:02:18+00:00"
     },
     "35682786540fc752ac6ee943e4988efdb8069fa9fe1908eaa50172a80b2ded3a": {
       "title": "Raadsbrief beleidsregels woningdelen, kamerverhuur en woningsplitsen",
@@ -100318,7 +100334,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f96174b1-4ec8-4ad1-9c1e-3c92a0e1009b"
         }
       ],
-      "content_checked": "2026-11-25T14:48:27+00:00"
+      "content_checked": "2026-12-25T15:02:35+00:00"
     },
     "125b3115b123ff53dbef197ccb364e7dccc4c993c68c6ba186d7c27b119414e5": {
       "title": "Raadsbrief update tijdelijke noodopvang aan de Johannes Poststraat 71",
@@ -100351,7 +100367,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/25808d02-0eaa-467e-82ec-76d35490ed45"
         }
       ],
-      "content_checked": "2026-11-25T14:48:30+00:00"
+      "content_checked": "2026-12-25T15:02:36+00:00"
     },
     "b8a4d28e731f202bbee40ca5a45c5a5c7f6b0346fe0bd5823131119fa907d528": {
       "title": "Raadsbrief Vertraging Nota kapitaalgoederen 2026 - 2029",
@@ -105230,7 +105246,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f0afeed1-86e6-4a9d-b82c-0136dfe83d23"
         }
       ],
-      "content_checked": "2026-11-25T14:46:28+00:00"
+      "content_checked": "2026-12-25T15:01:05+00:00"
     },
     "60c1801692e252c812a826d732bbae7da888d4767627fed47df82c1c67ee6f0d": {
       "title": "Besluitenlijst 3 maart 2026",
@@ -105263,7 +105279,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e05292f3-4f95-443d-b8bd-cf0ef609019f"
         }
       ],
-      "content_checked": "2026-11-25T14:46:51+00:00"
+      "content_checked": "2026-12-25T15:01:18+00:00"
     },
     "3893f22850d769324a82dfc85756255aba59eadac55669efde359ca54f6766cf": {
       "title": "Besluitenlijst 24 februari 2026",
@@ -105296,7 +105312,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/55de6726-5302-4b55-a5e4-d8e81b0b8ef3"
         }
       ],
-      "content_checked": "2026-11-25T14:47:36+00:00"
+      "content_checked": "2026-12-25T15:02:05+00:00"
     },
     "7f20879df951ae1fe23a4ae14cc8e662405469a271b1bbbc812f8e3ce6afe613": {
       "title": "Besluitenlijst 17 februari 2026",
@@ -105329,7 +105345,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4bb12a76-3e66-4445-b2ce-31c468c2dc57"
         }
       ],
-      "content_checked": "2026-11-25T14:47:58+00:00"
+      "content_checked": "2026-12-25T15:02:19+00:00"
     },
     "1bfbebdd288c44d5fd4cfd6bab1c7bd10d27ed4b51fdc988ab638254ba696fdf": {
       "title": "Besluitenlijst 10 februari 2026",
@@ -125838,14 +125854,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "ok": true,
         "count": 196,
         "new": 0,
         "note": "Laatste 30 dagen: 196 van 196 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-25T14:45:44+00:00",
+        "checked": "2026-12-25T15:00:47+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -125853,7 +125869,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-26 t/m 2027-02-08 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-25T14:45:54+00:00",
+        "checked": "2026-12-25T15:00:55+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -125861,14 +125877,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-25T14:45:54+00:00",
+        "checked": "2026-12-25T15:00:56+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-25T14:45:54+00:00",
+        "checked": "2026-12-25T15:00:56+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -125883,25 +125899,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-25T14:45:54+00:00",
+        "checked": "2026-12-25T15:00:56+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-25T14:48:56+00:00",
+        "checked": "2026-12-25T15:02:45+00:00",
         "ok": true,
-        "count": 42,
+        "count": 50,
         "errors": 0,
-        "note": "42 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "50 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 15 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-25T14:48:56+00:00",
+        "checked": "2026-12-25T15:02:45+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-25T14:48:56+00:00",
+        "checked": "2026-12-25T15:02:45+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -125918,7 +125934,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -125955,7 +125971,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -125972,7 +125988,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -125986,7 +126002,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -126094,7 +126110,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -126115,7 +126131,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -126135,7 +126151,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-25T14:45:28+00:00",
+        "checked": "2026-12-25T15:00:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
