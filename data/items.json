@@ -3,6 +3,86 @@
     "hoorn"
   ],
   "items": {
+    "1b7e2fb6f9195d87f8933715db2ac05915a44ab9b0325beea34c31d5f5106335": {
+      "title": "Zouthelden aan de slag",
+      "url": "https://www.hoorn.nl/nieuws/Zouthelden-aan-de-slag.html?utm_campaign=RSSfeed",
+      "source": "Nieuws",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-23T09:30:58+00:00",
+      "updated": "2026-12-28T19:16:31+00:00",
+      "last_change": "2026-12-28T19:16:31+00:00",
+      "hash": "",
+      "revisions": 6,
+      "doc_date": "2026-12-23",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-23",
+      "last_seen": "2026-12-28",
+      "published_at": "2026-12-23T11:09+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
+      "missing_count": 0,
+      "text_hash": "35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876",
+      "content_checked": "2026-12-28T19:16:31+00:00",
+      "kw_sig": "4f53cda18c2b|35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
+      "changes": [
+        {
+          "at": "2026-12-23T21:46:01+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-24T10:01:04+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-24T16:01:15+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-28T13:15:49+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-28T19:16:31+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
     "fe3028e888a34f8c5bdf1c8cb4a29ab09db1e71e7f690d5e45739e67b5617164": {
       "title": "Hoorn trotse deelnemer om stad nog inclusiever te maken",
       "url": "https://www.hoorn.nl/nieuws/Hoorn-trotse-deelnemer-om-stad-nog-inclusiever-te-maken.html?utm_campaign=RSSfeed",
@@ -361,75 +441,6 @@
       "published_at": "2026-12-26T08:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||’Wat een kerstcadeau voor het huis!’; jonge graffiti-artiesten fleuren de muren van De Boogerd in Hoorn op|"
-    },
-    "1b7e2fb6f9195d87f8933715db2ac05915a44ab9b0325beea34c31d5f5106335": {
-      "title": "Zouthelden aan de slag",
-      "url": "https://www.hoorn.nl/nieuws/Zouthelden-aan-de-slag.html?utm_campaign=RSSfeed",
-      "source": "Nieuws",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-23T09:30:58+00:00",
-      "updated": "2026-12-28T13:15:49+00:00",
-      "last_change": "2026-12-28T13:15:49+00:00",
-      "hash": "",
-      "revisions": 5,
-      "doc_date": "2026-12-23",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-23",
-      "last_seen": "2026-12-28",
-      "published_at": "2026-12-23T11:09+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
-      "missing_count": 0,
-      "text_hash": "69b1d7b63d57635f2becd61aa0228b580a2913b05d7b68323216f0811bf8e8f9",
-      "content_checked": "2026-12-28T13:15:49+00:00",
-      "kw_sig": "4f53cda18c2b|69b1d7b63d57635f2becd61aa0228b580a2913b05d7b68323216f0811bf8e8f9|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
-      "changes": [
-        {
-          "at": "2026-12-23T21:46:01+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-24T10:01:04+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-24T16:01:15+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-28T13:15:49+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "c2d81d3a804c085cae284613ac8008a38ec98e9b3cc48d7751642d0360a1289e": {
       "title": "Geen treinen tussen Heerhugowaard en Hoorn na aanrijding met persoon bij Obdam",
@@ -11027,7 +11038,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4445aae2-1580-474a-9692-9bc6dc6c8ec7"
         }
       ],
-      "content_checked": "2026-12-21T19:02:51+00:00",
+      "content_checked": "2026-12-28T19:16:12+00:00",
       "kw_sig": "4f53cda18c2b|51e772c65929078ad0b097c7a67611034eb10065e9573188f078c6ea8a1dbc17|Artikel 36 vragen natuurbegraafplaats Zuiderveld IIII|Artikel 36 vragen",
       "report_pass": "2026-12-28T00:01:13+00:00",
       "changes": [
@@ -26885,7 +26896,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "9d246e127df4ce2d34f69ce420a5b7bf93328ea9738545efae9e02127343815b",
-      "content_checked": "2026-12-27T19:15:55+00:00",
+      "content_checked": "2026-12-28T19:16:21+00:00",
       "kw_sig": "4f53cda18c2b|9d246e127df4ce2d34f69ce420a5b7bf93328ea9738545efae9e02127343815b|Bijlage 7 - Financiële consequenties raadsvergadering|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 1 andere vergadering(en)"
     },
     "8d43e3693abd89f0e4bfa059d50cf94863762491f3a54737bcc06219522d4e63": {
@@ -27573,7 +27584,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.5 Verordening Afvalstoffenheffing 2027 · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "7a12035875b86529c4e1a26f174f58c01c28b93b970cbdd66b471f630f885a66",
-      "content_checked": "2026-12-27T19:15:58+00:00",
+      "content_checked": "2026-12-28T19:16:25+00:00",
       "kw_sig": "4f53cda18c2b|7a12035875b86529c4e1a26f174f58c01c28b93b970cbdd66b471f630f885a66|Commissieadvies Verordening Afvalstoffenheffing 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.5 Verordening Afvalstoffenheffing 2027 · ook in 1 andere vergadering(en)"
     },
     "22edb0df30c9dc5204a69821c51b4281472d44e54f80d6d53d008bf17326196c": {
@@ -27608,7 +27619,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.6 Normenkader 2026 · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "cc3c80d07f5c9dd61c4403416c45e5bce136c2c5859cdb209a110a5955946042",
-      "content_checked": "2026-12-27T19:16:00+00:00",
+      "content_checked": "2026-12-28T19:16:27+00:00",
       "kw_sig": "4f53cda18c2b|cc3c80d07f5c9dd61c4403416c45e5bce136c2c5859cdb209a110a5955946042|Commissieadvies Normenkader 2026|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.6 Normenkader 2026 · ook in 1 andere vergadering(en)"
     },
     "796d0525f7c9609cb86a146819be1958f6c5dfec54e4b43f576027c6d153294b": {
@@ -27648,7 +27659,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Najaarsbijstelling 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "2b9cf00db499f43ac5bb7448cb5478e27c5513a009e543f49a5008f849df4a45",
-      "content_checked": "2026-12-27T19:16:02+00:00",
+      "content_checked": "2026-12-28T19:16:29+00:00",
       "kw_sig": "4f53cda18c2b|2b9cf00db499f43ac5bb7448cb5478e27c5513a009e543f49a5008f849df4a45|Commissieadvies Najaarsbijstelling 2026|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.7 Najaarsbijstelling 2026 · ook in 2 andere vergadering(en)"
     },
     "2a26d639b0a8cfa594ea3bfd98f39a9b4577773c03e0be5296fc0effe768f70a": {
@@ -40559,7 +40570,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.4 Ontwikkelperspectief NHN · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "51a3c5a4426433814682d7c0b23e768ea7b8afb92fd555327d7f1015cf011560",
-      "content_checked": "2026-12-27T19:01:49+00:00",
+      "content_checked": "2026-12-28T19:16:19+00:00",
       "kw_sig": "4f53cda18c2b|51a3c5a4426433814682d7c0b23e768ea7b8afb92fd555327d7f1015cf011560|Collegebrief Ontwikkelperspectief NHN aangepast|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.4 Ontwikkelperspectief NHN · ook in 1 andere vergadering(en)"
     },
     "d0fa3f0499e2a94283cb234e92a7323945091ac449c3ca94aee4e15bef2fe6ed": {
@@ -40594,7 +40605,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.4 Ontwikkelperspectief NHN · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "5f5a79ae25342b36ec853b802ec186bcbd1c86c4394b7b144c1e94d29085e8e4",
-      "content_checked": "2026-12-27T19:01:50+00:00",
+      "content_checked": "2026-12-28T19:16:20+00:00",
       "kw_sig": "4f53cda18c2b|5f5a79ae25342b36ec853b802ec186bcbd1c86c4394b7b144c1e94d29085e8e4|Beantwoording technische vragen Ontwikkelperspectief NHN|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.4 Ontwikkelperspectief NHN · ook in 1 andere vergadering(en)"
     },
     "46e227b80089d636781bc08edaa745ae235b9c73f408ac5880be547af1f63a9e": {
@@ -40634,7 +40645,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "83661c75ead8f5f4f5c653c38f3f700f0acb1e8cf5638fce2b5f787a7cc1987f",
-      "content_checked": "2026-12-27T19:15:57+00:00",
+      "content_checked": "2026-12-28T19:16:21+00:00",
       "kw_sig": "4f53cda18c2b|83661c75ead8f5f4f5c653c38f3f700f0acb1e8cf5638fce2b5f787a7cc1987f|Raadsvoorstel verzameloverzicht raadsvergadering 10 december 2026|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "7f5e7cb377a0ae14342cbc7eb0ed6df2594491e26d93c1b37ff7e724bd348402": {
@@ -40674,7 +40685,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4f1c2878b4b8326e41ccd7a503e40eb45fd48516d8f4f3e3e2300180739e6c67",
-      "content_checked": "2026-12-27T19:15:57+00:00",
+      "content_checked": "2026-12-28T19:16:23+00:00",
       "kw_sig": "4f53cda18c2b|4f1c2878b4b8326e41ccd7a503e40eb45fd48516d8f4f3e3e2300180739e6c67|Raadsbesluit verzameloverzicht raadsvergadering 10 december 2026|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "content_error": "401 Client Error: Unauthorized for url: https://hoorn.bestuurlijkeinformatie.nl/Document/View/089a9770-f035-4ca9-9e3e-40"
     },
@@ -40715,7 +40726,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4faca23ca7efd46b4ba6717722d76a9e0fe250c1530c94f60707ac869cab6cd3",
-      "content_checked": "2026-12-27T19:15:59+00:00",
+      "content_checked": "2026-12-28T19:16:25+00:00",
       "kw_sig": "4f53cda18c2b|4faca23ca7efd46b4ba6717722d76a9e0fe250c1530c94f60707ac869cab6cd3|Leeswijzer Verzameloverzicht raad 10 december 2026|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "9a5974caf6a819d5c55605f805851e0645cf43f80935e5689e727b78233741dc": {
@@ -40755,7 +40766,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d7d989013e13d6bc43c15b571b9da7b02ed5875b2d5918f15e075485b0b734e4",
-      "content_checked": "2026-12-27T19:15:59+00:00",
+      "content_checked": "2026-12-28T19:16:27+00:00",
       "kw_sig": "4f53cda18c2b|d7d989013e13d6bc43c15b571b9da7b02ed5875b2d5918f15e075485b0b734e4|Bijlage 1 - 510 201 BW evaluatie inburgering|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "fa6064d45480cc5933dd61a46bf36e3bbfd1e6efe648a6d1bcb15e772756c834": {
@@ -40795,7 +40806,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "f0f8ffe6d3b5027f0729b5b63b020738e3dda9b049c4b014669466017b6b2066",
-      "content_checked": "2026-12-27T19:16:00+00:00",
+      "content_checked": "2026-12-28T19:16:28+00:00",
       "kw_sig": "4f53cda18c2b|f0f8ffe6d3b5027f0729b5b63b020738e3dda9b049c4b014669466017b6b2066|Bijlage 2 - BW Doorstroomloc.Lageweg|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "5021074fa624d08abe07de0564e307fe2566b99484d2789d53a5109b95221991": {
@@ -40835,7 +40846,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "da6b03d28bc4f8af66e1f56f0af26e4d931ca1171f8d2f8db489ebd93f034418",
-      "content_checked": "2026-12-27T19:16:01+00:00",
+      "content_checked": "2026-12-28T19:16:28+00:00",
       "kw_sig": "4f53cda18c2b|da6b03d28bc4f8af66e1f56f0af26e4d931ca1171f8d2f8db489ebd93f034418|Bijlage 3 - BW Verordening Parkeerbelasting 2027|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "0bf1c81cb33eb708dcd6661aca4ff1af0325e0e1ff1ad267d38698388ec7c0cc": {
@@ -40875,7 +40886,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "763377142b3ba6e6b29751c7e1c737a27675c125cbd1744aa970140bec017932",
-      "content_checked": "2026-12-27T19:16:02+00:00",
+      "content_checked": "2026-12-28T19:16:30+00:00",
       "kw_sig": "4f53cda18c2b|763377142b3ba6e6b29751c7e1c737a27675c125cbd1744aa970140bec017932|Bijlage 4 - Tussentijdse rapportage grondzaken|Gemeenteraad donderdag 10 december 2026 · agendapunt 9.8 Verzameloverzicht raadsvergadering 10 december 2026 · ook in 2 andere vergadering(en)"
     },
     "88e3958d7feeb1b21e856eaf7d718c55899b6a93d88e24199466cf86e6eea468": {
@@ -96012,7 +96023,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d9155af7-bc1c-4024-aa3a-f63f6d9c7a86"
         }
       ],
-      "content_checked": "2026-12-21T19:02:27+00:00"
+      "content_checked": "2026-12-28T19:16:06+00:00"
     },
     "eedf7c90af143e50a2363ba54f740cd0001f17d2845c120fdc3cf8f4f5077dd7": {
       "title": "Artikel 36 vragen tussentijdse verbouwing Albert Heijn Van Dedemstraat en de financiële risico’s voor de grondexploitatie (Grex) Poort van Hoorn",
@@ -103463,7 +103474,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/b4e27ff8-c1a2-49d4-b5f4-2637f44c100e"
         }
       ],
-      "content_checked": "2026-12-21T19:02:29+00:00"
+      "content_checked": "2026-12-28T19:16:09+00:00"
     },
     "3de955cd2996e1cdc007e1e122ac11f2e37f1c3f7d0df29025079d662ca8cd97": {
       "title": "Raadsbrief meer tijd voor herijking subsidies",
@@ -103496,7 +103507,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9715b8f5-024e-4f5c-88da-1bbd966d86cd"
         }
       ],
-      "content_checked": "2026-12-21T19:02:32+00:00"
+      "content_checked": "2026-12-28T19:16:10+00:00"
     },
     "52720caaaa16a9dc904abeda4913258a67af796e221879a1f6556b6804119821": {
       "title": "Raadsbrief Septembercirculaire",
@@ -115747,7 +115758,7 @@
       "kw_sig": "4f53cda18c2b||Werkversie Begroting 2027 ( aangepaste versie)|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Werkversie Begroting 2027 ( aangepaste versie).pdf\"; filename*=UTF-8''Werkversie%20Begroting%202027%20%28%20aangepaste%20versie%29.pdf|04038152d7ce484b905d020b3836bc917b32c419124bd8ec4fddc92566ae7b35",
-      "content_checked": "2026-12-27T19:01:43+00:00"
+      "content_checked": "2026-12-28T19:16:14+00:00"
     },
     "56c9fbce5550792fa0e0c83ea543a7cffb9c74aa6900eee87214edc219206204": {
       "title": "Ontwikkelingen en beleidsaccenten Begroting 2027",
@@ -115777,7 +115788,7 @@
       "kw_sig": "4f53cda18c2b|2a6770db54ba8ec0aaa5202a224b2f550682eba2ec7fe7c87ac1edd09378b244|Ontwikkelingen en beleidsaccenten Begroting 2027|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "2a6770db54ba8ec0aaa5202a224b2f550682eba2ec7fe7c87ac1edd09378b244",
-      "content_checked": "2026-12-27T19:01:45+00:00"
+      "content_checked": "2026-12-28T19:16:16+00:00"
     },
     "bb7361cc083fcfb2b2774b60180849c0750070b30b61a6078084d8d44fa3fd0b": {
       "title": "Technische vragen HvH",
@@ -115807,7 +115818,7 @@
       "kw_sig": "4f53cda18c2b|5984dd3eb0ac0a52bd2ec4712d78ee8aefafa229badb43a5200241a62454d1b2|Technische vragen HvH|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "5984dd3eb0ac0a52bd2ec4712d78ee8aefafa229badb43a5200241a62454d1b2",
-      "content_checked": "2026-12-27T19:01:46+00:00"
+      "content_checked": "2026-12-28T19:16:16+00:00"
     },
     "4c066789c91e07a1528629f53a06fff3efae996b866729a648e974ee5330b50b": {
       "title": "Technische vragen FvD",
@@ -115837,7 +115848,7 @@
       "kw_sig": "4f53cda18c2b|b64539577a72bf7c1897430ed6c537bdf6861a8e41c3f7591e03c7c382e783cb|Technische vragen FvD|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "b64539577a72bf7c1897430ed6c537bdf6861a8e41c3f7591e03c7c382e783cb",
-      "content_checked": "2026-12-27T19:01:46+00:00"
+      "content_checked": "2026-12-28T19:16:17+00:00"
     },
     "b53e5448114d6815e0540e5864294c11c9ccc7f83ffe6cdbb102ec5628d47b43": {
       "title": "Technische vragen EénHoorn",
@@ -115867,7 +115878,7 @@
       "kw_sig": "4f53cda18c2b|168f528e6bffc783257f66605d17b2849f71c82aca0d4d03abaf2b8766b415f7|Technische vragen EénHoorn|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "168f528e6bffc783257f66605d17b2849f71c82aca0d4d03abaf2b8766b415f7",
-      "content_checked": "2026-12-27T19:01:47+00:00"
+      "content_checked": "2026-12-28T19:16:17+00:00"
     },
     "896162759b704aefbe9c322ca929393756532551eee4597d7c66db96c137d92a": {
       "title": "Technische vragen D66",
@@ -115897,7 +115908,7 @@
       "kw_sig": "4f53cda18c2b|1288c64f28ace3ab522303b6f155620b0e2a014fe5bddf97b9124e0855805436|Technische vragen D66|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "1288c64f28ace3ab522303b6f155620b0e2a014fe5bddf97b9124e0855805436",
-      "content_checked": "2026-12-27T19:01:47+00:00"
+      "content_checked": "2026-12-28T19:16:18+00:00"
     },
     "14793726b3124fa152c535a109a63eb4a861ab51976e43de418b880bbf7a9d5f": {
       "title": "Technische vragen Hoorn Lokaal",
@@ -115927,7 +115938,7 @@
       "kw_sig": "4f53cda18c2b|ce442f86633c2bed68f4cdd590306801a675f9a90b8aab6725647fab6455cf4c|Technische vragen Hoorn Lokaal|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "ce442f86633c2bed68f4cdd590306801a675f9a90b8aab6725647fab6455cf4c",
-      "content_checked": "2026-12-27T19:01:48+00:00"
+      "content_checked": "2026-12-28T19:16:18+00:00"
     },
     "f66bbe48d14b28567609990b7ccd45bceef87a43f6c3a8d735214fbf2a1c4ba7": {
       "title": "Technische vragen Hoorn Centraal",
@@ -115957,7 +115968,7 @@
       "kw_sig": "4f53cda18c2b|2d03acceafaf71d234fcad4079db621f0aa81793b4b5089dc43978f6a85c7a5c|Technische vragen Hoorn Centraal|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "2d03acceafaf71d234fcad4079db621f0aa81793b4b5089dc43978f6a85c7a5c",
-      "content_checked": "2026-12-27T19:01:49+00:00"
+      "content_checked": "2026-12-28T19:16:19+00:00"
     },
     "0a8694cb192664f821a9e2f5fddc705b20a808180d1b5eae50d5c20cef18161f": {
       "title": "Technische vragen PRO",
@@ -115987,7 +115998,7 @@
       "kw_sig": "4f53cda18c2b|2a7d0c001eccd02a70a96f4b661ffe0aca88e51c97d2c3ed2d90812435351104|Technische vragen PRO|Gemeenteraad dinsdag 10 november 2026 · agendapunt 2.1 Programmabegroting 2027 vaststellen",
       "missing_count": 0,
       "text_hash": "2a7d0c001eccd02a70a96f4b661ffe0aca88e51c97d2c3ed2d90812435351104",
-      "content_checked": "2026-12-27T19:01:51+00:00"
+      "content_checked": "2026-12-28T19:16:20+00:00"
     },
     "955f74b7c16fd780929ac8698d84a6c4eccb8642457b2ff007c693d37755fe6f": {
       "title": "Technische vragen Sociaal Hoorn/Team Tonnaer",
@@ -127801,14 +127812,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "ok": true,
         "count": 183,
         "new": 0,
         "note": "Laatste 30 dagen: 183 van 183 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T19:00:47+00:00",
+        "checked": "2026-12-28T19:15:53+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -127816,7 +127827,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-29 t/m 2027-02-11 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:01+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -127824,14 +127835,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:02+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:02+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -127846,25 +127857,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:02+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-28T19:00:56+00:00",
-        "ok": true,
-        "count": 0,
-        "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1255 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2026-12-28T19:16:31+00:00",
+        "ok": false,
+        "count": 26,
+        "errors": 1,
+        "note": "26 documenten gecontroleerd (20 pdf), 1255 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:31+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-28T19:00:56+00:00",
+        "checked": "2026-12-28T19:16:31+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -127881,7 +127892,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -127918,7 +127929,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -127935,7 +127946,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -127949,7 +127960,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -128057,7 +128068,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -128078,7 +128089,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -128098,7 +128109,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-28T19:00:36+00:00",
+        "checked": "2026-12-28T19:15:40+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -128214,7 +128225,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-28T18:45:46+00:00"
+      "hoorn": "2026-12-28T19:15:41+00:00"
     },
     "reports": {
       "hoorn": {
