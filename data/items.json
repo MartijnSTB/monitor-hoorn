@@ -3,6 +3,108 @@
     "hoorn"
   ],
   "items": {
+    "8415d4a0be3d331b17dc2a0f18596ad5ec15d9425193baeb29a3b8030a88a043": {
+      "title": "Weeshuistuin 7 en 9 INGEDIENDE AANVRAAG OMGEVINGSVERGUNNING",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-607599.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-28T08:30:36+00:00",
+      "updated": "2026-12-28T08:30:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-28",
+      "geo": [
+        52.642,
+        5.061322
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-28",
+        "issued": null,
+        "date": "2026-12-28"
+      },
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Weeshuistuin 7 te Hoorn",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28",
+      "published_at_tried": true,
+      "published_at": "2026-12-28T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Weeshuistuin 7 en 9 INGEDIENDE AANVRAAG OMGEVINGSVERGUNNING|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28"
+    },
+    "53ab27a4a0d0550a55eeaccbde0463899b822bc587e9f56bb2b9c5bc0528722e": {
+      "title": "Dijkgraaf 67 VERLEENDE OMGEVINGSVERGUNNING reguliere procedure",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-607360.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-28T08:30:36+00:00",
+      "updated": "2026-12-28T08:30:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-28",
+      "geo": [
+        52.676347,
+        5.084779
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-28",
+        "issued": null,
+        "date": "2026-12-28"
+      },
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "Dijkgraaf 67 te Zwaag",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28",
+      "published_at_tried": true,
+      "published_at": "2026-12-28T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Dijkgraaf 67 VERLEENDE OMGEVINGSVERGUNNING reguliere procedure|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28"
+    },
+    "18e4e65731fd3d798b698675523fcabae6b23c0a72ecada0fe317f117ac41af9": {
+      "title": "Corry Tendelooweg 1 en 1A t/m 1H, 2 en 2A t/m 2H, 3 en 3A t/m 3C, 4 en 4A t/m 4C, 800, 900 VERLEENDE OMGEVINGSVERGUNNING reguliere procedure",
+      "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-607446.html",
+      "source": "Officiele bekendmakingen (KOOP)",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-28T08:30:36+00:00",
+      "updated": "2026-12-28T08:30:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "koop_version": "1|2026-12-28",
+      "geo": [
+        52.679494,
+        5.079734
+      ],
+      "geo_src": "KOOP",
+      "koop_dates": {
+        "available": "2026-12-28",
+        "issued": null,
+        "date": "2026-12-28"
+      },
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum (KOOP)",
+      "publication_date": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "koop_type": "omgevingsvergunning",
+      "locatie": "800, 900 te Zwaag",
+      "publicatie": "Gemeenteblad",
+      "excerpt": "Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28",
+      "published_at_tried": true,
+      "published_at": "2026-12-28T09:00+01:00",
+      "published_at_source": "officielebekendmakingen.nl",
+      "kw_sig": "4f53cda18c2b||Corry Tendelooweg 1 en 1A t/m 1H, 2 en 2A t/m 2H, 3 en 3A t/m 3C, 4 en 4A t/m 4C, 800, 900 VERLEENDE OMGEVINGSVERGUNNING reguliere procedure|Officiele bekendmaking; publicatiedatum (KOOP): 2026-12-28"
+    },
     "40f717018e76a73db883c9fbfc5b3bf925656e2ea243b5f75a9791f0e1df0686": {
       "title": "Verordening op de heffing en invordering van Leges Fysieke Leefomgeving en Omgevingsvergunning gemeente Hoorn 2027",
       "url": "https://zoek.officielebekendmakingen.nl/gmb-2026-589475.html",
@@ -7175,7 +7277,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/1fa10674-f29d-45d0-8f86-4d77e68d3468"
         }
       ],
-      "content_checked": "2026-12-28T02:16:27+00:00",
+      "content_checked": "2026-12-28T08:31:07+00:00",
       "kw_sig": "4f53cda18c2b|ba2179faa0258c1471bb58648169b86cc2f499aa393700f61eb3269be3d188e7|Artikel 36 vragen schietincident Zwaag|Artikel 36 vragen",
       "report_pass": "2026-12-28T00:01:13+00:00"
     },
@@ -15315,7 +15417,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ea3492d2-5044-4256-a95d-e8602f3607e4"
         }
       ],
-      "content_checked": "2026-12-28T02:16:29+00:00",
+      "content_checked": "2026-12-28T08:31:09+00:00",
       "kw_sig": "4f53cda18c2b|1034e02852d22b6171cbc0c7caaf90a01a91eabe9f69e66198e283adbfdf3e05|Artikel 36 vragen verkeersveiligheid en bereikbaarheid Patio, Prieel, Pergola, Geulweg en Amstelweg|Artikel 36 vragen",
       "report_pass": "2026-12-28T00:01:13+00:00"
     },
@@ -127153,14 +127255,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "ok": true,
-        "count": 180,
-        "new": 18,
-        "note": "Laatste 30 dagen: 180 van 180 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "count": 183,
+        "new": 3,
+        "note": "Laatste 30 dagen: 183 van 183 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T08:15:44+00:00",
+        "checked": "2026-12-28T08:30:52+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -127168,7 +127270,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-29 t/m 2027-02-11 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-28T08:15:58+00:00",
+        "checked": "2026-12-28T08:31:02+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -127176,14 +127278,14 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-28T08:15:59+00:00",
+        "checked": "2026-12-28T08:31:03+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-28T08:15:59+00:00",
+        "checked": "2026-12-28T08:31:03+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
@@ -127198,25 +127300,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-28T08:15:59+00:00",
+        "checked": "2026-12-28T08:31:03+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-28T08:16:21+00:00",
+        "checked": "2026-12-28T08:31:09+00:00",
         "ok": true,
-        "count": 0,
+        "count": 2,
         "errors": 0,
-        "note": "0 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "2 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-28T08:16:21+00:00",
+        "checked": "2026-12-28T08:31:09+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-28T08:16:21+00:00",
+        "checked": "2026-12-28T08:31:09+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -127233,7 +127335,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -127270,7 +127372,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -127287,7 +127389,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -127301,7 +127403,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -127409,7 +127511,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -127430,7 +127532,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -127450,7 +127552,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-28T08:15:27+00:00",
+        "checked": "2026-12-28T08:30:36+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
