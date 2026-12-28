@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "ae47103bbfe40b4e342f7a1b7182a30714ea8f038251396696fda45a94472e50": {
+      "title": "UITagenda: Activiteiten voor groepen op 28 december 2026 in Hoorn - Pagina 2",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IeWdXRXRtbnNWRHZCM3ZDZFhMUmZxNURaYkhKOVdnSV84Q2VIakR5V2RnTC1TQmdCUUlfRDVoc0FuRm83Z3hzWDZ4VWJUY3dlaW5LZksyZzFkS09BLW1sdm80NmZWX3FITjBGbUUtdGhySm1aelViQnRwMmVMLTg?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-28T00:46:48+00:00",
+      "updated": "2026-12-28T00:46:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-28",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:13+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Activiteiten voor groepen op 28 december 2026 in Hoorn - Pagina 2|"
+    },
+    "ed362ab9c65e8ad1295354d91f05b6076ba93f219d8cea5f6784a771b7715bdd": {
+      "title": "Vermist meisje 15 jaar Hoorn gezocht",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTU0tZE90YTJRQU1WNElXV0lNZDVHMHdIZDl2Q09Sc2ZPR2xQTDdXWmtDcy0wRnRFRC1hVFNxaUsxX0xNOFRxM2t4MWdJNFdHRHdiVTVfTFFaUXQtbWNxZUJ1TFNpampNYktmTThXZlhhQ0N6aURzbUV0MHBfTUVGNjdyRE5wYkE?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-28T00:46:48+00:00",
+      "updated": "2026-12-28T00:46:48+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112Meldkamer.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-28",
+      "doc_date": "2026-12-27",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-27T21:57+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Vermist meisje 15 jaar Hoorn gezocht|"
+    },
     "9877c0111545350cbb64e716830197a748df3fb451777c97c86c527627d28981": {
       "title": "Lezing in Hoorn over de droom van Martin Luther King",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDBsUjFvQ1Q4THlyLTUwbVZ6Q2JSN2c4cnE2d2pMSS03cV9xU3VlbVljSER6eG52NTZqRHZTZFpLaGQ5azFSOXRjZGtlZzRaWkVXNk44VnhlVldCUUZnc2h3SWl5ZnVsekxKZFVWUVlUNXNqTUJBUmpRQjE4SFhFamsxektISEIxUTB0NVhReU1QT2tGTUVN?oc=5",
@@ -16,7 +56,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-27T18:14+01:00",
@@ -36,7 +76,7 @@
       "kind": "media",
       "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-27T17:59+01:00",
@@ -54,9 +94,9 @@
       "hash": "",
       "revisions": 1,
       "kind": "media",
-      "media_bron": "www.rodi.nl",
+      "media_bron": "Rodi.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-27T17:29+01:00",
@@ -96,7 +136,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-27T09:01+01:00",
@@ -260,7 +300,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T16:59+01:00",
@@ -280,7 +320,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T12:53+01:00",
@@ -300,7 +340,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T12:53+01:00",
@@ -320,7 +360,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T12:16+01:00",
@@ -340,7 +380,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T12:53+01:00",
@@ -360,7 +400,7 @@
       "kind": "media",
       "media_bron": "112Meldkamer.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T11:48+01:00",
@@ -380,10 +420,10 @@
       "kind": "media",
       "media_bron": "NH Nieuws",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-26T12:00+01:00",
+      "published_at": "2026-12-26T03:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||6 doden binnen 14 dagen: horrormaand september dompelt Hoorn in rouw|"
     },
@@ -420,7 +460,7 @@
       "kind": "media",
       "media_bron": "Hoornsdagblad.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T08:28+01:00",
@@ -520,7 +560,7 @@
       "kind": "media",
       "media_bron": "DagjeWeg",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-26",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-26T06:27+01:00",
@@ -580,7 +620,7 @@
       "kind": "media",
       "media_bron": "VoetbalPrimeur",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T22:12+01:00",
@@ -600,7 +640,7 @@
       "kind": "media",
       "media_bron": "Head Topics",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T23:18+01:00",
@@ -620,7 +660,7 @@
       "kind": "media",
       "media_bron": "Headliner.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T22:17+01:00",
@@ -660,7 +700,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T19:11+01:00",
@@ -680,7 +720,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "tekst",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T19:11+01:00",
@@ -720,7 +760,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T17:19+01:00",
@@ -928,7 +968,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T16:00+01:00",
@@ -948,7 +988,7 @@
       "kind": "media",
       "media_bron": "Theater.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-27",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-27T15:35+01:00",
@@ -968,7 +1008,7 @@
       "kind": "media",
       "media_bron": "OnsWestfriesland",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T12:57+01:00",
@@ -988,7 +1028,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T14:00+01:00",
@@ -1008,7 +1048,7 @@
       "kind": "media",
       "media_bron": "AD.nl",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T09:00+01:00",
@@ -1028,7 +1068,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T08:41+01:00",
@@ -1068,7 +1108,7 @@
       "kind": "media",
       "media_bron": "112WestFriesland.nl",
       "media_match": "tekst",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T06:20+01:00",
@@ -1784,7 +1824,7 @@
       "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
       "missing_count": 0,
       "text_hash": "35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876",
-      "content_checked": "2026-12-27T18:31:22+00:00",
+      "content_checked": "2026-12-28T00:46:54+00:00",
       "kw_sig": "4f53cda18c2b|35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
       "changes": [
         {
@@ -2000,7 +2040,7 @@
       "kind": "media",
       "media_bron": "Noordhollands Dagblad",
       "media_match": "kop",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "doc_date": "2026-12-25",
       "doc_date_label": "publicatiedatum",
       "published_at": "2026-12-25T05:57+01:00",
@@ -126552,14 +126592,12 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-28T00:30:33+00:00",
-        "ok": true,
-        "count": 162,
-        "new": 0,
-        "note": "Laatste 30 dagen: 162 van 162 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "checked": "2026-12-28T00:46:26+00:00",
+        "ok": false,
+        "error": "504 Server Error: Gateway Time-out for url: https://repository.overheid.nl/sru?operation=searchRetrieve&version=2.0&query=c.product-area%3D%3D%22officielepublicaties%22+AND+dt.creator%3D%3D%22Hoorn%22+AND+dt.available%3E%3D2026-11-28&maximumRecords=1"
       },
       "Raadsstukken": {
-        "checked": "2026-12-28T00:30:49+00:00",
+        "checked": "2026-12-28T00:46:39+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -126567,7 +126605,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-29 t/m 2027-02-11 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-28T00:31:05+00:00",
+        "checked": "2026-12-28T00:46:47+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -126575,21 +126613,23 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-28T00:31:05+00:00",
+        "checked": "2026-12-28T00:46:48+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-28T00:31:05+00:00",
+        "checked": "2026-12-28T00:46:50+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 29,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-27T23:46:15+00:00",
+        "checked": "2026-12-28T00:46:53+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -126597,25 +126637,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-28T00:31:05+00:00",
+        "checked": "2026-12-28T00:46:53+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-28T00:31:19+00:00",
+        "checked": "2026-12-28T00:46:54+00:00",
         "ok": true,
-        "count": 6,
+        "count": 1,
         "errors": 0,
-        "note": "6 documenten gecontroleerd (6 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "1 documenten gecontroleerd (0 pdf), 1254 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-28T00:31:19+00:00",
+        "checked": "2026-12-28T00:46:54+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-28T00:31:19+00:00",
+        "checked": "2026-12-28T00:46:54+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -126632,7 +126672,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -126669,7 +126709,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -126686,7 +126726,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -126700,7 +126740,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -126808,7 +126848,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -126829,7 +126869,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -126849,7 +126889,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-28T00:30:33+00:00",
+        "checked": "2026-12-28T00:46:26+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -126965,7 +127005,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-28T00:15:50+00:00"
+      "hoorn": "2026-12-28T00:46:27+00:00"
     },
     "reports": {
       "hoorn": {
@@ -127232,7 +127272,7 @@
       "pause_until": "2026-12-28T00:46:16+00:00"
     },
     "elders": {
-      "woo": "2026-12-27T23:46:11+00:00"
+      "woo": "2026-12-28T00:46:50+00:00"
     },
     "termijn_v1": true,
     "keywords": {
