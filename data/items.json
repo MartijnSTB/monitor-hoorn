@@ -3,6 +3,621 @@
     "hoorn"
   ],
   "items": {
+    "eb01faefead0fb1ffbd12211c0b32efc48265e97f86a0104c4ac2921091745f7": {
+      "title": "Sportbedrijf Hoorn B.V. officieel opgericht",
+      "url": "https://www.hoorn.nl/nieuws/Sportbedrijf-Hoorn-B-V-officieel-opgericht.html?utm_campaign=RSSfeed",
+      "source": "Nieuws",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-18T10:32:18+00:00",
+      "updated": "2026-12-29T12:23:14+00:00",
+      "last_change": "2026-12-29T12:23:14+00:00",
+      "hash": "",
+      "revisions": 11,
+      "doc_date": "2026-12-18",
+      "doc_date_label": "publicatiedatum",
+      "publication_date": "2026-12-18",
+      "last_seen": "2026-12-29",
+      "published_at": "2026-12-18T12:19+01:00",
+      "published_at_source": "RSS-feed",
+      "excerpt": "<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
+      "missing_count": 0,
+      "text_hash": "8839140d66dd91669f90d5a0bf8e0b54c3715428ef14cd0d8fb66c6261dcdc28",
+      "content_checked": "2026-12-29T12:23:14+00:00",
+      "kw_sig": "4f53cda18c2b|8839140d66dd91669f90d5a0bf8e0b54c3715428ef14cd0d8fb66c6261dcdc28|Sportbedrijf Hoorn B.V. officieel opgericht|<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
+      "changes": [
+        {
+          "at": "2026-12-18T16:48:03+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-21T12:46:44+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-21T19:03:17+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-22T13:46:20+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-22T20:01:50+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-23T08:16:28+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-23T20:46:30+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-24T09:15:58+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        },
+        {
+          "at": "2026-12-24T15:16:02+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
+          "added": [],
+          "removed": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ]
+        },
+        {
+          "at": "2026-12-29T12:23:14+00:00",
+          "type": "Tekst gewijzigd",
+          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
+          "added": [
+            "Gemeente Hoorn",
+            "×",
+            "Welkom bij de gemeente Hoorn."
+          ],
+          "removed": []
+        }
+      ],
+      "change_type": "Tekst gewijzigd"
+    },
+    "23e178a5141acd35982cbbf9f2cf049146cabddfd1b2f260a8864eec7bf39346": {
+      "title": "Blockeniers presenteren nieuwe jeugdprins of prinses in Het Gouden Hoofd in Blokker",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmhOa2hIclNyOVNBUXBTTERGUDA1OGpfa2paVUU1MGZmNVBBV0g3cFZsNUVCaHFnRkhHQ2JaeHlLY3g1c2JHbVNqZTM4aDdxVG8ycTlqSDJMZWZOclNqUEtwWk55anFRU2JqNndEWlJFTEtOckE0VjlIYmVXb1gtZEltZThzV1FtZkI2WWdPODVYVE1kUlVjMVo2UW9jUlQyM0l0akZUeXNiMlM1elVDSlNlNmgtR29WTUhXcGRHWDQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:56+00:00",
+      "updated": "2026-12-29T12:22:56+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T11:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Blockeniers presenteren nieuwe jeugdprins of prinses in Het Gouden Hoofd in Blokker|"
+    },
+    "c2779859e5c747d89126f539a8b2d6d09660d763525422586a0bc1146a97bdad": {
+      "title": "Eerst plonzen, dan smullen: oliebolzwemmen in De Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbkdqMW9nOS04LV9HSUFFdmhoUmdabk9YMnp1Z2lsbk5JOG91UGJwNEE4eWt1Z19yNEVPbWdQR0o4MFkwYXZnVklUaUtUNENQb0ZLRGtxTzMzaXJHYkVoOVM5TEVIV3Q3anZ6VnBmYmV5ZFJpaHhVNnc3S0pTTFczQTBLOGNHR1lnRDg3Q29CalnSAY8BQVVfeXFMUGI3bDNIcUI2MW9YbVlSLWFoLWgtWDZ0aWdPMk1HcTdaakRLemp4N1k3V3hyYTFfbUtfRHltdlpkVWdRNU1VOUpwNUxoTFpjM0trS0Z3eFR3dXdHaGNrbDZQbzVBOGRIRXJCb3pBQWh0ZzF1bUZHQWxfdzl0cURwZ000N0Y0ejZvbEVVOEhCOEU?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Alphens.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T12:05+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Eerst plonzen, dan smullen: oliebolzwemmen in De Hoorn|"
+    },
+    "1213fedbeac70756b1821c0979c8fb0a56f14899e7fb0aa38ebd8c10c6714788": {
+      "title": "Reanimatiecursus voor 10 euro: gemeente Hoorn stelt driehonderd plekken beschikbaar",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblVIcGZNUl9MbmNQMEZZaEdkVGZ1QUo0WEk4Q1Y2YXVPTks4WkxPM2c5RVE5Z2FnLUVSYjlyUXkwVzRLNzhzRk5YWi0wR2NQek5hdDNwX2wwcThORDBPb2JCajh5b0Q1dzVzVUhkVDFLbHBZMWtDb0wyOWMwV0NBbFNIdDkxMWNwazEzUHl5N3pJSE5BU1FrTVg1akZHNkthYkNHVmt2UzVCMWZ1TTdlRHJ0eURKbF9jUWsyQS1jRQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Rodi.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T12:10+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Reanimatiecursus voor 10 euro: gemeente Hoorn stelt driehonderd plekken beschikbaar|"
+    },
+    "3fd59bd617845a83fd2983eb36213b6ce456321680a7957f032b951f29ef71f0": {
+      "title": "Fietser gewond bij aanrijding met auto op rotonde Venneweg in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWhpSGlybnRSdnhFNVhqVWJYYUhFSHpLTV9zT3pSTG94dkZSdDBRUnNRUk5veFFxNi1GU0xXcGZycmVHQnNsNko5SHBXQkt0bE5Bbk5xQ29ydWp4TXR3TUJPSG8xcWQ1dU15WC1CWjJlZGs1Nk1ZNlByOF9yMVhSbG50bHdXc2ttNmpWV1RmaUJ1VUJjN2pBS0FhTXJOQi1vM3ZUTk56T0QzZw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Hoornsdagblad.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T12:12+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Fietser gewond bij aanrijding met auto op rotonde Venneweg in Hoorn|"
+    },
+    "8901132f80f0967697413217b982b81d654135f4ae81d3d9f49687af7cca9f4f": {
+      "title": "Fietser naar ziekenhuis na aanrijding met auto op rotonde in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHBBZ2xpZGlIMWk1ejhCU0pzMm5VcFhxNTNjVmRPLUI3UVRudFNGVklOT1ZRakZTLUNWLWpqZmxHa2xxREppcEpTMUExTXpVUThFQzhpcG1waHBOc25RcTJSSXlCREp4d1c4bVZMSUFER3VjMVZjSktZSGpfMUxMbXh4UkxtRUFFSW1LOFFvQVp3Q2NteHUwNlZseTJITmhBM2FJMV95c2lsNmdNNHBMWGRCZWtoZw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T12:27+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Fietser naar ziekenhuis na aanrijding met auto op rotonde in Hoorn|"
+    },
+    "1ab3712759bbaacc7b7588c2170c5a64fdbe1c04a6b772a75a7f937f4f43c273": {
+      "title": "Fietser gewond na botsing met auto in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYkg2VTJyMFdVRFZNM215TUh2ZnBzZ0huRGtpdmJFMHpjOGJVT19DbXUyOE12WUh5Xzg1NkQ2UVhYd1Bhdi02c194RGlHNUhEb1B6UzdnUm5vNlpscXdIb2h3TWhyREdKX0tEUW5TdWxwT0oydDVieUwtM2haaC1pUGp5b25ZQ21OOURmeWhwTXR2RWNZLW00TUlEMWRlZUN1bzBkcFhXZTBoTkRqaUl4c2JXTXVmRGhfcW9UVTFyRWQ5S2NDaDhya3dSTEJoTHNaUWs1WFZOcEtsVW9OS3pMdFJScjE?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "112WestFriesland.nl",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T12:51+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Fietser gewond na botsing met auto in Hoorn|"
+    },
+    "35eeb2448490e9d9d480bb46bdf08a42fabe0d1fef420142bac131eb3bc24c21": {
+      "title": "Fietser aangereden op Venneweg in Hoorn, naar ziekenhuis gebracht",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcS1WdFpSWUE1RjEzb0xHRmdXTWtIY3lOWnVhNFQ0SklQUnNtbFktUzdBZF9oU1J4TUpoenpnR0p2Z2NuZ2pRajU1Rk1uZVpmb1J3dEU2NHpLYklaQm83bkNxX0I5QnBNR0JtTVdRc2NoSWdQQ2ZESl8tc0VETm5SWW1BZkk5V3NmVkxVOEdoTkRkLUZBN3huLVNHUlU1aHBPMzRnellXZHA1VTNvSHZqQUltWEUzckdRLW5QbTZicFhwOFJXdjFJWG9TVXh6dzdKNkE?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-29",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-29T11:41+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Fietser aangereden op Venneweg in Hoorn, naar ziekenhuis gebracht|"
+    },
+    "f7bbf95880f98ab1e622db75b7cc7d87d6102b7272c669d1bc4893fab6207135": {
+      "title": "UITagenda: Activiteiten voor families op 28 december 2026 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JbnAxVmVKaVNhMll4aVNqOEVWRFpIRHJmUzBjQ3BORWpMSzBiWld1OXRBZ21ZUkVtR0lrRklhcXNBWTRham55WTctUmVwYnVtanByckdodTBKM015bXEyTUJ2blpiN014M2c2ZXlUdlVDbGVB?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "DagjeWeg",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T02:33+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||UITagenda: Activiteiten voor families op 28 december 2026 in Hoorn|"
+    },
+    "d85c0d74c3808c21200b3794120d7cd428b9560a230b408193a8c73193ec3ecb": {
+      "title": "Raad van gemeente Hoorn stelt Verordening op de heffing en invordering van Reclamebelasting 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUjBoMXZ5WlB0ZWJqam1kaTFFZ2QzRF9QcmdLWVZ4NFpyYy1GeUFjQW1XRmtGSkt2QzFmZEZSWXlqNzdGTlVsMExXOVllbHBfRFBQNmcwVFVEb1BlMk1VNmkzYkdFdzdINFpZd3JBNGV1Sl9RM1BRaFlnekJKZ0pkT2d1Qm9fZXlrV2NvcFp1ZEdNc284MGhBa3QxQ1dGdzhYNTkxaW51NHJUdVJ0MDI1YXJrSjFIQXZsSkREUXhHVXIyYVpJVFZ1dTBfbTVuSzNYTl9qWUpkaFFaOUdDMzdFRE0zZW4?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Raad van gemeente Hoorn stelt Verordening op de heffing en invordering van Reclamebelasting 2027 vast|"
+    },
+    "93949285d829b596a80c01d5d4f443f1ec3f7c3fde37606becca321150f81ed8": {
+      "title": "Omgevingsvergunning verleend voor plaatsen dakkapel aan Dijkgraaf 67 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTkNRSktFbmEwMW1rWVFjWF9CcV9CMFpRQ1lBMVZHeXg5Y0hqQ1lKdmhLd2I1c1FZM0t1NkljVUtxUkpvVHBTd3ZleURid1NHU19MUUxDV083bktXemJFcTdsTHVPMlFrcXFQT183akptd3hWUkZ4YThXTXhYMm56b2cwZElJQnR5SHlNWThHMllsVVBweGR2U05oNGhYbWxjY0ZmZUdVNDdIQ2hiYWpBak0wb0J0MkRZX3AtVzZYZm83Qkcx?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Omgevingsvergunning verleend voor plaatsen dakkapel aan Dijkgraaf 67 in Hoorn|"
+    },
+    "2b6d76e0514bfe1d2eeb2b4b5b837ce528a570aad9c9fc3038a9c762ea9326e8": {
+      "title": "Gemeente Hoorn stelt verordening vast voor heffing en invordering van begraafplaatsrechten 2027",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVmF0bGRsT2h5a09NY3QxZjlLWHRKQ1lNeUVLbUhEcVRjQm5zQ1g0VklLMElCWjV3eUVvd1pUQ0gzcmtmMm1uelhoMzNiRjl2QmhKX09nYXVGSS1xYkhNQy13MFBva1RtRXpLaDdsY3NKOTVlZVF5cEJMMTlhTzVfZjBTUjVRMjNPU01ndHc4Z2tySFZvUXZPWHV3cDl6TTNFLXMtOFN3NlFKN3dkM1Atd050eUZ3VlAxeUg4M1pKT0JSamloeGtxUlVaTzI0YjY5c3o2bExCREI0V01T?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeente Hoorn stelt verordening vast voor heffing en invordering van begraafplaatsrechten 2027|"
+    },
+    "7825e1d75759382d6eec06de821b5063e8eb5d588062fe7f2f14ef42f6fd7b9a": {
+      "title": "Gemeenteraad Hoorn stelt Verordening op de heffing en invordering van Toeristenbelasting 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRjR5bmlvT0FZejZPVWtjOGk1SVZQQlIxR2hyckpNV0d4UnNMTE1tMjN4VnBsNHhGR0x0QjUxUzNYSkw0bnlldXlXZ210WmN6MkdhdmtiM3ZwWG5GNVdGeUxhQVJTQmtDNlV0ZlY2a3Z6dUxTOEFoanlpc3plQjk0eVpJNnUxREpLQURLYnhsZGRQZzR0Rmk1anRxZWFWV1pKYlBZX3A4TmxCa2FvX1FyZjNlU1c3M0V0N05YMjRHa2o0N2ZmRnN4ZHVFOV90bkpGd2lQODJWTUVyelRnemM4Sw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad Hoorn stelt Verordening op de heffing en invordering van Toeristenbelasting 2027 vast|"
+    },
+    "cbe87e1054cf79052cc2ea369ce97210f44584b68422ffd9c0717553e6b2271b": {
+      "title": "College van Hoorn stelt Aanwijsbesluit parkeerbelastingen 2027 voor betaald parkeren vast",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV0ZKV3RRRXNvdXNQQjZaNDBrbWtqdU4zbUEwWXVRYTlUQ3Qtbk5tcnBMU3hyTm1wSnVsYnZqMDlmTEFrdmlUdVpDMDFJS21TVjVtbk5tZHBSYk5hVWxJc3MtY2w3bWtyZVJiMTl1TzVkUmotU1A4Ulk4MnNRSmxoUU1LQnVNajNlWkdENGlGSnpwSXVQc1Jzampib3UwV2w5ak9GcHRRSllTWlFOU0ttMHg5a1JGTGctUVFnSFp3LXp1TmduS3dubjdhVGlGYUxiRGZiZQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "tekst",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||College van Hoorn stelt Aanwijsbesluit parkeerbelastingen 2027 voor betaald parkeren vast|"
+    },
+    "a73c9853efce1cc2ab23358df50a5341566be3dded8c0ef53098e39c768b2830": {
+      "title": "Gemeenteraad van Hoorn stelt Verordening Havengeld 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUWtudmxZVnRYRDNVN3g2X1JsNEg5Z2VyYXFsNlpBQWJjOUl2WnVXYmR0MHl6SFBxSlFEYlcwd0NkM0N1c0o3YS1MT3NvZDJGYUZkU3NSZkZNOXZMako0NjVlMUUtRUdVQzRmYk9QdWRxYXNnUk9zOEU0c1ljX0hidGJ5Nk9YWXROOGxRdjZYdW5fMUdkUlR5WURPZ2RZU1RXMGRKZ2ZOS0pGN01Mbnc?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "tekst",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad van Hoorn stelt Verordening Havengeld 2027 vast|"
+    },
+    "e6ccd89258e268ab4f5676d478d054273ffe2080e9cea998d5f5e0a79b45d72b": {
+      "title": "Hoorn stelt Verordening op de heffing en invordering van Riool- en Waterzorgheffing 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNnZMblktUzVpNFliNTdMSy1DYzdwWklldUk2QzQ0R3QxcXhVN3QwbTVfSVJjT2lrYzRjdjBHMEpySWxPbG84NEo2ZlNpMWRFb3RKRE02RWJESlNoaWVnb1hnb05hdTRCSGlsc1RSdHFsVkJGaENqdU9vSjlzcEk5bWk2b1BOZjg3WVdTSG9kaDZzYWlPY3NkNDN2OTVfT1c3SUpWajZNcVRkMWUxQy1WbDVtVXUwQVEwbkJwZjdBU3NLZ2J0Y1dLeHl2VklBaE5kNnhpd2lwdmo?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Hoorn stelt Verordening op de heffing en invordering van Riool- en Waterzorgheffing 2027 vast|"
+    },
+    "35c11ca29170f89363908a4bbea0a58df7c0aa6d850918a823e182eecf646181": {
+      "title": "Gemeenteraad van Hoorn stelt verordening stimuleringsregeling wonen boven en in winkels 2026 vast",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQ2pTa0lVRTdObW5uNm9ybnRJSk93NVBJUkFJUjlPSG5kRm1NRFk4OHZMZTNyNG5xSm9tZjdXM09Nb2VUUjN4aG9Ob0ZNSk0weDZxa0xsb0VpQnludW5zX1ZJWXo0UHV4RjJaY0JOaGRLY3N2bzItVzNpMnBtRHZZSjFDTER4MUNBdE11dmxNei1UaExzSmFMZDM5TWFmUlZkaURHT0V4MUFsTjEzeE15RkJqVW9SZTFLeTZNc21hMTVscG05MF9WUjRmYUFhWTZwMllfTmkzNWJ5SEFWZlQ0?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "tekst",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad van Hoorn stelt verordening stimuleringsregeling wonen boven en in winkels 2026 vast|"
+    },
+    "1cac0581c38af5cdbf962fadd4656b32bfb77c0ad1035ca3408909b8c8e9267a": {
+      "title": "Hoorn stelt Verordening op de heffing en invordering van Afvalstoffen 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOXJpdnNBQ3RZNWhSWXVCaUcyMlY3V29CYzVUc3FWd2hCMEtBejNXNHBXUGdTSzhIT0RYZ1k0aDlPVTFGRW42dlk2SE0zdUUxUWRXM1hlb0ZtV2dzdjlDMk80WHYxdzNHdTNyZHJMMEtiT0s1TDRaZFJmNURNbzJ0SE9zTDBJTzdZbFBITHpKcXBrYTJVY3pXVC0xckdISmpUbmpBU24tSVktc281bmdqRG1Tdmd2Z2hPRm9vVkgzYmpvWGVKU1FN?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Hoorn stelt Verordening op de heffing en invordering van Afvalstoffen 2027 vast|"
+    },
+    "5a985b458385e7591b9dc0fd48c810fafa884b96bda8163c78d0a898e5b3b2c1": {
+      "title": "Gemeenteraad van Hoorn stelt Verordening op de heffing en invordering van Parkeerbelastingen 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMzB5OHhlVEJWNUVTQ1hCWFhMblpnZ01FRmNBMzd4Z2Rqb3IwODdJdnA3M1lLMXYwdHI1XzRCeG5KQlJ3eVFSTVZLT3hjaTlwUU94Z3l0aV9UcUs4amJRSE1NRzFUVFlDNmRTa0s5eThjWUJTU1FlUV9wZU43bTNkdGlBZExUa3VzZF9OeDVzbWl3V3JFVWRwLTNJcnJ1OUVMNGR3d1BRSjZJS0RlSWNYTmwxNTBveGJoRGZ3ZWN4MWtULWhMeHJyVU43cS1CMkZKcmV3eDRJNzdGYlZyZlhmTmcycG5Fdw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "tekst",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad van Hoorn stelt Verordening op de heffing en invordering van Parkeerbelastingen 2027 vast|"
+    },
+    "adeab77bb669e16238b536b191df4d5121985e2a9f81bf0de803716773f1725c": {
+      "title": "Gemeenteraad Hoorn stelt kostenbesluit naheffingsaanslag parkeerbelasting 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX0RMRzhUZERaWWhHMHpWbEoxaGlyUDhCMTRCeXpobVV0YWJhWjFSUFBJejFzNXNWeG9VUHQ0VUJuZ2lZbWw2czFaMWY1OWFzYU5EUFZlOENwcHRVTGloOUFuSFE4TFY5R0RSR1YtclRzZ3pHZU1YZVBGcVpkTDlESUh1b2FfSGFVRzY5aUhTaTdJbVZRN1UxUnRxZnlSMjctQjhNMm5HV2dXM09JcWs3cktEMi1nX216OExoWmdDd2Z2ZFNYdUs1RXR5YzI?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad Hoorn stelt kostenbesluit naheffingsaanslag parkeerbelasting 2027 vast|"
+    },
+    "b3f6d917850f8d0ed3176281741f2819b894f57d013e0214a76ec19feb89094b": {
+      "title": "Gemeenteraad van Hoorn stelt verordening leges fysieke leefomgeving en omgevingsvergunning 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRU9hR0YwOFRPalJ1QVBfX2RjX0s1YWRzOWxlWWZlOUlEWUIyRHJKV3d1X2k4ejctSkhTQnVNV2dUcUZxb2poZncxamZobjRFSTNzeFB3eFVQdGoydVNzQjJ6LVJNbWkwYzAyVTJBMVJhX1lTZlFpMS1DRGxoeXRucDNHVGdaZHhQU1VxOXczTHVOb1czZnoyOUo0bmxxLUhsV1lyRHZTcHNpZDVWZ1c4bHR3bG1QbC00cE0zc2ZXSVBXODQ0SG9Zemx2WkhYTWxLamowYUREaS14SXoyU1k4MElKUQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "tekst",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad van Hoorn stelt verordening leges fysieke leefomgeving en omgevingsvergunning 2027 vast|"
+    },
+    "2855391064fb7b07a11718b20a20428e419c5a66ad740df99fb99809cbe9f786": {
+      "title": "Gemeenteraad Hoorn stelt Verordening voor heffing en invordering precariobelasting 2027 vast",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZDlicnVOV09Qd1lLY1hnMTViZHFQQXc1dnk4VGRSRGM1UnFDNGpnbURQamg0VTRBRjVJTGNIMmVsaVZZODExMG9pQ2p1YWg4ZlJBaFlZcHBIRngwVHRITXBMNURBQ2dZY1VZeGczX3pvOVYwbmZJNzVGSTE3U0h0Nkxxd1F0NUVCeGJYZ0ZGaHZ6NnVZMUtkQ1cxdjFic2VZQk5MY2Y4bmlJUXJ1ZmV2RGwxdGwyWUJxeTlwanVyOVlLX0UzalpJZlZhdU9wMVJQODlKS0dJeHM?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad Hoorn stelt Verordening voor heffing en invordering precariobelasting 2027 vast|"
+    },
+    "cb5a4d929f28154490f34e280eb4db6ce2fd4a479b8259a1a72fb178c0e68ed9": {
+      "title": "Beslistermijn aanvraag omgevingsvergunning opgeschort voor wijzigen huidige reclame aan Willemsweg 67 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ2tvNkJPUlQ1WmlvamhIcDNMRTlxYmRQV2xaVnJYZGtnSk1jSE5rbGFZMGVzalNqVDF5V0YtdldsZlc0OHE5a0ZySE9kZkdiM2gyU01TSml2LXNXVmZhTkU1a29DNjhxWXZGWldscDFUODlIR1FjWnpYWXctaW1yanhRSXNVTll4OFRLcDBodXREMktHQWV4VkNzZl8ydlBLa19fYW1lR1NuUmlRbEowWF84aVhnTk4zcXZmOXBsekhKVWppTXVHQWtSMmtQY1M0THhTMkVWZTVHT2d0MEFPWG56S3hBSGJWaDF2MWpIMS0?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Beslistermijn aanvraag omgevingsvergunning opgeschort voor wijzigen huidige reclame aan Willemsweg 67 in Hoorn|"
+    },
+    "d13800b2321684468638a3be18ba2d9dc63882c5e683f2ef20f399208ee73439": {
+      "title": "Ingediende aanvraag omgevingsvergunning voor samenvoegen woningen aan Weeshuistuin 7 en 9 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcXlFSVhkR1Q5Wl96X1BtZzBsTnAxQ011UGR5bHphQ3ItaDhidm5xTTEzMDM1elY3SFpQYnBDUmYzSk1HNmRuWmlkUlpYUXlpR1VoUjhheGRoTk5wZHFMc2RMci1sdmJDQTNJTjdTOXRTbHFhM3ZMcnhyUERORmszQmlPSGp2cUVWaF9qZFRQX2I4SDlkdHZvNkNKQ3ZHcVZVeXpHTE5weW5OQ0wwTm5iUFNaejRDQ1R4SE16dlJ4ZmFGX1kxTUhfUXN6Y0hjT2NkV0hTcWxtT0dFT3hnakZVNw?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Ingediende aanvraag omgevingsvergunning voor samenvoegen woningen aan Weeshuistuin 7 en 9 in Hoorn|"
+    },
+    "a94d31e5a0d758f6f554e64fc1bdd33300a71f8c0147f86a4e960b94a9343452": {
+      "title": "Beslistermijn omgevingsvergunning opgeschort voor wijzigen huidige reclame-uiting aan Oostergouw 22 in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONEFzQ2NRcGY2QUVNSGY1emdEdkNFXzZQQ2JUaVVmUExVTjR5cUhScmVZYWlISnd6STE1RkwzMUV2eV8ycXNUZzcxRDZRbnhMRmxrSmFOWEQtNnNoTlJMTnVxVXl3VG5jUWctRUt2Wjh5N3JkeTNrdUxJeG1uZUpBTHptakMyYkNsWmNWd0VVMUdtSWdteVRFZTZaTENxYjctV1MxcWVTRWtMd3ZSYkl5bFZjakt4R0ZrekRhSms4VDF4amNZTFdFMlNXTjQ2a1JVZUNNR0hvM1Y2SEZZczN5Z2g2dTBybEdjXzY5Z2hn?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2026-12-29T12:22:55+00:00",
+      "updated": "2026-12-29T12:22:55+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "OnsWestfriesland",
+      "media_match": "kop",
+      "last_seen": "2026-12-29",
+      "doc_date": "2026-12-28",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2026-12-28T00:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Beslistermijn omgevingsvergunning opgeschort voor wijzigen huidige reclame-uiting aan Oostergouw 22 in Hoorn|"
+    },
     "074f8ae5df4b4fc1e2c65f13ff356a5ce28315eca72c04b5850d19973588a575": {
       "title": "Betalingen mogelijk vertraagd door storing bij BNG Bank",
       "url": "https://www.hoorn.nl/nieuws/Betalingen-mogelijk-vertraagd-door-storing-bij-BNG-Bank.html?utm_campaign=RSSfeed",
@@ -201,7 +816,7 @@
       "last_seen": "2026-12-29",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-29T10:59+01:00",
+      "published_at": "2026-12-29T11:01+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Hoorn start in nieuwe jaar met het in kaart brengen van haar eigen kunstcollectie|"
     },
@@ -281,7 +896,7 @@
       "last_seen": "2026-12-29",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-29T06:54+01:00",
+      "published_at": "2026-12-29T07:51+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Auto brandt volledig uit in Zwaag, politie doet onderzoek|"
     },
@@ -321,7 +936,7 @@
       "last_seen": "2026-12-29",
       "doc_date": "2026-12-29",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-29T05:07+01:00",
+      "published_at": "2026-12-29T06:00+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Hoorn heeft haar ’zouthelden’ gekozen|"
     },
@@ -1943,7 +2558,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/049f266e-7ce0-4dd0-aaa5-0a690d5bf348"
         }
       ],
-      "content_checked": "2026-12-29T06:16:52+00:00",
+      "content_checked": "2026-12-29T12:23:20+00:00",
       "kw_sig": "4f53cda18c2b|4fd23e3e6e904eda7d3db4917a165774c912f77810b7525fef900981a21ce154|Raadsbrief Oprichting van en deelname in Sportbedrijf Hoorn|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00",
       "changes": [
@@ -3615,130 +4230,6 @@
       "published_at": "2026-12-23T23:54+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||UITagenda: Historisch uitje op 27 december 2026 in Hoorn|"
-    },
-    "eb01faefead0fb1ffbd12211c0b32efc48265e97f86a0104c4ac2921091745f7": {
-      "title": "Sportbedrijf Hoorn B.V. officieel opgericht",
-      "url": "https://www.hoorn.nl/nieuws/Sportbedrijf-Hoorn-B-V-officieel-opgericht.html?utm_campaign=RSSfeed",
-      "source": "Nieuws",
-      "gemeente": "hoorn",
-      "first_seen": "2026-12-18T10:32:18+00:00",
-      "updated": "2026-12-24T15:16:02+00:00",
-      "last_change": "2026-12-24T15:16:02+00:00",
-      "hash": "",
-      "revisions": 10,
-      "doc_date": "2026-12-18",
-      "doc_date_label": "publicatiedatum",
-      "publication_date": "2026-12-18",
-      "last_seen": "2026-12-29",
-      "published_at": "2026-12-18T12:19+01:00",
-      "published_at_source": "RSS-feed",
-      "excerpt": "<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
-      "missing_count": 0,
-      "text_hash": "de6e7f960e8cebaf9bda383d6c8dcd7dbfe37bfe7c039b2673826107caadc4f1",
-      "content_checked": "2026-12-29T06:16:48+00:00",
-      "kw_sig": "4f53cda18c2b|de6e7f960e8cebaf9bda383d6c8dcd7dbfe37bfe7c039b2673826107caadc4f1|Sportbedrijf Hoorn B.V. officieel opgericht|<p>Op dinsdag 15 december 2026 heeft het college besloten tot de oprichting van Sportbedrijf Hoorn B.V. Een dag later, op woensdag 16 december, is het sportbedrijf officieel opgericht bij de notaris en ondertekende Wilfried Bruijnzeels zijn arbeidscontract als directeur-bestuurder.</p>",
-      "changes": [
-        {
-          "at": "2026-12-18T16:48:03+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-21T12:46:44+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-21T19:03:17+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-22T13:46:20+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-22T20:01:50+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-23T08:16:28+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-23T20:46:30+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        },
-        {
-          "at": "2026-12-24T09:15:58+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "7 zin(nen) toegevoegd of aangepast, 0 verwijderd of vervangen",
-          "added": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ],
-          "removed": []
-        },
-        {
-          "at": "2026-12-24T15:16:02+00:00",
-          "type": "Tekst gewijzigd",
-          "summary": "0 zin(nen) toegevoegd of aangepast, 7 verwijderd of vervangen",
-          "added": [],
-          "removed": [
-            "Gemeente Hoorn",
-            "×",
-            "Welkom bij de gemeente Hoorn."
-          ]
-        }
-      ],
-      "change_type": "Tekst gewijzigd"
     },
     "a2c44c2b86e29032d41815ba54c76d3b2bb9ebd8eb91dafef0bc1db487c1cf0b": {
       "title": "UITagenda: Musea op 28 december 2026 in Hoorn",
@@ -11726,7 +12217,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/5800523b-5c38-4ac3-8767-0c529d25e5ce"
         }
       ],
-      "content_checked": "2026-12-29T06:16:46+00:00",
+      "content_checked": "2026-12-29T12:23:13+00:00",
       "kw_sig": "4f53cda18c2b|2ee4c198c53d3ad25baa46bb2818aea522beca8f2395ad7ed41271ebe86caed8|Raadsbrief zienswijzen tegen de vernieuwbouw van de Mariaschool|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -11759,7 +12250,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8bee14a5-d0d3-417c-9e01-81b1c38ed789"
         }
       ],
-      "content_checked": "2026-12-29T06:16:48+00:00",
+      "content_checked": "2026-12-29T12:23:15+00:00",
       "kw_sig": "4f53cda18c2b|3c5b028e2ce8a9c1a146f91ddb0f1cb4bd7285a4049fe5c65a7cac6e53812589|Raadsbrief uitspraak rechtbank over vordering Zevenhuis|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -11792,7 +12283,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d943a6ad-4f30-4d02-b0a4-c80358c8a687"
         }
       ],
-      "content_checked": "2026-12-29T06:16:50+00:00",
+      "content_checked": "2026-12-29T12:23:18+00:00",
       "kw_sig": "4f53cda18c2b|cf377ded483fa396a99b1831006f45018e842523c9de9c0c615fe572d0c41565|Raadsbrief anterieure overeenkomst Maelsonstraat 18-20|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -14370,7 +14861,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/fe049e30-68f1-4a07-9d85-a8f1ebc033df"
         }
       ],
-      "content_checked": "2026-12-29T06:16:36+00:00",
+      "content_checked": "2026-12-29T12:23:02+00:00",
       "kw_sig": "4f53cda18c2b|1d28fe925d32ca9f714720c8c2e8df057219cbf75f0298758a6df7c1afc0dba6|Raadsbrief Beëindigen wijkprogramma Hoorn-Noord en Venenlaankwartier|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -14403,7 +14894,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/53d58be4-ab23-4d97-ac81-b25bbc73b99f"
         }
       ],
-      "content_checked": "2026-12-29T06:16:39+00:00",
+      "content_checked": "2026-12-29T12:23:04+00:00",
       "kw_sig": "4f53cda18c2b|6466e2eb060702eb47f5ad810a1614c5f60016c58334c5523c16dd10e097d113|Raadsbrief procesvoorstel herziening atelierbeleid|Brieven College",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -16719,7 +17210,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9e0625a9-9484-4ca2-87ff-251601c36de7"
         }
       ],
-      "content_checked": "2026-12-28T12:15:58+00:00",
+      "content_checked": "2026-12-29T12:23:00+00:00",
       "kw_sig": "4f53cda18c2b|e84d026db1fdce776a43d2ed65ed25b3a38f9b59efdc96f77b799077fc0b1e5b|Een betaalbare Hoornse kermis voor ieder gezin|Moties · Aangenomen · nog open",
       "report_pass": "2026-12-29T00:00:59+00:00"
     },
@@ -128102,14 +128593,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "ok": true,
         "count": 183,
         "new": 0,
         "note": "Laatste 30 dagen: 183 van 183 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2026-12-29T12:15:36+00:00",
+        "checked": "2026-12-29T12:22:43+00:00",
         "ok": true,
         "count": 7,
         "new": 0,
@@ -128117,7 +128608,7 @@
         "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-10-30 t/m 2027-02-12 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2026-12-29T12:15:45+00:00",
+        "checked": "2026-12-29T12:22:54+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -128125,16 +128616,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3041, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2026-12-29T12:15:45+00:00",
+        "checked": "2026-12-29T12:22:54+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2026-12-29T12:15:45+00:00",
+        "checked": "2026-12-29T12:22:57+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 64,
+        "new": 24,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -128147,25 +128640,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2026-12-29T12:15:48+00:00",
+        "checked": "2026-12-29T12:22:57+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2026-12-29T12:15:58+00:00",
+        "checked": "2026-12-29T12:23:20+00:00",
         "ok": true,
-        "count": 4,
+        "count": 8,
         "errors": 0,
-        "note": "4 documenten gecontroleerd (0 pdf), 1256 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "8 documenten gecontroleerd (0 pdf), 1256 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2026-12-29T12:15:58+00:00",
+        "checked": "2026-12-29T12:23:20+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2026-12-29T12:15:58+00:00",
+        "checked": "2026-12-29T12:23:20+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -128182,7 +128675,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -128219,7 +128712,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -128236,7 +128729,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -128250,7 +128743,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -128358,7 +128851,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -128379,7 +128872,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -128399,7 +128892,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2026-12-29T12:15:24+00:00",
+        "checked": "2026-12-29T12:22:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
