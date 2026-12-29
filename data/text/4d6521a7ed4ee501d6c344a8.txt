@@ -148,11 +148,7 @@ Hierin leest u hoe u het bedrag alsnog kunt betalen.
 Wat is er aan de hand?
 Door een beveiligingsincident heeft de Bank Nederlandse Gemeenten (BNG) uit voorzorg een aantal systemen tijdelijk uitgezet.
 Hierdoor kan de bank op dit moment geen betalingen en automatische incasso’s verwerken.
-BNG Bank werkt hard aan een oplossing.
-Gemeente Hoorn
-×
-Welkom bij de gemeente Hoorn.
-Waar kan ik u mee helpen?
-Gemeente Hoorn is aan het typen...
-Typ hier uw bericht
-Chat met ons
+BNG werkt hard aan een oplossing.
+We begrijpen dat deze onzekerheid vervelend is.
+Zodra we meer weten over de gevolgen voor de betalingen, leest u dat op
+de pagina over de storing bij BNG.
