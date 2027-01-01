@@ -3,6 +3,494 @@
     "hoorn"
   ],
   "items": {
+    "ca41350957d2474d7456178735f7915139bd2ccd735b8bb259d5df8c52414336": {
+      "title": "Algemene Raadscommissie dinsdag 9 februari 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Index/5889e56e-5ab2-4f23-a63d-c4165bc75efe",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:37+00:00",
+      "updated": "2027-01-01T00:15:37+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-02-09",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2027-01-01",
+      "kw_sig": "4f53cda18c2b||Algemene Raadscommissie dinsdag 9 februari 2027|"
+    },
+    "4f7d223fd68fa2b27cad5d08af58d40561429f2f70123d80f60f6d15a7f7e09f": {
+      "title": "Gemeenteraad dinsdag 2 februari 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Index/b0f056ae-23f2-4978-b237-e4e217d63433",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:36+00:00",
+      "updated": "2027-01-01T00:15:36+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-02-02",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2027-01-01",
+      "kw_sig": "4f53cda18c2b||Gemeenteraad dinsdag 2 februari 2027|"
+    },
+    "cac3a349d130b9a8ebaaa5b3afc3663a33ff307044e87064d560fd6479d0f105": {
+      "title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Index/651b0e3f-644e-49d1-a651-9e3c04b4b710",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2027-01-01",
+      "kw_sig": "4f53cda18c2b||Algemene Raadscommissie dinsdag 12 januari 2027|"
+    },
+    "3f96ab1b21e1fbeab4d6f31b9d250de0d7d7fd2b54e4c697e1f09b6b6e648dae": {
+      "title": "Raadsvoorstel Veiligheidsambitie 2030",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=6204b969-edac-444c-8a33-066e9bb8c0cf&agendaItemId=2707c422-8017-4360-9345-6397ae6e1710",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6204b969-edac-444c-8a33-066e9bb8c0cf",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "missing_count": 0,
+      "text_hash": "5f23dd6a62186c1ec3ca7ef89d42e2a5c12540c21158e3626fc29672c00916db",
+      "content_checked": "2027-01-01T00:16:08+00:00",
+      "kw_sig": "4f53cda18c2b|5f23dd6a62186c1ec3ca7ef89d42e2a5c12540c21158e3626fc29672c00916db|Raadsvoorstel Veiligheidsambitie 2030|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+    },
+    "3b2c04c35965545f964554548236647c80caf244f6b8991e5540af526c3055a2": {
+      "title": "Raadsbesluit Veiligheidsambitie 2030",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=c305ec24-a5c6-4a59-9e22-8b4a16a5d5da&agendaItemId=2707c422-8017-4360-9345-6397ae6e1710",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/c305ec24-a5c6-4a59-9e22-8b4a16a5d5da",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "missing_count": 0,
+      "text_hash": "59afc90ad5f4b558faf95670d7f0b01fae1d1673a0d4079da19d0a947a460360",
+      "content_checked": "2027-01-01T00:16:09+00:00",
+      "kw_sig": "4f53cda18c2b|59afc90ad5f4b558faf95670d7f0b01fae1d1673a0d4079da19d0a947a460360|Raadsbesluit Veiligheidsambitie 2030|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+    },
+    "f442f6865e069f6b8b465043dd14c967d6421ed42ee515302ca53cab2fc56ea4": {
+      "title": "Bijlage 1 - Veiligheidsambitie 2030",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=e0118626-0150-4899-a5af-30522d472ff5&agendaItemId=2707c422-8017-4360-9345-6397ae6e1710",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e0118626-0150-4899-a5af-30522d472ff5",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+      "missing_count": 0,
+      "text_hash": "5aaac0266dfbaabe732919b715dd3c43743b247f083f0fe7452da880e5619e14",
+      "content_checked": "2027-01-01T00:16:11+00:00",
+      "kw_sig": "4f53cda18c2b|5aaac0266dfbaabe732919b715dd3c43743b247f083f0fe7452da880e5619e14|Bijlage 1 - Veiligheidsambitie 2030|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)"
+    },
+    "68e069f0c63217489cedaf617dc63f294ea5b2aad965eda3692a8a1bc2636f3e": {
+      "title": "Raadsvoorstel concept omgevingsprogramma volkshuisvesting",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=d9657c18-8b2d-4ae9-92be-7385c9c62960&agendaItemId=47154644-73cc-4321-a9ff-f8fe7d2063b6",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d9657c18-8b2d-4ae9-92be-7385c9c62960",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "missing_count": 0,
+      "text_hash": "a7c2eb8b77cfd5676ff9da4afb7cc935e2886455fbf5d57c8fa413ffbfd8bd7a",
+      "content_checked": "2027-01-01T00:16:12+00:00",
+      "kw_sig": "4f53cda18c2b|a7c2eb8b77cfd5676ff9da4afb7cc935e2886455fbf5d57c8fa413ffbfd8bd7a|Raadsvoorstel concept omgevingsprogramma volkshuisvesting|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+    },
+    "f489947f0b906acc0cdbfb1c6f072b97860b10e6d3546ee70c944527e4ff8912": {
+      "title": "Bijlage 1 - Omgevingsprogramma volkhuisvesting Hoorn",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=e11ab5de-c72e-474a-acf0-3a8df5154477&agendaItemId=47154644-73cc-4321-a9ff-f8fe7d2063b6",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e11ab5de-c72e-474a-acf0-3a8df5154477",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "missing_count": 0,
+      "text_hash": "9bb0abeb9545582ae29972cc5bcb80dc1a5ac9867f3f863d50383ed8749cfa4a",
+      "content_checked": "2027-01-01T00:16:15+00:00",
+      "kw_sig": "4f53cda18c2b|9bb0abeb9545582ae29972cc5bcb80dc1a5ac9867f3f863d50383ed8749cfa4a|Bijlage 1 - Omgevingsprogramma volkhuisvesting Hoorn|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+    },
+    "51d06ad2bd61b3b2bab82fc1a22635526f34014a8c033e04a9830e1272c735e2": {
+      "title": "Bijlage 2 - Resultaten enquete Volkshuisvestingsprogramma Hoorn 2026",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=6984ce3c-cdb7-4170-91ac-a6286fd7c3ca&agendaItemId=47154644-73cc-4321-a9ff-f8fe7d2063b6",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/6984ce3c-cdb7-4170-91ac-a6286fd7c3ca",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "missing_count": 0,
+      "text_hash": "0e49acae5400cdcb6e71929c3240e157144af4f4394047bc62700458fafc2f27",
+      "content_checked": "2027-01-01T00:16:16+00:00",
+      "kw_sig": "4f53cda18c2b|0e49acae5400cdcb6e71929c3240e157144af4f4394047bc62700458fafc2f27|Bijlage 2 - Resultaten enquete Volkshuisvestingsprogramma Hoorn 2026|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+    },
+    "38e863797e7640d14ac57669dd889907d7423aaadfe0295da001e5f0ecd684ed": {
+      "title": "Bijlage 3 - Verslagen participatie Volkshuisvestingsprogramma 8 okt 2026",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=77f2d2f7-801c-4321-bd6a-ad9ee3adfd37&agendaItemId=47154644-73cc-4321-a9ff-f8fe7d2063b6",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/77f2d2f7-801c-4321-bd6a-ad9ee3adfd37",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "missing_count": 0,
+      "text_hash": "c5163d9d387c08695c011f07ca6783cc94fb73a876dff69933dcfb51147ba4ba",
+      "content_checked": "2027-01-01T00:16:18+00:00",
+      "kw_sig": "4f53cda18c2b|c5163d9d387c08695c011f07ca6783cc94fb73a876dff69933dcfb51147ba4ba|Bijlage 3 - Verslagen participatie Volkshuisvestingsprogramma 8 okt 2026|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+    },
+    "41dae969ff5480b05598205104403412be1aefcdbd65d9958c18dd86a4010539": {
+      "title": "Bijlage 4 - Was-wordt lijst Woonvisie 2020-2025 Hoorn naar omgevingsprogramma volkshuisvesting",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=8d669a30-61f4-4676-b3b2-b8af1cb11157&agendaItemId=47154644-73cc-4321-a9ff-f8fe7d2063b6",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/8d669a30-61f4-4676-b3b2-b8af1cb11157",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+      "missing_count": 0,
+      "text_hash": "590d07e1cb1b176314c297c8fa1496b153a2fa05a8cb46c878e84c51fbf42b78",
+      "content_checked": "2027-01-01T00:16:19+00:00",
+      "kw_sig": "4f53cda18c2b|590d07e1cb1b176314c297c8fa1496b153a2fa05a8cb46c878e84c51fbf42b78|Bijlage 4 - Was-wordt lijst Woonvisie 2020-2025 Hoorn naar omgevingsprogramma volkshuisvesting|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)"
+    },
+    "235e8ac510f518b4a67fd970acbdfee2125d572de9a3bc1a0ec44b5ddf84879e": {
+      "title": "Raadsvoorstel over de uitgangspunten voor het nieuwe evenementenbeleid",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=d5e3be96-c025-4025-8edb-caa0b8a67612&agendaItemId=89a579c6-718b-418f-bbf0-a8e70ee796ef",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/d5e3be96-c025-4025-8edb-caa0b8a67612",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "missing_count": 0,
+      "text_hash": "4fe4f94175e11fa4b8734da5e5eddf51cba79cf7fa2dbfede850d606a4b02fe5",
+      "content_checked": "2027-01-01T00:16:21+00:00",
+      "kw_sig": "4f53cda18c2b|4fe4f94175e11fa4b8734da5e5eddf51cba79cf7fa2dbfede850d606a4b02fe5|Raadsvoorstel over de uitgangspunten voor het nieuwe evenementenbeleid|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+    },
+    "2254b68955fd76e45d1d085544777bffef638d7c7b803d0dcdb17e80cb905db6": {
+      "title": "Bijlage 1 - Analyse huidige evenementenaanbod",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=65813628-8b03-4c51-8e60-91a986e7179c&agendaItemId=89a579c6-718b-418f-bbf0-a8e70ee796ef",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/65813628-8b03-4c51-8e60-91a986e7179c",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "missing_count": 0,
+      "text_hash": "a6a5c8598e3a4d1dcc68f7d4b4043554007ab776d859f262c3215619db7fee0b",
+      "content_checked": "2027-01-01T00:16:22+00:00",
+      "kw_sig": "4f53cda18c2b|a6a5c8598e3a4d1dcc68f7d4b4043554007ab776d859f262c3215619db7fee0b|Bijlage 1 - Analyse huidige evenementenaanbod|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+    },
+    "c5210a14736394e87d2b20d7cc456b33b13c5ed5cfe2e93bef91d3bb7e7ae020": {
+      "title": "Bijlage 2 - Evaluatie evenementenbeleid Hoorn",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=85e6324e-98db-4e60-a659-4af786ef2a02&agendaItemId=89a579c6-718b-418f-bbf0-a8e70ee796ef",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/85e6324e-98db-4e60-a659-4af786ef2a02",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+      "missing_count": 0,
+      "text_hash": "2698f6a786cd2dc95dc5b2fac87a023ef20f1121aa3be428e6f06865f778c555",
+      "content_checked": "2027-01-01T00:16:23+00:00",
+      "kw_sig": "4f53cda18c2b|2698f6a786cd2dc95dc5b2fac87a023ef20f1121aa3be428e6f06865f778c555|Bijlage 2 - Evaluatie evenementenbeleid Hoorn|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)"
+    },
+    "eaabb2c831cbbe1df483a18250ab632069638b0cfc5e9ace56ac8d7c573ce4d2": {
+      "title": "Raadsvoorstel uitvoeringskrediet de Bussel",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=5505227f-fb48-425c-854a-325bace4c06a&agendaItemId=3366fc4d-6920-40f5-9f25-18bfb2066626",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/5505227f-fb48-425c-854a-325bace4c06a",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel",
+      "missing_count": 0,
+      "text_hash": "4da54dbdc14653f5addd3b3346c46964c11aefab245c14bb2e2032fbc1a4a0da",
+      "content_checked": "2027-01-01T00:16:24+00:00",
+      "kw_sig": "4f53cda18c2b|4da54dbdc14653f5addd3b3346c46964c11aefab245c14bb2e2032fbc1a4a0da|Raadsvoorstel uitvoeringskrediet de Bussel|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel"
+    },
+    "d626e17b81ea904ff0f10cd4343ea2ee4d18399ac77be2efdad635b741b200b7": {
+      "title": "Raadsbesluit uitvoeringskrediet de Bussel",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=ba842234-3d8c-44f3-8b13-800a9ab37e07&agendaItemId=3366fc4d-6920-40f5-9f25-18bfb2066626",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/ba842234-3d8c-44f3-8b13-800a9ab37e07",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel",
+      "missing_count": 0,
+      "text_hash": "66c38ea76c57630ae21a6e3251a7361fd0cf8341c5713102aad44ec7c64f80a6",
+      "content_checked": "2027-01-01T00:16:25+00:00",
+      "kw_sig": "4f53cda18c2b|66c38ea76c57630ae21a6e3251a7361fd0cf8341c5713102aad44ec7c64f80a6|Raadsbesluit uitvoeringskrediet de Bussel|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel"
+    },
+    "fbdf7416916656c3d2f04c8a26c433395caa9637a622de64ebd6bb8b39d2db40": {
+      "title": "Bijlage 1 - Toelichting onderwijshuisvesting SIHP",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Document/651b0e3f-644e-49d1-a651-9e3c04b4b710?documentId=a8aeb2fe-16f2-42f7-b899-a9c805eb530b&agendaItemId=3366fc4d-6920-40f5-9f25-18bfb2066626",
+      "source": "Raadsstukken",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:34+00:00",
+      "updated": "2027-01-01T00:15:34+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "raadsdocument",
+      "meetings": [
+        {
+          "date": "2027-01-12",
+          "meeting": "Algemene Raadscommissie dinsdag 12 januari 2027",
+          "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel"
+        }
+      ],
+      "file_url": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a8aeb2fe-16f2-42f7-b899-a9c805eb530b",
+      "doc_date": "2027-01-12",
+      "doc_date_label": "vergaderdatum",
+      "meeting_title": "Algemene Raadscommissie dinsdag 12 januari 2027",
+      "agendapunt": "6.1 Uitvoeringskrediet IKC de Bussel",
+      "last_seen": "2027-01-01",
+      "excerpt": "Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel",
+      "missing_count": 0,
+      "text_hash": "5459751c7c02081247f1fdfd22d15ffc0876f85351def4486ce1b5fefc93c6b0",
+      "content_checked": "2027-01-01T00:16:26+00:00",
+      "kw_sig": "4f53cda18c2b|5459751c7c02081247f1fdfd22d15ffc0876f85351def4486ce1b5fefc93c6b0|Bijlage 1 - Toelichting onderwijshuisvesting SIHP|Algemene Raadscommissie dinsdag 12 januari 2027 · agendapunt 6.1 Uitvoeringskrediet IKC de Bussel"
+    },
+    "960439c0c32900460d92ce7bca709c42c0631256ecb2a41d964c7c8df097b61b": {
+      "title": "Algemene Raadscommissie dinsdag 19 januari 2027",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Agenda/Index/bdc478c2-311b-4ebc-ae38-f880cf682a26",
+      "source": "Raadsportaal",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T00:15:32+00:00",
+      "updated": "2027-01-01T00:15:32+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "",
+      "kind": "vergadering",
+      "doc_date": "2027-01-19",
+      "doc_date_label": "vergaderdatum",
+      "last_seen": "2027-01-01",
+      "kw_sig": "4f53cda18c2b||Algemene Raadscommissie dinsdag 19 januari 2027|"
+    },
     "45a6b8b6020e5748812e49c6d981182f5f44a98b6a35cb1311cfbdf76c0366a5": {
       "title": "Hagelbui zorgt voor meerdere ongevallen op A7 bij Berkhout",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX1p2eERSQTJjRGZBTzNXdTJ5cXpXYjdRdGpoSGhOcEpGdFllSnJQUHdvZjh0dnAxdVhGa2pxVmMzbWZya2dTSjY1MEdVbXlZTU1hUnRFWEVMVGpRREJvS1F0QXNLNjdtclpvbWQ1R01CeW5ydHl0MzZsSG5VZ2hmbnZvRG5xWTRZY0g2VUJkc0J6T185aHhMeHVqVmh1cFJRVUhlT1hsZ0NycDRhRXBR?oc=5",
@@ -436,7 +924,7 @@
       "excerpt": "<p>Oud en nieuw is voor veel mensen een bijzondere traditie. Een moment om samen het oude jaar af te sluiten en het nieuwe jaar feestelijk te beginnen. Voor wie gewend was zelf vuurwerk af te steken, ziet de jaarwisseling er dit jaar anders uit. Sinds 1 augustus 2026 geldt in heel Nederland een vuurwerkverbod. Alleen klein F1-vuurwerk blijft toegestaan. </p>",
       "missing_count": 0,
       "text_hash": "a20b42611f6e054589713a57cb3dea87b3a6863cb1d4f27d1fd1a5499cc7b407",
-      "content_checked": "2026-12-31T18:15:58+00:00",
+      "content_checked": "2027-01-01T00:16:30+00:00",
       "kw_sig": "4f53cda18c2b|a20b42611f6e054589713a57cb3dea87b3a6863cb1d4f27d1fd1a5499cc7b407|Geen vuurwerk, wel ruimte voor nieuwe tradities|<p>Oud en nieuw is voor veel mensen een bijzondere traditie. Een moment om samen het oude jaar af te sluiten en het nieuwe jaar feestelijk te beginnen. Voor wie gewend was zelf vuurwerk af te steken, ziet de jaarwisseling er dit jaar anders uit. Sinds 1 augustus 2026 geldt in heel Nederland een vuurwerkverbod. Alleen klein F1-vuurwerk blijft toegestaan. </p>",
       "changes": [
         {
@@ -571,7 +1059,7 @@
       "excerpt": "<p>Ruimte voor meer groen, een vernieuwde inrichting en slimme oplossingen voor regenwater. Dat is terug te zien in de eerste drie afgeronde fasen van de herinrichting Geulweg.</p>",
       "missing_count": 0,
       "text_hash": "84299d12504ba6e04fdcc8b8828f8624deb81c22ec4b54dc8664cfaa15b15d75",
-      "content_checked": "2026-12-31T18:15:57+00:00",
+      "content_checked": "2027-01-01T00:16:30+00:00",
       "kw_sig": "4f53cda18c2b|84299d12504ba6e04fdcc8b8828f8624deb81c22ec4b54dc8664cfaa15b15d75|Nieuwe inrichting Geulweg bewijst zich bij hevige regenval|<p>Ruimte voor meer groen, een vernieuwde inrichting en slimme oplossingen voor regenwater. Dat is terug te zien in de eerste drie afgeronde fasen van de herinrichting Geulweg.</p>",
       "changes": [
         {
@@ -111315,7 +111803,7 @@
       "kw_sig": "4f53cda18c2b|67c09e3a73f0b99d8aa5dd5e0cd011a574bd8b035e098a165090d492049e5dd6|Commissieadvies - Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "67c09e3a73f0b99d8aa5dd5e0cd011a574bd8b035e098a165090d492049e5dd6",
-      "content_checked": "2026-12-31T00:01:38+00:00"
+      "content_checked": "2027-01-01T00:16:27+00:00"
     },
     "caa40b6b8b5bd289db8a96ad29691a3041ecedf997e0c661972135a74982743e": {
       "title": "Beantwoording technische vragen FvD",
@@ -111350,7 +111838,7 @@
       "kw_sig": "4f53cda18c2b|54239a30b2045280041e71aca08d84cef78a7e94d583cd9cd2fa8b27946a8cb0|Beantwoording technische vragen FvD|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "54239a30b2045280041e71aca08d84cef78a7e94d583cd9cd2fa8b27946a8cb0",
-      "content_checked": "2026-12-31T00:01:43+00:00"
+      "content_checked": "2027-01-01T00:16:27+00:00"
     },
     "f3d016df22c222b1a954b75e869e909225e5390742a8f7d97d957c340189a8b1": {
       "title": "Beantwoording technische vragen FvD 2",
@@ -111385,7 +111873,7 @@
       "kw_sig": "4f53cda18c2b|dc7e92e7a4a037b07d684861d4e458d9c7b88859e908ac4912f6b2adf1de92bb|Beantwoording technische vragen FvD 2|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "dc7e92e7a4a037b07d684861d4e458d9c7b88859e908ac4912f6b2adf1de92bb",
-      "content_checked": "2026-12-31T00:01:44+00:00"
+      "content_checked": "2027-01-01T00:16:28+00:00"
     },
     "7a1aaa0502b9bc9bde6bb332d72964f4cacfaca364b4e3d1bcb0ffec0e1a98e8": {
       "title": "Beantwoording technische vragen SP",
@@ -111420,7 +111908,7 @@
       "kw_sig": "4f53cda18c2b|3ead02567b479ad39bced65bfff6cd8abeb975b1dc4235e8fa7ab505666ffdd1|Beantwoording technische vragen SP|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3ead02567b479ad39bced65bfff6cd8abeb975b1dc4235e8fa7ab505666ffdd1",
-      "content_checked": "2026-12-31T00:01:45+00:00"
+      "content_checked": "2027-01-01T00:16:29+00:00"
     },
     "eae4a33aa5030bf696bb707922a15b3acdea17f6617542cd0ed0d4aee0597147": {
       "title": "Beantwoording technische vragen CDA Hoorn",
@@ -111455,7 +111943,7 @@
       "kw_sig": "4f53cda18c2b|67d981bf8535e2bd1c7e95093f5c44689c8454c0ed23337ce48a9cb551afb100|Beantwoording technische vragen CDA Hoorn|Algemene Raadscommissie dinsdag 17 november 2026 · agendapunt 5.1 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V. (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "67d981bf8535e2bd1c7e95093f5c44689c8454c0ed23337ce48a9cb551afb100",
-      "content_checked": "2026-12-31T00:01:46+00:00"
+      "content_checked": "2027-01-01T00:16:29+00:00"
     },
     "9cbbd3296251e06428cf39f20b655916b0a1f2598170768dbcc432f4849a40c6": {
       "title": "Oplegger wensen en bedenkingen",
@@ -130663,46 +131151,44 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "ok": true,
         "count": 188,
         "new": 0,
-        "note": "Laatste 30 dagen: 188 van 188 opgehaald. Archief 2026-12: 191 van 191 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
+        "note": "Laatste 30 dagen: 188 van 188 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-01T00:00:59+00:00",
+        "checked": "2027-01-01T00:15:50+00:00",
         "ok": true,
-        "count": 7,
-        "new": 0,
+        "count": 10,
+        "new": 14,
         "error": null,
-        "note": "7 van 7 vergaderingen in venster bijgewerkt; 546 documenten bekend. Dekking: vergaderingen van 2026-11-02 t/m 2027-02-15 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
+        "note": "10 van 11 vergaderingen in venster bijgewerkt; 560 documenten bekend. Dekking: vergaderingen van 2026-11-02 t/m 2027-02-15 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-01T00:01:29+00:00",
+        "checked": "2027-01-01T00:16:01+00:00",
         "ok": true,
-        "count": 1898,
+        "count": 491,
         "new": 0,
         "error": null,
-        "note": "Alle overzichten van het raadsportaal vanaf 2026-01-01 (Besluitenlijst B&W 42, Brieven College 190, Toezeggingen 67, Amendementen 35, Artikel 36 vragen 122, Moties 82, Overige acties raad 30, Overige vragen raad 57, Belangrijke documenten 7, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 18). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
+        "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3042, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-01T00:01:31+00:00",
+        "checked": "2027-01-01T00:16:02+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2027-01-01T00:01:33+00:00",
-        "ok": true,
-        "count": 73,
-        "new": 1,
-        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
+        "checked": "2027-01-01T00:16:02+00:00",
+        "ok": false,
+        "error": "Google Nieuws gaf HTTP 429; 2 uur pauze"
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2026-12-31T23:16:02+00:00",
+        "checked": "2027-01-01T00:16:07+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -130710,25 +131196,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-01T00:01:33+00:00",
+        "checked": "2027-01-01T00:16:07+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-01T00:01:38+00:00",
+        "checked": "2027-01-01T00:16:30+00:00",
         "ok": true,
-        "count": 2,
+        "count": 21,
         "errors": 0,
-        "note": "2 documenten gecontroleerd (2 pdf), 1260 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "21 documenten gecontroleerd (19 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-01T00:01:38+00:00",
+        "checked": "2027-01-01T00:16:30+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-01T00:01:38+00:00",
+        "checked": "2027-01-01T00:16:30+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -130745,7 +131231,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -130782,7 +131268,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -130799,7 +131285,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -130813,7 +131299,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -130921,7 +131407,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -130942,7 +131428,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2027-01-01T00:00:38+00:00",
+        "checked": "2027-01-01T00:15:28+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -131075,10 +131561,163 @@
         "type": "Algemene Raadscommissie",
         "date": "2026-01-13",
         "label": "dinsdag 13 januari 2026"
+      },
+      "ae0cb816-1498-47d5-98e3-9a2f43b268dc": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-06-29",
+        "label": "dinsdag 29 juni 2027"
+      },
+      "2392d58f-087f-4036-a1c6-f16b53d7a944": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-06-24",
+        "label": "donderdag 24 juni 2027"
+      },
+      "82077ea7-f0f8-4432-9595-d8fc978108de": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-05-25",
+        "label": "dinsdag 25 mei 2027"
+      },
+      "0f989ed6-0b4a-4453-8ab3-a02724eee93e": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-04-06",
+        "label": "dinsdag 6 april 2027"
+      },
+      "d338835d-4fc8-4124-ae39-a86dd0b0a0ed": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-03-09",
+        "label": "dinsdag 9 maart 2027"
+      },
+      "b0f056ae-23f2-4978-b237-e4e217d63433": {
+        "checked": "2027-01-01T00:15:28+00:00",
+        "gemeente": "hoorn",
+        "type": "Gemeenteraad",
+        "date": "2027-02-02",
+        "label": "dinsdag 2 februari 2027",
+        "documents": 0,
+        "agenda": []
+      },
+      "07539646-0147-4b22-8cbc-835acae94ddc": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-06-15",
+        "label": "dinsdag 15 juni 2027"
+      },
+      "299b4495-21b7-46c6-aac8-d9290bb74b78": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-06-08",
+        "label": "dinsdag 8 juni 2027"
+      },
+      "56a13d30-5065-4c4c-971f-4ee107788ae1": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-06-01",
+        "label": "dinsdag 1 juni 2027"
+      },
+      "29d6f9b8-fbfc-46ef-9b1c-454a50390fc7": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-05-20",
+        "label": "donderdag 20 mei 2027"
+      },
+      "25ed33b4-99bc-4d5a-bc8a-ca4bd116b0e4": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-05-11",
+        "label": "dinsdag 11 mei 2027"
+      },
+      "916d6bf5-28d5-48f0-8158-332ec1ebdfc7": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-04-20",
+        "label": "dinsdag 20 april 2027"
+      },
+      "3a8eef23-40a6-45b7-9b52-981387dad340": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-04-13",
+        "label": "dinsdag 13 april 2027"
+      },
+      "76ec2470-0893-461e-bf48-20bf6e747107": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-03-23",
+        "label": "dinsdag 23 maart 2027"
+      },
+      "e266103b-fc52-4d63-b9bf-856ba08fd9ad": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-03-16",
+        "label": "dinsdag 16 maart 2027"
+      },
+      "ab8d8d4a-07b4-4ca5-8695-2d7c8a9cea52": {
+        "checked": "",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-02-16",
+        "label": "dinsdag 16 februari 2027"
+      },
+      "5889e56e-5ab2-4f23-a63d-c4165bc75efe": {
+        "checked": "2027-01-01T00:15:28+00:00",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-02-09",
+        "label": "dinsdag 9 februari 2027",
+        "documents": 0,
+        "agenda": []
+      },
+      "bdc478c2-311b-4ebc-ae38-f880cf682a26": {
+        "checked": "2027-01-01T00:15:28+00:00",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-01-19",
+        "label": "dinsdag 19 januari 2027",
+        "documents": 0,
+        "agenda": []
+      },
+      "651b0e3f-644e-49d1-a651-9e3c04b4b710": {
+        "checked": "2027-01-01T00:15:28+00:00",
+        "gemeente": "hoorn",
+        "type": "Algemene Raadscommissie",
+        "date": "2027-01-12",
+        "label": "dinsdag 12 januari 2027",
+        "documents": 14,
+        "agenda": [
+          "1 Opening",
+          "2 Publieksrondvraag",
+          "3 Vaststellen agenda 12 januari 2027 en mededelingen",
+          "4 Rondvraag algemeen",
+          "5 A-agenda",
+          "5.1 Veiligheidsambitie 2030 (portefeuillehouder Nieuwenburg)",
+          "5.2 Meningsvormende bespreking concept omgevingsprogramma volkshuisvesting (portefeuillehouder Heijne)",
+          "5.3 Meningsvormende bespreking over de uitgangspunten voor het nieuwe evenementenbeleid (portefeuillehouder Assendelft)",
+          "6 B-agenda",
+          "6.1 Uitvoeringskrediet IKC de Bussel",
+          "7 Sluiting"
+        ]
       }
     },
     "meetings_listed": {
-      "hoorn": "2026-12-31T23:45:22+00:00"
+      "hoorn": "2027-01-01T00:15:31+00:00"
     },
     "reports": {
       "hoorn": {
@@ -131342,10 +131981,10 @@
       }
     },
     "media": {
-      "pause_until": "2026-12-31T18:46:03+00:00"
+      "pause_until": "2027-01-01T02:16:02+00:00"
     },
     "elders": {
-      "woo": "2026-12-31T23:15:59+00:00"
+      "woo": "2027-01-01T00:16:02+00:00"
     },
     "termijn_v1": true,
     "keywords": {
