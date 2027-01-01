@@ -1979,7 +1979,7 @@
       "excerpt": "<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
       "missing_count": 0,
       "text_hash": "35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876",
-      "content_checked": "2027-01-01T16:16:29+00:00",
+      "content_checked": "2027-01-01T22:17:30+00:00",
       "kw_sig": "4f53cda18c2b|35633150811b2b39e92b488bb6c5486a1171372b0a0f7aec631ecc09d64d0876|Zouthelden aan de slag|<p>Er zijn 22 zouthelden gekozen uit alle aanmeldingen om aan de slag te gaan als zoutheld. Zij beheren een zoutbak in de buurt. Dit zout is bedoeld om de gladheid te bestrijden van de stoepen in de buurt.</p>",
       "changes": [
         {
@@ -2093,7 +2093,8 @@
           ]
         }
       ],
-      "change_type": "Tekst gewijzigd"
+      "change_type": "Tekst gewijzigd",
+      "content_error": "HTTPSConnectionPool(host='www.hoorn.nl', port=443): Max retries exceeded with url: /nieuws/Zouthelden-aan-de-slag.html?u"
     },
     "ceea3fc82dccb006d6f09debd9af35d968d5b9f6e4a98222e8f107b6259723e7": {
       "title": "'Meerdere brandhaarden' bij nachtelijke brand in leegstaand pand Hoorn",
@@ -10108,7 +10109,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/cfacf48b-bba8-4458-bf7a-6b0cc5f12735"
         }
       ],
-      "content_checked": "2026-12-31T22:16:08+00:00",
+      "content_checked": "2027-01-01T22:16:38+00:00",
       "kw_sig": "4f53cda18c2b|6e8f138a1780634092caf7a128bddb5b5e1522a2615c354a4bfdf7ff74db2725|Raadsbrief storing en cyberaanval bij Intersolve – gevolgen voor de Hoornpas|Brieven College",
       "report_pass": "2027-01-01T00:01:04+00:00",
       "changes": [
@@ -10170,7 +10171,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/f56c92a5-e85c-4819-9288-870950ed0dbb"
         }
       ],
-      "content_checked": "2026-12-31T22:16:05+00:00",
+      "content_checked": "2027-01-01T22:16:36+00:00",
       "kw_sig": "4f53cda18c2b|1a4a390746d9690a6a33c306dd682dfe569926b9da4e018dd27a7417bc5c6dce|Raadsbrief uitspraak rechtbank beroep omgevingsvergunning project Guldenhof|Brieven College",
       "report_pass": "2027-01-01T00:01:04+00:00",
       "changes": [
@@ -29476,7 +29477,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "63a5140bb09410eb63a2b830e51656b0b9e1308d6c3a79d566ff74ac2e92e853",
-      "content_checked": "2026-12-31T22:16:27+00:00",
+      "content_checked": "2027-01-01T22:16:55+00:00",
       "kw_sig": "4f53cda18c2b|63a5140bb09410eb63a2b830e51656b0b9e1308d6c3a79d566ff74ac2e92e853|Inspraakbijdrage We Promise - Raadsvergadering 8 december|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "e6a14484cf931f654be1a1cf6240e5bc8343fb321f3eb2dff2d182dde70216ab": {
@@ -31232,7 +31233,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "8e3320ce6d25759559a00be3ce996c7d83df198305eae47db4ab3e4707d4e54f",
-      "content_checked": "2026-12-31T22:15:58+00:00",
+      "content_checked": "2027-01-01T22:16:31+00:00",
       "kw_sig": "4f53cda18c2b|8e3320ce6d25759559a00be3ce996c7d83df198305eae47db4ab3e4707d4e54f|Beantwoording technische vragen HvH en SP verlichting RAAD|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "7b72eb6890490d70b597e186d5becb0ac085f8fe92c8b3774339eeb9643b039d": {
@@ -31262,7 +31263,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand",
       "missing_count": 0,
       "text_hash": "60740198a26b2d848af8dea0663caec8cf5ee25659f8f7ae7ab7fc4e252263bf",
-      "content_checked": "2026-12-31T22:16:00+00:00",
+      "content_checked": "2027-01-01T22:16:33+00:00",
       "kw_sig": "4f53cda18c2b|60740198a26b2d848af8dea0663caec8cf5ee25659f8f7ae7ab7fc4e252263bf|Beantwoording technische vragen HvH en SP verlichting RAAD BIJLAGE|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.1 Verlichting stadsstrand"
     },
     "79af7a3c49ff07699e54515f23426b2771380ffdc5721a0619f01ad8fd3a25c8": {
@@ -37635,7 +37636,7 @@
       "excerpt": "Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen",
       "missing_count": 0,
       "text_hash": "cdac983a7e7b5bf4ab2666769e2efa31541a70906e926f5a2a60e736ece0ec02",
-      "content_checked": "2026-12-31T22:16:30+00:00",
+      "content_checked": "2027-01-01T22:16:56+00:00",
       "kw_sig": "4f53cda18c2b|cdac983a7e7b5bf4ab2666769e2efa31541a70906e926f5a2a60e736ece0ec02|Technische vragen HvH|Gemeenteraad dinsdag 8 december 2026 · agendapunt 4.1 Locatieonderzoek huisvesting bijzondere doelgroepen"
     },
     "0f9c30295551eb2d0f1f5ea09f9f05cf7dc18b1286d52eed3959eea3dab34b08": {
@@ -39391,7 +39392,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "5cca593d0ed9287d5bbaf33479ec36279ddaff18566012e9c0e187978d862af7",
-      "content_checked": "2026-12-31T22:16:01+00:00",
+      "content_checked": "2027-01-01T22:16:33+00:00",
       "kw_sig": "4f53cda18c2b|5cca593d0ed9287d5bbaf33479ec36279ddaff18566012e9c0e187978d862af7|Beantwoording technische vragen HC|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "a89360a82561ab85eb0e4088f1871fb60fb6f88488e7849a4c633acee02bb1d3": {
@@ -39484,7 +39485,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027",
       "missing_count": 0,
       "text_hash": "ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef",
-      "content_checked": "2026-12-31T22:16:02+00:00",
+      "content_checked": "2027-01-01T22:16:34+00:00",
       "kw_sig": "4f53cda18c2b|ffa9fee0ae3e16166d7d6ac555ad3f1a1a69f86a3278f4eaa4c0d1e57e03a8ef|Technische vragen HOOP! belastingverordeningen|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.2 Belastingverordeningen 2027"
     },
     "ad7082160f9bed366129548b9e0c0850598f83f3036931e77a4e95b2ee0f23c8": {
@@ -39514,7 +39515,7 @@
       "excerpt": "Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V.",
       "missing_count": 0,
       "text_hash": "2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9",
-      "content_checked": "2026-12-31T22:16:09+00:00",
+      "content_checked": "2027-01-01T22:16:39+00:00",
       "kw_sig": "4f53cda18c2b|2743ce3b8c28b7a2b099a0340b24f5d0311723eef731a822542635f08a365ba9|Bijlage 1 Maatschappelijke opdracht Sportbedrijf|Gemeenteraad donderdag 10 december 2026 · agendapunt 8.3 Wensen en bedenkingen oprichting en deelneming Sportbedrijf Hoorn B.V."
     },
     "948ffb02244c0bd0a6a9a9246e3ed14a2d22db828b37bf25b8016579790f1426": {
@@ -115061,7 +115062,7 @@
       "kw_sig": "4f53cda18c2b|a725976728083c27ef2230b1f4331590cd2766f7dae5e70d5c5652d249e8885d|Reclamebelasting-1-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "a725976728083c27ef2230b1f4331590cd2766f7dae5e70d5c5652d249e8885d",
-      "content_checked": "2026-12-31T22:16:12+00:00"
+      "content_checked": "2027-01-01T22:16:42+00:00"
     },
     "e4999e30a53c7a2b7d60a24b641212b34e7dac564d3227567900654ca94a6715": {
       "title": "Reclamebelasting-2-2027",
@@ -115096,7 +115097,7 @@
       "kw_sig": "4f53cda18c2b|d9fa14b907fa766da6906b097ad0f65fb013f3a5f729ac8ceb6239f67c4c109b|Reclamebelasting-2-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "d9fa14b907fa766da6906b097ad0f65fb013f3a5f729ac8ceb6239f67c4c109b",
-      "content_checked": "2026-12-31T22:16:13+00:00"
+      "content_checked": "2027-01-01T22:16:43+00:00"
     },
     "00766811ef5b9f9c9dbd78cc7e800ffcadc5a3c3870a738c184e8995434107af": {
       "title": "Reclamebelasting-3-2027",
@@ -115131,7 +115132,7 @@
       "kw_sig": "4f53cda18c2b|72f7fcffb7f019f288be57c3f68c99a64912f517f564695c290f75935905de7f|Reclamebelasting-3-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "72f7fcffb7f019f288be57c3f68c99a64912f517f564695c290f75935905de7f",
-      "content_checked": "2026-12-31T22:16:14+00:00"
+      "content_checked": "2027-01-01T22:16:44+00:00"
     },
     "56f7e05a413dc362eaec59c61d80980e4a4945e7d17b1494bb38933b00986d3f": {
       "title": "Reclamebelasting-4-2027",
@@ -115166,7 +115167,7 @@
       "kw_sig": "4f53cda18c2b|0530558c44fd2e5745bec7abf7f495ee09f8262beb129a49247ae7a8673b03dc|Reclamebelasting-4-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0530558c44fd2e5745bec7abf7f495ee09f8262beb129a49247ae7a8673b03dc",
-      "content_checked": "2026-12-31T22:16:15+00:00"
+      "content_checked": "2027-01-01T22:16:46+00:00"
     },
     "dd1a8f63694ed7bab1505a3f457d808520512c3729b76ca40a90f96d21a57c20": {
       "title": "Reclamebelasting-5-2027",
@@ -115201,7 +115202,7 @@
       "kw_sig": "4f53cda18c2b|336f91b770a9d9a1369c231dfcaf7bb69c8bcee651160a99df3f94b653949ac6|Reclamebelasting-5-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "336f91b770a9d9a1369c231dfcaf7bb69c8bcee651160a99df3f94b653949ac6",
-      "content_checked": "2026-12-31T22:16:17+00:00"
+      "content_checked": "2027-01-01T22:16:47+00:00"
     },
     "94e31c48043e01ff612c32e39b0c731dd43d89ede4bd37b98a8bfceb7dc5c650": {
       "title": "Reclamebelasting-6-2027",
@@ -115236,7 +115237,7 @@
       "kw_sig": "4f53cda18c2b|3c7e79f24ff345f4dc2abdc76a6c4242b7dba12a217a0ebc6444b0554a515d9a|Reclamebelasting-6-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "3c7e79f24ff345f4dc2abdc76a6c4242b7dba12a217a0ebc6444b0554a515d9a",
-      "content_checked": "2026-12-31T22:16:17+00:00"
+      "content_checked": "2027-01-01T22:16:47+00:00"
     },
     "8d24636dcbf4f36e0cb99909fc3b24823d8ff0c452083a456de97293f59b28b1": {
       "title": "Reclamebelasting-7-2027",
@@ -115271,7 +115272,7 @@
       "kw_sig": "4f53cda18c2b|89a7880ae0e36c7489a2865b6867424e4ba650d2065ea40be57ee02c102c0985|Reclamebelasting-7-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "89a7880ae0e36c7489a2865b6867424e4ba650d2065ea40be57ee02c102c0985",
-      "content_checked": "2026-12-31T22:16:18+00:00"
+      "content_checked": "2027-01-01T22:16:48+00:00"
     },
     "fcc836d9fdfb0eadf23833ceca5712ad683500c8f606ea370c04ed2c46e0c94f": {
       "title": "Reclamebelasting-8-2027",
@@ -115306,7 +115307,7 @@
       "kw_sig": "4f53cda18c2b|77cd9fc79b73c191a1f9b6987b47f4ba21f019fbe0ef507b5c071ab974307f0d|Reclamebelasting-8-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "77cd9fc79b73c191a1f9b6987b47f4ba21f019fbe0ef507b5c071ab974307f0d",
-      "content_checked": "2026-12-31T22:16:20+00:00"
+      "content_checked": "2027-01-01T22:16:50+00:00"
     },
     "974b38390ff1f38b7d2c4c7719bce28b9eb93406e84359a30dbaee50c14e9aeb": {
       "title": "Reclamebelasting-9-2027",
@@ -115341,7 +115342,7 @@
       "kw_sig": "4f53cda18c2b|2fe8e40eb3c37716ce1ec9f28b6be60a59327f202125c223eaa417e1d247afcb|Reclamebelasting-9-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "2fe8e40eb3c37716ce1ec9f28b6be60a59327f202125c223eaa417e1d247afcb",
-      "content_checked": "2026-12-31T22:16:20+00:00"
+      "content_checked": "2027-01-01T22:16:51+00:00"
     },
     "17d58d6cde06d31adcf5abeea04964ed39f84bf97889c5dd3485ba9e495806c6": {
       "title": "Reclamebelasting-10-2027",
@@ -115376,7 +115377,7 @@
       "kw_sig": "4f53cda18c2b|0d83fb4d9fcd3217f2b99f663eb2714abf6d7f17b4582e5ce6757699462c8e26|Reclamebelasting-10-2027|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0d83fb4d9fcd3217f2b99f663eb2714abf6d7f17b4582e5ce6757699462c8e26",
-      "content_checked": "2026-12-31T22:16:21+00:00"
+      "content_checked": "2027-01-01T22:16:51+00:00"
     },
     "36956deb1bb27b422093be4abaf45833da440fb5e3b3129342fbe25f733d4a4c": {
       "title": "Technische vragen HC RAAD",
@@ -115411,7 +115412,7 @@
       "kw_sig": "4f53cda18c2b|51a1c93abc8015bd4288e72996e928fda5d2839b7f7df0cf9bb6f3d61ab9d026|Technische vragen HC RAAD|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.2 Belastingverordeningen 2027 (portefeuillehouder Assendelft) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "51a1c93abc8015bd4288e72996e928fda5d2839b7f7df0cf9bb6f3d61ab9d026",
-      "content_checked": "2026-12-31T22:16:24+00:00"
+      "content_checked": "2027-01-01T22:16:52+00:00"
     },
     "bb07cd68f9761753a9de06c25a7bcf6bb9e8d5ae28508eeddc3d838d2941df12": {
       "title": "Raadsvoorstel Ontwikkelperspectief NHN",
@@ -115451,7 +115452,7 @@
       "kw_sig": "4f53cda18c2b|fcf53ed80e742e4a5fa4964ba09842b6528b8af9d2d4019d641609cb74d8fa79|Raadsvoorstel Ontwikkelperspectief NHN|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi) · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "fcf53ed80e742e4a5fa4964ba09842b6528b8af9d2d4019d641609cb74d8fa79",
-      "content_checked": "2026-12-31T22:16:26+00:00"
+      "content_checked": "2027-01-01T22:16:54+00:00"
     },
     "2dbc9d55db2020586619bc95e899b73d4103f0f27afee08157f4c46ed34379bc": {
       "title": "Raadsbesluit Ontwikkelperspectief NHN",
@@ -115491,7 +115492,7 @@
       "kw_sig": "4f53cda18c2b|4022286b84f2268c297ed7fa8c674a10213b6b409f641d504618207f08bc45a4|Raadsbesluit Ontwikkelperspectief NHN|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi) · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "4022286b84f2268c297ed7fa8c674a10213b6b409f641d504618207f08bc45a4",
-      "content_checked": "2026-12-31T22:16:26+00:00"
+      "content_checked": "2027-01-01T22:16:54+00:00"
     },
     "2a988ff33e9e03b86947791c8c09938095df240600646a70dcfaafc49fbe4c2e": {
       "title": "Bijlage 2 Collegebrief Ontwikkelperspectief NHN",
@@ -115521,7 +115522,7 @@
       "kw_sig": "4f53cda18c2b|57c577853f08e9acae0de7a3c4a155e6b7086b455c9fe29d20eb10a00c95c883|Bijlage 2 Collegebrief Ontwikkelperspectief NHN|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi)",
       "missing_count": 0,
       "text_hash": "57c577853f08e9acae0de7a3c4a155e6b7086b455c9fe29d20eb10a00c95c883",
-      "content_checked": "2026-12-31T22:16:27+00:00"
+      "content_checked": "2027-01-01T22:16:55+00:00"
     },
     "c0b418b0fb1813b0f1ff39a02dcaf9a15528ac99c01b362da54848bb2065e3b6": {
       "title": "Bijlage 3 Ontwikkelperspectief NHN",
@@ -115561,7 +115562,7 @@
       "kw_sig": "4f53cda18c2b||Bijlage 3 Ontwikkelperspectief NHN|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi) · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "file_hash": "groot|attachment; filename=\"Bijlage 3 Ontwikkelperspectief NHN.pdf\"; filename*=UTF-8''Bijlage%203%20Ontwikkelperspectief%20NHN.pdf|d67dbe37ecea0b2fe6a90c264708cb07001795064074584714f48da364f7451e",
-      "content_checked": "2026-12-31T22:16:30+00:00"
+      "content_checked": "2027-01-01T22:16:58+00:00"
     },
     "816c107656e619d349c2b1f41f6ee2a66cfc8ba7f67e59b7302f0cb081353cdb": {
       "title": "Beantwoording technische vragen SP",
@@ -115601,7 +115602,7 @@
       "kw_sig": "4f53cda18c2b|40a1158f367953f8548d97969e39e89772721e8a0064c7dbf272bcb96ce1bdcc|Beantwoording technische vragen SP|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi) · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "40a1158f367953f8548d97969e39e89772721e8a0064c7dbf272bcb96ce1bdcc",
-      "content_checked": "2026-12-31T22:16:30+00:00"
+      "content_checked": "2027-01-01T22:16:59+00:00"
     },
     "70e9fea7628da0859adab24bd47a56cba9f15ff0157b8d4e4ff9cff21362e5e7": {
       "title": "Beantwoording technische vragen D66",
@@ -115641,7 +115642,7 @@
       "kw_sig": "4f53cda18c2b|0aa9e967648fcc694fc4b43e20c12d0d291ee457e79b8af16fa2d9b68687d461|Beantwoording technische vragen D66|Algemene Raadscommissie dinsdag 24 november 2026 · agendapunt 5.3 Ontwikkelperspectief NHN (portefeuillehouder Yousufi) · ook in 2 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "0aa9e967648fcc694fc4b43e20c12d0d291ee457e79b8af16fa2d9b68687d461",
-      "content_checked": "2026-12-31T22:16:31+00:00"
+      "content_checked": "2027-01-01T22:17:00+00:00"
     },
     "eb1ee64ab0fa7c0a2f57659c88a376a13a117520bd2bb8c87346439f17530316": {
       "title": "Besluitenlijst 22 september 2026",
@@ -131912,14 +131913,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "ok": true,
         "count": 188,
         "new": 0,
         "note": "Laatste 30 dagen: 188 van 188 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-01T22:00:50+00:00",
+        "checked": "2027-01-01T22:15:45+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -131927,7 +131928,7 @@
         "note": "10 van 11 vergaderingen in venster bijgewerkt; 560 documenten bekend. Dekking: vergaderingen van 2026-11-02 t/m 2027-02-15 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-01T22:01:03+00:00",
+        "checked": "2027-01-01T22:15:57+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -131935,21 +131936,19 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3042, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-01T22:01:04+00:00",
-        "ok": true,
-        "count": 25,
-        "new": 0,
-        "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
+        "checked": "2027-01-01T22:16:27+00:00",
+        "ok": false,
+        "error": "HTTPSConnectionPool(host='www.hoorn.nl', port=443): Max retries exceeded with url: /rss.rss (Caused by NewConnectionError(\"HTTPSConnection(host='www.hoorn.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
       },
       "In de media": {
-        "checked": "2027-01-01T22:01:04+00:00",
+        "checked": "2027-01-01T22:16:27+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2027-01-01T21:01:15+00:00",
+        "checked": "2027-01-01T22:16:31+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -131957,25 +131956,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-01T22:01:04+00:00",
+        "checked": "2027-01-01T22:16:31+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-01T22:01:21+00:00",
-        "ok": true,
-        "count": 21,
-        "errors": 0,
-        "note": "21 documenten gecontroleerd (19 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "checked": "2027-01-01T22:17:30+00:00",
+        "ok": false,
+        "count": 26,
+        "errors": 1,
+        "note": "26 documenten gecontroleerd (23 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-01T22:01:21+00:00",
+        "checked": "2027-01-01T22:17:30+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-01T22:01:21+00:00",
+        "checked": "2027-01-01T22:17:30+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -131992,7 +131991,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -132029,7 +132028,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -132046,7 +132045,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -132060,7 +132059,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -132168,7 +132167,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -132189,7 +132188,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -132209,7 +132208,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -132359,7 +132358,7 @@
         "label": "dinsdag 9 maart 2027"
       },
       "b0f056ae-23f2-4978-b237-e4e217d63433": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2027-02-02",
@@ -132438,7 +132437,7 @@
         "label": "dinsdag 16 februari 2027"
       },
       "5889e56e-5ab2-4f23-a63d-c4165bc75efe": {
-        "checked": "2027-01-01T22:00:35+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-02-09",
@@ -132447,7 +132446,7 @@
         "agenda": []
       },
       "bdc478c2-311b-4ebc-ae38-f880cf682a26": {
-        "checked": "2027-01-01T21:45:20+00:00",
+        "checked": "2027-01-01T22:15:25+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-01-19",
@@ -132478,7 +132477,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2027-01-01T21:45:23+00:00"
+      "hoorn": "2027-01-01T22:15:30+00:00"
     },
     "reports": {
       "hoorn": {
@@ -132745,7 +132744,7 @@
       "pause_until": "2027-01-01T22:31:11+00:00"
     },
     "elders": {
-      "woo": "2027-01-01T21:01:13+00:00"
+      "woo": "2027-01-01T22:16:27+00:00"
     },
     "termijn_v1": true,
     "keywords": {
