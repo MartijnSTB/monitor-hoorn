@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "0613e9fb7ce559a0b00bb755b197a7de693663a509062bd6e9806447c7c8feec": {
+      "title": "Auto door brand verwoest op parkeerplaats aan De Ekster in Hoorn",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEV6N3dmRHNGUHVETE9fSjFpNHBpM1ZDNkcwRFpzZUFRUkZkbnhOeFJfWWRXYktIR2RlTEhmLUdqUVp2SFRXdnF5V1JkeHpscGEyMDdnWkVXRlVudzc2WUhFLXhGUHR5QldLMHdPSjZKWmRLSEk1NG11NFNFbHJybkI0N2JKay1HV0FESzJVMmNNWnZYSUxQbjR2T0tXakVPalJWc213?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T07:45:50+00:00",
+      "updated": "2027-01-01T07:45:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Hoornsdagblad.nl",
+      "media_match": "kop",
+      "last_seen": "2027-01-01",
+      "doc_date": "2027-01-01",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-01T07:45+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Auto door brand verwoest op parkeerplaats aan De Ekster in Hoorn|"
+    },
+    "ae57103e6511f1e3ba14cb6e9fcc2d270da7505420de13d302614b555006c685": {
+      "title": "Compromis woningbouwplan De Vrijheid in Hoorn in de maak; brand in saunagebouw maakt sloop lastiger",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2xZU2RNcGZwTUpzQTdhOHhPckFZRE16Nkt3S0ZTdWlTVUZYLVZ5VkR1OEdNTzFCYzRveTVXVVZUaF9tdl9rUG05cW5MMHZUbUhUbHhNNzNDaU00Z1BGdGEzeWhKdVI3WE5SUU1LZE1zSVRhSG53UUhJelVyMlRRd2xqdmpqRDNHNEN4aHh1ckpYZzIyajNJUnFSZDBPMUlSbmI4U2xxbHJfX25KWkJLOHh0S3E1SjY2aW5ySkdKWktHRlFVRUhremZqX2dmMjE2T3RmcWxhMG9BY2hRb08tWG9rZ0otRnBIang5UGhhOXZOSV92RjE3UTA5eUFRNGc?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-01T07:45:50+00:00",
+      "updated": "2027-01-01T07:45:50+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2027-01-01",
+      "doc_date": "2027-01-01",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-01T06:00+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Compromis woningbouwplan De Vrijheid in Hoorn in de maak; brand in saunagebouw maakt sloop lastiger|"
+    },
     "5a0137042723cac4caaecdd19b18bf1a61d20b695658ded0e46d6b28cde43106": {
       "title": "UITagenda: Activiteiten op 11 november 2027 in Hoorn - Pagina 2",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56clE5cDFmdmRVY3hPTjVKUmpLNjloNXBUVVo1SGl4VkFNUDZSSGhmeG9NeGRZTFFZUkVMMkVlWnQ2RHk2RW1lSkxFS0lmVnVKc0hnaUltdk16RloxM2lRRkpMNFFwV2VCajV0elhXQQ?oc=5",
@@ -3063,7 +3103,7 @@
       "last_seen": "2027-01-01",
       "doc_date": "2026-12-30",
       "doc_date_label": "publicatiedatum",
-      "published_at": "2026-12-30T00:53+01:00",
+      "published_at": "2026-12-30T09:53+01:00",
       "published_at_source": "Google Nieuws",
       "kw_sig": "4f53cda18c2b||Tandarts uit Hoorn veroordeeld na mislukte brug bij patiënt|"
     },
@@ -131411,14 +131451,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "ok": true,
         "count": 188,
         "new": 0,
         "note": "Laatste 30 dagen: 188 van 188 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-01T07:30:44+00:00",
+        "checked": "2027-01-01T07:45:38+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -131426,7 +131466,7 @@
         "note": "10 van 11 vergaderingen in venster bijgewerkt; 560 documenten bekend. Dekking: vergaderingen van 2026-11-02 t/m 2027-02-15 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-01T07:30:53+00:00",
+        "checked": "2027-01-01T07:45:49+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -131434,16 +131474,18 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3042, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:50+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:52+00:00",
         "ok": true,
-        "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
+        "count": 77,
+        "new": 2,
+        "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
@@ -131456,25 +131498,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:52+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:52+00:00",
         "ok": true,
         "count": 0,
         "errors": 0,
         "note": "0 documenten gecontroleerd (0 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:52+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-01T07:30:54+00:00",
+        "checked": "2027-01-01T07:45:52+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -131491,7 +131533,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -131528,7 +131570,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -131545,7 +131587,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -131559,7 +131601,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -131667,7 +131709,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -131688,7 +131730,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -131708,7 +131750,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -131858,7 +131900,7 @@
         "label": "dinsdag 9 maart 2027"
       },
       "b0f056ae-23f2-4978-b237-e4e217d63433": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2027-02-02",
@@ -131937,7 +131979,7 @@
         "label": "dinsdag 16 februari 2027"
       },
       "5889e56e-5ab2-4f23-a63d-c4165bc75efe": {
-        "checked": "2027-01-01T07:30:27+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-02-09",
@@ -131946,7 +131988,7 @@
         "agenda": []
       },
       "bdc478c2-311b-4ebc-ae38-f880cf682a26": {
-        "checked": "2027-01-01T07:15:22+00:00",
+        "checked": "2027-01-01T07:45:20+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-01-19",
@@ -131977,7 +132019,7 @@
       }
     },
     "meetings_listed": {
-      "hoorn": "2027-01-01T07:15:26+00:00"
+      "hoorn": "2027-01-01T07:45:23+00:00"
     },
     "reports": {
       "hoorn": {
