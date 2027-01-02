@@ -3,6 +3,53 @@
     "hoorn"
   ],
   "items": {
+    "68dbfce0a9dedca2fb1339e2a89fa19f9c01d9a356b61fd8bbcbfef22f0ddea3": {
+      "title": "Raadsbrief storing betalingsverkeer bij BNG en gevolgen dienstverlening WerkSaam",
+      "url": "https://hoorn.bestuurlijkeinformatie.nl/Reports/Item/1a0fdc9a-7c54-4902-8048-5f2048e67099",
+      "source": "Collegebesluiten",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-02T17:01:03+00:00",
+      "updated": "2027-01-02T17:01:03+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "excerpt": "Brieven College",
+      "kind": "raadsbrief",
+      "rapport": "Brieven College",
+      "last_seen": "2027-01-02",
+      "doc_date": "2026-12-30",
+      "doc_date_label": "registratiedatum",
+      "report_seen": true,
+      "missing_count": 0,
+      "text_hash": "709f2e8c9b57becebbeab7388c0ded3069859a5e9064f8c3df6b679fe06df449",
+      "text_v": 2,
+      "bijlagen_titels": [
+        "Raadsbrief storing betalingsverkeer BNG",
+        "Storing BNG en gevolgen dienstverlening WerkSaam",
+        "Update 1 bankstoring BNG Bank",
+        "Update 2 bankstoring BNG Bank uitbetaling uitkeringen succesvol uitgevoerd"
+      ],
+      "bijlagen": [
+        {
+          "t": "Raadsbrief storing betalingsverkeer BNG",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9dee74c7-c48d-4557-b5b3-6f9286e5b27c"
+        },
+        {
+          "t": "Storing BNG en gevolgen dienstverlening WerkSaam",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/a00e0fef-234b-40e4-a1c3-c6f16f76e805"
+        },
+        {
+          "t": "Update 1 bankstoring BNG Bank",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/e100496d-3910-4bcd-b3c5-811fdf0cf159"
+        },
+        {
+          "t": "Update 2 bankstoring BNG Bank uitbetaling uitkeringen succesvol uitgevoerd",
+          "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/9ca29f0b-e030-48b7-8be9-5b042106390c"
+        }
+      ],
+      "content_checked": "2027-01-02T17:01:18+00:00",
+      "kw_sig": "4f53cda18c2b|709f2e8c9b57becebbeab7388c0ded3069859a5e9064f8c3df6b679fe06df449|Raadsbrief storing betalingsverkeer bij BNG en gevolgen dienstverlening WerkSaam|Brieven College"
+    },
     "2ef36d13a3f48db8e70a37d710d4929926c2bb4f1faee6e9b87f66a9dc4d4e4c": {
       "title": "Voertuigbrand in Zwaag",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pSUtkWWFVaTlhVWlXSU1nMVVkU0xxc2hpcnRpbk9sOWh4UzZWcTlzUWZLb0trblhIQzV5cEszRm9oay1kSHI5cDZfaEx5QTFqV21rcnhrVGVJbHVTRldjYlYzVjN3NjZnSzRwa2tNR1pRQQ?oc=5",
@@ -32185,7 +32232,7 @@
           "u": "https://hoorn.bestuurlijkeinformatie.nl/Document/View/4105ddc9-76df-48d2-9cea-5d082bd35d75"
         }
       ],
-      "content_checked": "2027-01-01T16:45:54+00:00",
+      "content_checked": "2027-01-02T17:01:23+00:00",
       "kw_sig": "4f53cda18c2b|54bdd27b8dc07173b0403a93226ffde357566dbca544812608e51fe7ebcb379f|Verlichting fietspad stadsstrand|Toezeggingen",
       "report_pass": "2027-01-02T00:01:01+00:00"
     },
@@ -119189,7 +119236,7 @@
       "kw_sig": "4f53cda18c2b|738b6e459655ba3592bba26bf01e0abeb7198059d9eb460946779d3f311b49cd|Bijlage 1 - Ontwerpbesluit oprichting stichting KCR2|Algemene Raadscommissie dinsdag 6 oktober 2026 · agendapunt 6.4 Wensen en bedenkingen op ontwerpbesluit oprichting stichting Knooppunt Coördinatie Rijk-Regio’s (burgemeester Nieuwenburg) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "738b6e459655ba3592bba26bf01e0abeb7198059d9eb460946779d3f311b49cd",
-      "content_checked": "2026-12-26T16:46:55+00:00"
+      "content_checked": "2027-01-02T17:01:19+00:00"
     },
     "73916d9c7756097e43fd9e7fbb5b13205d08de29c4ce63433df9a2618d563abc": {
       "title": "Bijlage 2 - Brief aan gemeenteraden KCR2",
@@ -119224,7 +119271,7 @@
       "kw_sig": "4f53cda18c2b|bf5d5fe27d4204184764f7b850740f39fabf644a2838cf0b8d70c902dcde9071|Bijlage 2 - Brief aan gemeenteraden KCR2|Algemene Raadscommissie dinsdag 6 oktober 2026 · agendapunt 6.4 Wensen en bedenkingen op ontwerpbesluit oprichting stichting Knooppunt Coördinatie Rijk-Regio’s (burgemeester Nieuwenburg) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "bf5d5fe27d4204184764f7b850740f39fabf644a2838cf0b8d70c902dcde9071",
-      "content_checked": "2026-12-26T16:46:56+00:00"
+      "content_checked": "2027-01-02T17:01:20+00:00"
     },
     "4fae1ee93e942c15391f9b672205800b2b6d8c37fbd5eee25bd3d66c1b863499": {
       "title": "Bijlage 3 - Begrippenlijst en QA KCR2",
@@ -119259,7 +119306,7 @@
       "kw_sig": "4f53cda18c2b|ef92144498ec316c124c2e2de0c6febbc004235523dcf5b1095f6f4560134dfc|Bijlage 3 - Begrippenlijst en QA KCR2|Algemene Raadscommissie dinsdag 6 oktober 2026 · agendapunt 6.4 Wensen en bedenkingen op ontwerpbesluit oprichting stichting Knooppunt Coördinatie Rijk-Regio’s (burgemeester Nieuwenburg) · ook in 1 andere vergadering(en)",
       "missing_count": 0,
       "text_hash": "ef92144498ec316c124c2e2de0c6febbc004235523dcf5b1095f6f4560134dfc",
-      "content_checked": "2026-12-26T16:46:57+00:00"
+      "content_checked": "2027-01-02T17:01:22+00:00"
     },
     "8c869428631245d0115dc5b2c23336f79be932a7bca76bbe1d16bcf0cc1ce83e": {
       "title": "Technische vragen Hoorn Lokaal",
@@ -132564,14 +132611,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "ok": true,
         "count": 184,
         "new": 0,
         "note": "Laatste 30 dagen: 184 van 184 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T16:45:38+00:00",
+        "checked": "2027-01-02T17:01:02+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -132579,29 +132626,29 @@
         "note": "10 van 12 vergaderingen in venster bijgewerkt; 560 documenten bekend. Dekking: vergaderingen van 2026-11-03 t/m 2027-02-16 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-02T16:45:47+00:00",
+        "checked": "2027-01-02T17:01:10+00:00",
         "ok": true,
         "count": 491,
-        "new": 0,
+        "new": 1,
         "error": null,
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3042, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-02T16:45:47+00:00",
+        "checked": "2027-01-02T17:01:11+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2027-01-02T16:45:47+00:00",
+        "checked": "2027-01-02T17:01:11+00:00",
         "ok": true,
         "note": "Google Nieuws even overgeslagen (te veel verzoeken); straks weer."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2027-01-02T15:46:10+00:00",
+        "checked": "2027-01-02T17:01:14+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -132609,25 +132656,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-02T16:45:47+00:00",
+        "checked": "2027-01-02T17:01:14+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-02T16:46:15+00:00",
+        "checked": "2027-01-02T17:01:23+00:00",
         "ok": true,
-        "count": 30,
+        "count": 5,
         "errors": 0,
-        "note": "30 documenten gecontroleerd (26 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "5 documenten gecontroleerd (3 pdf), 1275 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-02T16:46:15+00:00",
+        "checked": "2027-01-02T17:01:23+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-02T16:46:15+00:00",
+        "checked": "2027-01-02T17:01:23+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -132644,7 +132691,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -132681,7 +132728,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -132698,7 +132745,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -132712,7 +132759,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -132820,7 +132867,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -132841,7 +132888,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -132861,7 +132908,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -133011,7 +133058,7 @@
         "label": "dinsdag 9 maart 2027"
       },
       "b0f056ae-23f2-4978-b237-e4e217d63433": {
-        "checked": "2027-01-02T16:45:22+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2027-02-02",
@@ -133083,7 +133130,7 @@
         "label": "dinsdag 16 maart 2027"
       },
       "ab8d8d4a-07b4-4ca5-8695-2d7c8a9cea52": {
-        "checked": "2027-01-02T16:30:26+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-02-16",
@@ -133110,7 +133157,7 @@
         "agenda": []
       },
       "651b0e3f-644e-49d1-a651-9e3c04b4b710": {
-        "checked": "2027-01-02T16:30:26+00:00",
+        "checked": "2027-01-02T17:00:47+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-01-12",
@@ -133399,7 +133446,7 @@
       "pause_until": "2027-01-02T17:31:14+00:00"
     },
     "elders": {
-      "woo": "2027-01-02T15:46:08+00:00"
+      "woo": "2027-01-02T17:01:11+00:00"
     },
     "termijn_v1": true,
     "keywords": {
