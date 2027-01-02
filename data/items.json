@@ -3,6 +3,46 @@
     "hoorn"
   ],
   "items": {
+    "74b600be466ebb95f001ee799575c3256841eb66c4c86ef6b687f20c9215e958": {
+      "title": "Autobrand bij bedrijfspand in Zwaag, brandweer doet onderzoek",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSHRMVVJCTllRSkNxZU8xMEJlQ2g2T2h4YnBwQmdHaHZNTFBTY2NEUVpocGpiRk5uSFBPbXpxbF9lTXI4alU5QWxKa0drbzhsc1JCeW1RcGh4X0JER2FxWVdMRHJSQ2Y3My1DZndjWVJmNUVySE10dl9UYU80WFZwSWFBNU02ektlUkxlR0NoWkhCN2ZBVG9jbnhkS1hfeFp0WGMyZ3lxZG5odHhRZ0JUTUNQYXBIWkR0ZjBiSVpybkVzZjVSTlpPZGwyUFU?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-02T08:01:03+00:00",
+      "updated": "2027-01-02T08:01:03+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2027-01-02",
+      "doc_date": "2027-01-02",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-02T08:55+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Autobrand bij bedrijfspand in Zwaag, brandweer doet onderzoek|"
+    },
+    "e4a812606552177500c24ffe207e211fb69f99f4c77346fc9610799408ed7f19": {
+      "title": "Autobrand bij bedrijfspand in Zwaag, brandweer doet onderzoek",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOTBlYi1OcS13WXVWRmJXR2ZkanY1RXI4QXdqWHNCSWZnQ1U3NmN4eG55cDVUUFV2TzQxNFN2dkRfZVIzRWN4d29DZUtYLWNCYTJweUNNdTRFYUFUeUozMDZza3hvdFFmM2RsVUE5SGxiOF9lRnJCWmNIUFA4eWNyLWlKZEVHOEJEd2xuMHh3M0ZtMmQ3Y2lmaXpnWVRlOEMtQmlqSHNRVDUzcUV5Q0tTc0pkOXhhLWNWSC1xdXFSRXQ?oc=5",
+      "source": "In de media",
+      "gemeente": "hoorn",
+      "first_seen": "2027-01-02T08:01:03+00:00",
+      "updated": "2027-01-02T08:01:03+00:00",
+      "last_change": null,
+      "hash": "",
+      "revisions": 1,
+      "kind": "media",
+      "media_bron": "Noordhollands Dagblad",
+      "media_match": "kop",
+      "last_seen": "2027-01-02",
+      "doc_date": "2027-01-02",
+      "doc_date_label": "publicatiedatum",
+      "published_at": "2027-01-02T08:54+01:00",
+      "published_at_source": "Google Nieuws",
+      "kw_sig": "4f53cda18c2b||Autobrand bij bedrijfspand in Zwaag, brandweer doet onderzoek|"
+    },
     "f7e92a2d0ba0f5c1802fae864565b4765f1c30961f6209c437c2182fe3132ccf": {
       "title": "Eerste jaarwisseling zonder knalvuurwerk: zo ging het in Hoorn",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWF2S1J4bUlJVFRsMFFFZzBVUVZRTFh3VXFRYjJqQTU1OE1YcVJFZTROeUdDR01jMWlxN0QtWWw1Q0tGakZlRHU2Vk1SUDVCT0Y2NUZGMnBtclgwMmthaklxUkx1Y3ZkRHlWQVBER3JFcXpCbzN4VUlwbkZHZDdoa05oQmVFNWVvaUVSaGZrcXJrd1gzX0ROdk1lV3paQVdI?oc=5",
@@ -132224,14 +132264,14 @@
   "status": {
     "hoorn": {
       "Officiele bekendmakingen (KOOP)": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "ok": true,
         "count": 184,
         "new": 0,
         "note": "Laatste 30 dagen: 184 van 184 opgehaald. Dekking: Volledig vanaf 2026-01-01. Ouder dan 2026-01-01 wordt niet opgehaald."
       },
       "Raadsstukken": {
-        "checked": "2027-01-02T07:45:40+00:00",
+        "checked": "2027-01-02T08:00:53+00:00",
         "ok": true,
         "count": 10,
         "new": 0,
@@ -132239,7 +132279,7 @@
         "note": "10 van 12 vergaderingen in venster bijgewerkt; 560 documenten bekend. Dekking: vergaderingen van 2026-11-03 t/m 2027-02-16 (Gemeenteraad, Algemene Raadscommissie). Oudere vergaderingen niet."
       },
       "Raadsportaal-overzichten": {
-        "checked": "2027-01-02T07:45:48+00:00",
+        "checked": "2027-01-02T08:01:02+00:00",
         "ok": true,
         "count": 491,
         "new": 0,
@@ -132247,23 +132287,23 @@
         "note": "Overzichten van het raadsportaal (totaal in het portaal: Besluitenlijst B&W 622, Brieven College 3042, Toezeggingen 1469, Amendementen 569, Artikel 36 vragen 1057, Moties 823, Overige acties raad 224, Overige vragen raad 430, Belangrijke documenten 57, Interne regelingen Raad en Commissies 20, Verkiezingen 2026 21). Elke run de 50 nieuwste per overzicht; één keer per dag alles vanaf 2026-01-01. Beantwoorde raadsvragen worden als wijziging gemeld. Bijlagen zelf worden (nog) niet inhoudelijk gevolgd."
       },
       "Nieuws": {
-        "checked": "2027-01-02T07:45:48+00:00",
+        "checked": "2027-01-02T08:01:03+00:00",
         "ok": true,
         "count": 25,
         "new": 0,
         "note": "RSS-feed van de gemeentesite: de 25 nieuwste berichten. Oudere berichten niet."
       },
       "In de media": {
-        "checked": "2027-01-02T07:45:51+00:00",
+        "checked": "2027-01-02T08:01:06+00:00",
         "ok": true,
-        "count": 74,
-        "new": 0,
+        "count": 77,
+        "new": 2,
         "note": "Google Nieuws, artikelen van de laatste 3 dagen over Hoorn, Blokker, Zwaag. Telt mee als de plaats in de kop staat, of als een regionaal medium hem in de tekst noemt."
       }
     },
     "algemeen": {
       "Woo-publicaties": {
-        "checked": "2027-01-02T07:01:10+00:00",
+        "checked": "2027-01-02T08:01:11+00:00",
         "ok": true,
         "count": 0,
         "new": 0,
@@ -132271,25 +132311,25 @@
         "note": "open.overheid.nl (Woo-publicaties, laatste 45 dagen): alles wat de drie gemeenten openbaar maken, plus documenten van andere overheden met een van de plaatsen in titel of omschrijving. Eén keer per uur."
       },
       "Termijn raadsvragen": {
-        "checked": "2027-01-02T07:45:51+00:00",
+        "checked": "2027-01-02T08:01:11+00:00",
         "ok": true,
         "count": 0,
         "note": "0 raadsvragen staan langer open dan de termijn uit het reglement van orde (Medemblik en Opmeer: 30 dagen). Een uitstelbericht aan de vragensteller is in het portaal niet te zien."
       },
       "Documentcontrole": {
-        "checked": "2027-01-02T07:45:52+00:00",
+        "checked": "2027-01-02T08:01:11+00:00",
         "ok": true,
-        "count": 1,
+        "count": 0,
         "errors": 0,
-        "note": "1 documenten gecontroleerd (0 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
+        "note": "0 documenten gecontroleerd (0 pdf), 1274 gevolgd (alle gemeenten), 0 wachten nog. Controle: stukken tot 14 dagen oud elke 6 uur, tot 60 dagen dagelijks, tot 180 dagen wekelijks, ouder maandelijks. Wijzigingen worden per zin getoond; de eerste controle is een nulmeting. Pdf’s zonder leesbare tekst (scans) en grote bestanden: alleen te zien dát ze veranderden. Bij raadsvragen en informatienota’s worden ook de bijlagen gelezen (bijv. de antwoordbrief). KOOP-bekendmakingen via hun versienummer."
       },
       "Trefwoorden": {
-        "checked": "2027-01-02T07:45:52+00:00",
+        "checked": "2027-01-02T08:01:11+00:00",
         "ok": true,
         "note": "Nog geen trefwoorden ingesteld (trefwoorden.txt). Deze run 0 stukken doorzocht, 0 nieuwe treffer(s). Gezocht wordt in titel, omschrijving en de volledige tekst van pdf’s, pagina’s en bijlagen."
       },
       "Meldingen": {
-        "checked": "2027-01-02T07:45:52+00:00",
+        "checked": "2027-01-02T08:01:11+00:00",
         "ok": true,
         "note": "Pushmeldingen niet ingesteld (geheim NTFY_TOPIC ontbreekt). Dagelijkse e-mail niet ingesteld (geheimen MAIL_USER en MAIL_APP_PASSWORD ontbreken).",
         "error": null
@@ -132306,7 +132346,7 @@
     },
     "meetings": {
       "8838137f-a333-4e3d-b2ca-e846418439ea": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-10",
@@ -132343,7 +132383,7 @@
         ]
       },
       "a0bcc86f-2052-430e-a202-05864f315788": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-12-08",
@@ -132360,7 +132400,7 @@
         ]
       },
       "86612cd4-d721-45cf-94fd-802676a5140e": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-10",
@@ -132374,7 +132414,7 @@
         ]
       },
       "137056ad-d577-4e3e-b217-e13d1661d1cc": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2026-11-03",
@@ -132482,7 +132522,7 @@
         "label": "dinsdag 10 februari 2026"
       },
       "645769fa-56bc-4288-8821-e7b0cddd1560": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-12-01",
@@ -132503,7 +132543,7 @@
         ]
       },
       "4230f3bf-89f2-4f83-a5e6-74397b590baa": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-24",
@@ -132523,7 +132563,7 @@
         ]
       },
       "bc294305-3458-43e7-a923-0ce82d1ac2f3": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2026-11-17",
@@ -132673,7 +132713,7 @@
         "label": "dinsdag 9 maart 2027"
       },
       "b0f056ae-23f2-4978-b237-e4e217d63433": {
-        "checked": "2027-01-02T07:45:21+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Gemeenteraad",
         "date": "2027-02-02",
@@ -132745,7 +132785,7 @@
         "label": "dinsdag 16 maart 2027"
       },
       "ab8d8d4a-07b4-4ca5-8695-2d7c8a9cea52": {
-        "checked": "2027-01-02T07:30:33+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-02-16",
@@ -132772,7 +132812,7 @@
         "agenda": []
       },
       "651b0e3f-644e-49d1-a651-9e3c04b4b710": {
-        "checked": "2027-01-02T07:30:33+00:00",
+        "checked": "2027-01-02T08:00:34+00:00",
         "gemeente": "hoorn",
         "type": "Algemene Raadscommissie",
         "date": "2027-01-12",
@@ -133061,7 +133101,7 @@
       "pause_until": "2027-01-02T07:01:44+00:00"
     },
     "elders": {
-      "woo": "2027-01-02T07:01:06+00:00"
+      "woo": "2027-01-02T08:01:06+00:00"
     },
     "termijn_v1": true,
     "keywords": {
